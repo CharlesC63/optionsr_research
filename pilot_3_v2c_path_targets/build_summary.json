@@ -1,0 +1,74 @@
+{
+  "7117": {
+    "n_trades": 601,
+    "n_valid": 601,
+    "y_class_path_pos_rate": 0.47587354409317806,
+    "sign_pnl_pos_rate": 0.480865224625624,
+    "agreement_rate": 0.9883527454242929,
+    "exit_reason_counts": {
+      "stop": 306,
+      "profit": 286,
+      "insufficient_data": 9
+    },
+    "cross_tab": {
+      "0": {
+        "0": 310,
+        "1": 2
+      },
+      "1": {
+        "0": 5,
+        "1": 284
+      }
+    },
+    "n_y_path_1_sign_0": 2,
+    "n_y_path_0_sign_1": 5
+  },
+  "6469": {
+    "n_trades": 682,
+    "n_valid": 682,
+    "y_class_path_pos_rate": 0.46480938416422285,
+    "sign_pnl_pos_rate": 0.4706744868035191,
+    "agreement_rate": 0.9882697947214076,
+    "exit_reason_counts": {
+      "stop": 354,
+      "profit": 317,
+      "insufficient_data": 11
+    },
+    "cross_tab": {
+      "0": {
+        "0": 359,
+        "1": 2
+      },
+      "1": {
+        "0": 6,
+        "1": 315
+      }
+    },
+    "n_y_path_1_sign_0": 2,
+    "n_y_path_0_sign_1": 6
+  },
+  "7069": {
+    "n_trades": 660,
+    "n_valid": 660,
+    "y_class_path_pos_rate": 0.5727272727272728,
+    "sign_pnl_pos_rate": 0.5575757575757576,
+    "agreement_rate": 0.9727272727272728,
+    "exit_reason_counts": {
+      "profit": 378,
+      "stop": 274,
+      "insufficient_data": 8
+    },
+    "cross_tab": {
+      "0": {
+        "0": 278,
+        "1": 14
+      },
+      "1": {
+        "0": 4,
+        "1": 364
+      }
+    },
+    "n_y_path_1_sign_0": 14,
+    "n_y_path_0_sign_1": 4
+  }
+}

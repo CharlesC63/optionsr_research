@@ -1,0 +1,22 @@
+{
+  "cell_name": "B4_no_warmup",
+  "family": "B_tighten",
+  "filter_desc": "locked gate AND none of trend/vol/traj is WARMUP",
+  "n": 907,
+  "sharpe": 1.4329553045357664,
+  "sx_deflated_558": 1.826918562733029,
+  "hit": 0.5248070562293274,
+  "mean_rop": 1.0868485529801577,
+  "std_rop": 3.1331786146995815,
+  "mean_hold": 14.76736493936053,
+  "max_dd": -56.115593503064474,
+  "total_pnl": 566.2879999999997,
+  "exit_reason_breakdown": {
+    "policy": 473,
+    "stop": 338,
+    "time": 96
+  },
+  "gate_activation_rate": 0.6491274501695476,
+  "retention_pct": 0.6993060909791827,
+  "n_no_regime_reference": 1297
+}

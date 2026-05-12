@@ -1,0 +1,23 @@
+{
+  "cell_name": "lc_d70_dte30_exit_atr3",
+  "family": "long_call",
+  "exit_policy": "atr3_touch",
+  "long_atr": null,
+  "short_atr": null,
+  "dte": "30",
+  "delta": 0.7,
+  "n": 975,
+  "hit": 0.5497435897435897,
+  "mean_rop": 0.21230663357574472,
+  "std_rop": 1.0664656609369605,
+  "mean_hold": 14.675897435897436,
+  "sharpe": 0.8249253016239058,
+  "sx_deflated_558": 1.0904351252667117,
+  "max_dd": -54.873153792673094,
+  "total_pnl": 1724.8780000000006,
+  "exit_reason_breakdown": {
+    "policy": 513,
+    "stop": 357,
+    "time": 105
+  }
+}

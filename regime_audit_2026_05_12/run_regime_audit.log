@@ -1,0 +1,79 @@
+2026-05-12 16:40:50,623 | INFO | Universe size active=103
+2026-05-12 16:40:50,623 | INFO | ======================================================================
+2026-05-12 16:40:50,623 | INFO | REGIME AUDIT START — Pilot 4 SHIP combo: spr_L15_S25_dte20_exit_atr3_touch
+2026-05-12 16:40:50,624 | INFO | ======================================================================
+2026-05-12 16:40:50,624 | INFO | Loading working frame ...
+2026-05-12 16:40:50,679 | INFO | Working frame filtered: 86411 rows 103 tickers
+2026-05-12 16:40:50,709 | INFO | Bars in window: 60455
+2026-05-12 16:40:50,711 | INFO | No-regime entries (superset): 1309
+2026-05-12 16:40:50,714 | INFO | Entries (no regime): 1309
+2026-05-12 16:40:50,714 | INFO | Loading feature matrix slim view: 9 cols
+2026-05-12 16:40:50,753 | INFO | Annotation missing counts:
+regime_trend             0
+regime_vol_level         0
+regime_trajectory        0
+regime_bucket_a_gate     0
+raf__k2_regime           0
+b3__sp_ema8_gt_sma200    0
+b3__sp_ema21_gt_sma50    0
+2026-05-12 16:40:50,753 | INFO | Annotated entries: 17 cols
+2026-05-12 16:40:50,756 | INFO | Building universe-bars annotation for gate_activation_rate
+2026-05-12 16:40:50,809 | INFO | bars_window annotated: 60455 rows
+2026-05-12 16:40:50,809 | INFO | Simulating atr3_touch paths over no-regime entries ...
+2026-05-12 16:40:50,902 | INFO | Paths: 1309  elapsed=0s
+2026-05-12 16:40:50,907 | INFO | Warming chain cache for 1309 path rows ...
+2026-05-12 16:40:50,921 | INFO | Unique chain lookups: 1954
+2026-05-12 16:41:01,892 | INFO |   cache 500/1954  elapsed=11s
+2026-05-12 16:41:07,248 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:07,518 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:12,006 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:12,351 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:12,613 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:12,890 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:13,187 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:14,593 | INFO |   cache 1000/1954  elapsed=24s
+2026-05-12 16:41:16,224 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:16,553 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:25,847 | INFO |   cache 1500/1954  elapsed=35s
+2026-05-12 16:41:27,199 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:27,552 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:27,836 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:28,135 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:35,794 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:36,066 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:41:36,540 | INFO | Cache warmed in 46s
+2026-05-12 16:41:36,540 | INFO | Pricing spread for 1309 paths ...
+2026-05-12 16:41:39,130 | INFO |   priced 500/1309 skip=1 elapsed=3s
+2026-05-12 16:41:41,823 | INFO |   priced 1000/1309 skip=6 elapsed=5s
+2026-05-12 16:41:43,449 | INFO | Total priced: 1297 / 1309  skip=12
+2026-05-12 16:41:43,455 | INFO | Priced: 1297
+2026-05-12 16:41:43,503 | INFO | Annotated priced: cols=25 rows=1297
+2026-05-12 16:41:43,503 | INFO | ======================================================================
+2026-05-12 16:41:43,503 | INFO | Running cells
+2026-05-12 16:41:43,503 | INFO | ======================================================================
+2026-05-12 16:41:43,512 | INFO |   ctrl_locked_regime               N=972  Sharpe= 1.464 Sx_def= 1.932 hit=0.528 max_dd= -56.16 gate=0.707 retention=0.749
+2026-05-12 16:41:43,520 | INFO |   A1_no_regime                     N=1297 Sharpe= 1.443 Sx_def= 2.200 hit=0.507 max_dd= -63.89 gate=1.000 retention=1.000
+2026-05-12 16:41:43,528 | INFO |   A2_trend_up_only                 N=964  Sharpe= 1.467 Sx_def= 1.929 hit=0.528 max_dd= -55.20 gate=0.697 retention=0.743
+2026-05-12 16:41:43,537 | INFO |   A3_trend_up_or_sideways          N=1182 Sharpe= 1.524 Sx_def= 2.219 hit=0.527 max_dd= -63.89 gate=0.889 retention=0.911
+2026-05-12 16:41:43,546 | INFO |   A4_not_down                      N=1182 Sharpe= 1.524 Sx_def= 2.219 hit=0.527 max_dd= -63.89 gate=0.889 retention=0.911
+2026-05-12 16:41:43,556 | INFO |   A5_not_stress                    N=1144 Sharpe= 1.438 Sx_def= 2.059 hit=0.508 max_dd= -58.74 gate=0.845 retention=0.882
+2026-05-12 16:41:43,567 | INFO |   B1_trend_up_only_low_vol         N=663  Sharpe= 1.398 Sx_def= 1.524 hit=0.546 max_dd= -36.51 gate=0.482 retention=0.511
+2026-05-12 16:41:43,577 | INFO |   B2_trend_up_only_stable_traj     N=740  Sharpe= 1.277 Sx_def= 1.471 hit=0.508 max_dd= -51.14 gate=0.538 retention=0.571
+2026-05-12 16:41:43,587 | INFO |   B3_trend_up_only_all             N=491  Sharpe= 1.152 Sx_def= 1.081 hit=0.513 max_dd= -35.51 gate=0.377 retention=0.379
+2026-05-12 16:41:43,597 | INFO |   B4_no_warmup                     N=907  Sharpe= 1.433 Sx_def= 1.827 hit=0.525 max_dd= -56.12 gate=0.649 retention=0.699
+2026-05-12 16:41:43,606 | INFO |   C1_raf_k2_bull                   N=1091 Sharpe= 1.420 Sx_def= 1.986 hit=0.511 max_dd= -47.15 gate=0.558 retention=0.841
+2026-05-12 16:41:43,614 | INFO |   C2_sp_ema8_gt_sma200             N=1287 Sharpe= 1.432 Sx_def= 2.174 hit=0.506 max_dd= -63.89 gate=0.674 retention=0.992
+2026-05-12 16:41:43,623 | INFO |   C3_sp_ema21_gt_sma50             N=1153 Sharpe= 1.419 Sx_def= 2.040 hit=0.507 max_dd= -55.77 gate=0.593 retention=0.889
+2026-05-12 16:41:43,623 | INFO | ======================================================================
+2026-05-12 16:41:43,623 | INFO | CONTROL SANITY: N match=True Sharpe match=True Sx_def match=True
+2026-05-12 16:41:43,623 | INFO |   got: N=972 Sharpe=1.464102 Sx=1.932357
+2026-05-12 16:41:43,623 | INFO |   SHIP: N=972 Sharpe=1.464102 Sx=1.932357
+2026-05-12 16:41:43,629 | INFO | Wrote leaderboard.csv with 13 rows
+2026-05-12 16:41:43,633 | INFO | Top 5 by Sx_def:
+              cell_name   family    N   Sharpe   Sx_def      hit     max_dd  total_pnl  gate_activation_rate  retention_pct  mean_rop  std_rop  mean_hold                    filter_desc
+            A4_not_down A_remove 1182 1.524390 2.218644 0.527073 -63.893596    830.823              0.889256       0.911334  1.091672 2.951395  14.836717           regime_trend != DOWN
+A3_trend_up_or_sideways A_remove 1182 1.524390 2.218644 0.527073 -63.893596    830.823              0.889256       0.911334  1.091672 2.951395  14.836717 regime_trend in {UP, SIDEWAYS}
+           A1_no_regime A_remove 1297 1.442712 2.199543 0.506554 -63.893596    868.358              1.000000       1.000000  1.016100 2.896310  14.901311        no regime filter at all
+   C2_sp_ema8_gt_sma200    C_alt 1287 1.431695 2.174316 0.505828 -63.893596    851.018              0.673675       0.992290  1.008684 2.896840  14.905983     b3__sp_ema8_gt_sma200 == 1
+          A5_not_stress A_remove 1144 1.437772 2.058666 0.507867 -58.744214    746.208              0.844959       0.882035  1.034946 2.970031  14.802448     regime_vol_level != STRESS
+2026-05-12 16:41:43,633 | INFO | Done in 53.0s

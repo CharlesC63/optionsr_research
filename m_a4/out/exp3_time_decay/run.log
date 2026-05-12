@@ -1,0 +1,42 @@
+2026-05-10 05:33:54,228 [INFO] === M-A4 Experiment 3: time decay (c=0.75) on best (side, meta) ===
+2026-05-10 05:33:54,233 [INFO] cumulative_n_trials before = 394
+2026-05-10 05:33:56,875 [INFO] [momentum] n_rows=6508 pos=3194 neg=3314 pos_frac=0.4908 feats=30
+2026-05-10 05:33:56,922 [INFO] [momentum] CPCV produced 15 folds
+2026-05-10 05:33:57,015 [INFO] [momentum] fold 0: auc=0.5659 ic5_sgn=0.0496 ic5_uns=-0.0070 n_test=2010
+2026-05-10 05:33:57,104 [INFO] [momentum] fold 1: auc=0.5699 ic5_sgn=0.0597 ic5_uns=-0.0437 n_test=2220
+2026-05-10 05:33:57,193 [INFO] [momentum] fold 2: auc=0.5675 ic5_sgn=0.1277 ic5_uns=-0.0134 n_test=2107
+2026-05-10 05:33:57,284 [INFO] [momentum] fold 3: auc=0.5116 ic5_sgn=-0.0083 ic5_uns=0.0055 n_test=1945
+2026-05-10 05:33:57,402 [INFO] [momentum] fold 4: auc=0.5423 ic5_sgn=-0.0013 ic5_uns=-0.0427 n_test=1982
+2026-05-10 05:33:57,488 [INFO] [momentum] fold 5: auc=0.5561 ic5_sgn=0.0486 ic5_uns=-0.0259 n_test=2352
+2026-05-10 05:33:57,575 [INFO] [momentum] fold 6: auc=0.5451 ic5_sgn=0.0761 ic5_uns=0.0192 n_test=2239
+2026-05-10 05:33:57,663 [INFO] [momentum] fold 7: auc=0.5807 ic5_sgn=0.0893 ic5_uns=-0.0326 n_test=2077
+2026-05-10 05:33:57,876 [INFO] [momentum] fold 8: auc=0.5922 ic5_sgn=0.0795 ic5_uns=-0.0606 n_test=2114
+2026-05-10 05:33:57,958 [INFO] [momentum] fold 9: auc=0.5454 ic5_sgn=0.0193 ic5_uns=-0.0355 n_test=2449
+2026-05-10 05:33:58,042 [INFO] [momentum] fold 10: auc=0.5306 ic5_sgn=0.0331 ic5_uns=-0.0721 n_test=2287
+2026-05-10 05:33:58,147 [INFO] [momentum] fold 11: auc=0.5320 ic5_sgn=0.0454 ic5_uns=-0.0665 n_test=2324
+2026-05-10 05:33:58,237 [INFO] [momentum] fold 12: auc=0.5048 ic5_sgn=0.0060 ic5_uns=-0.0161 n_test=2174
+2026-05-10 05:33:58,396 [INFO] [momentum] fold 13: auc=0.5269 ic5_sgn=0.0514 ic5_uns=-0.0218 n_test=2211
+2026-05-10 05:33:58,487 [INFO] [momentum] fold 14: auc=0.5313 ic5_sgn=-0.0528 ic5_uns=-0.0240 n_test=2049
+2026-05-10 05:33:58,526 [INFO] [momentum] reconstructed 5 OOS paths
+2026-05-10 05:33:58,599 [INFO] [momentum] DONE auc=0.5354 ic_signed=0.0332 ic_costed=0.0332 dsr=0.5146 sharpe_meta_gated=0.0236 verdict=DO_NOT_SHIP
+2026-05-10 05:33:59,708 [INFO] [reversion] n_rows=1070 pos=487 neg=583 pos_frac=0.4551 feats=30
+2026-05-10 05:33:59,722 [INFO] [reversion] CPCV produced 15 folds
+2026-05-10 05:33:59,739 [INFO] [reversion] fold 0: auc=0.5633 ic5_sgn=0.0433 ic5_uns=0.0633 n_test=381
+2026-05-10 05:33:59,755 [INFO] [reversion] fold 1: auc=0.5643 ic5_sgn=-0.0033 ic5_uns=-0.0066 n_test=351
+2026-05-10 05:33:59,770 [INFO] [reversion] fold 2: auc=0.4350 ic5_sgn=0.0309 ic5_uns=0.1047 n_test=390
+2026-05-10 05:33:59,791 [INFO] [reversion] fold 3: auc=0.4591 ic5_sgn=-0.0299 ic5_uns=-0.0002 n_test=372
+2026-05-10 05:33:59,807 [INFO] [reversion] fold 4: auc=0.5786 ic5_sgn=0.0806 ic5_uns=0.0108 n_test=340
+2026-05-10 05:33:59,825 [INFO] [reversion] fold 5: auc=0.5367 ic5_sgn=0.0339 ic5_uns=0.0517 n_test=350
+2026-05-10 05:33:59,842 [INFO] [reversion] fold 6: auc=0.5910 ic5_sgn=0.2677 ic5_uns=0.0676 n_test=389
+2026-05-10 05:33:59,859 [INFO] [reversion] fold 7: auc=0.3634 ic5_sgn=-0.1187 ic5_uns=-0.1740 n_test=371
+2026-05-10 05:33:59,876 [INFO] [reversion] fold 8: auc=0.4607 ic5_sgn=0.0222 ic5_uns=0.0214 n_test=339
+2026-05-10 05:33:59,893 [INFO] [reversion] fold 9: auc=0.4899 ic5_sgn=0.0496 ic5_uns=0.1804 n_test=359
+2026-05-10 05:33:59,941 [INFO] [reversion] fold 10: auc=0.4649 ic5_sgn=0.0121 ic5_uns=-0.1087 n_test=341
+2026-05-10 05:33:59,958 [INFO] [reversion] fold 11: auc=0.5848 ic5_sgn=0.0444 ic5_uns=-0.1945 n_test=309
+2026-05-10 05:33:59,976 [INFO] [reversion] fold 12: auc=0.5585 ic5_sgn=0.1505 ic5_uns=0.0776 n_test=380
+2026-05-10 05:34:00,009 [INFO] [reversion] fold 13: auc=0.5803 ic5_sgn=0.1715 ic5_uns=0.0028 n_test=348
+2026-05-10 05:34:00,027 [INFO] [reversion] fold 14: auc=0.5433 ic5_sgn=0.0989 ic5_uns=-0.0161 n_test=330
+2026-05-10 05:34:00,042 [INFO] [reversion] reconstructed 5 OOS paths
+2026-05-10 05:34:00,077 [INFO] [reversion] DONE auc=0.4906 ic_signed=0.0158 ic_costed=0.0158 dsr=0.4213 sharpe_meta_gated=0.5679 verdict=DO_NOT_SHIP
+2026-05-10 05:34:00,084 [INFO] cumulative_n_trials after = 396
+2026-05-10 05:34:00,085 [INFO] === Experiment 3 done in 5.9s; any_ship=False ===

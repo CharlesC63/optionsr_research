@@ -1,0 +1,41 @@
+{
+  "source": "yfinance",
+  "symbols": {
+    "^GSPC": "SPX",
+    "^VIX": "VIX"
+  },
+  "start": "2022-01-03",
+  "end_exclusive": "2026-05-09",
+  "fetch_ts_utc": "2026-05-12T05:01:27.714669+00:00",
+  "per_symbol": {
+    "SPX": {
+      "rows": 1091,
+      "date_min": "2022-01-03 00:00:00",
+      "date_max": "2026-05-08 00:00:00"
+    },
+    "VIX": {
+      "rows": 1091,
+      "date_min": "2022-01-03 00:00:00",
+      "date_max": "2026-05-08 00:00:00"
+    }
+  },
+  "total_rows": 2182,
+  "md5": "4d15763e78ad41b534695ba99ceea6ba",
+  "size_bytes": 93304,
+  "out_path": "/home/user/workspace/optionsr_research/data/index_close_2022_2026_yfinance_v2.parquet",
+  "phase": "integrity_rebuild_2026_05_12",
+  "schema": [
+    "date",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "adj_close",
+    "ticker",
+    "source"
+  ],
+  "date_set_aligned": true,
+  "only_spx_dates": [],
+  "only_vix_dates": []
+}

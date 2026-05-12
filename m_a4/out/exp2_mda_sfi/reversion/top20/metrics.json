@@ -1,0 +1,79 @@
+{
+  "n_paths": 5,
+  "n_trials_for_dsr": 397,
+  "auc_paths_mean": 0.4724398688367539,
+  "auc_paths": [
+    0.4943523022249147,
+    0.4681601572268342,
+    0.4858023886926293,
+    0.45888645080849955,
+    0.4549980452308917
+  ],
+  "ic_signed_paths_mean": -0.023745087702027358,
+  "ic_signed_paths": [
+    -0.06933985469036363,
+    -0.0730309395239112,
+    0.013207035006189315,
+    -0.023182535886542878,
+    0.03362085658449162
+  ],
+  "ic_unsigned_paths_mean": -0.04790557655633289,
+  "ic_unsigned_paths": [
+    -0.053372420450244394,
+    -0.10702342670380684,
+    -0.05341913261990564,
+    -0.07203880182341676,
+    0.04632589881570919
+  ],
+  "ic_costed_paths_mean": -0.023745087702027358,
+  "ic_costed_paths": [
+    -0.06933985469036363,
+    -0.0730309395239112,
+    0.013207035006189315,
+    -0.023182535886542878,
+    0.03362085658449162
+  ],
+  "ir_signed": -0.4960744839355016,
+  "dsr_signed": 0.4134649840336891,
+  "dsr_signed_full": {
+    "deflated_sharpe": 0.4134649840336891,
+    "sr_observed": 0.03362085658449162,
+    "sr0": 0.14275996195657628,
+    "n_trials": 397.0
+  },
+  "dsr_unsigned": 0.39912682673794175,
+  "dsr_unsigned_full": {
+    "deflated_sharpe": 0.39912682673794175,
+    "sr_observed": 0.04632589881570919,
+    "sr0": 0.17014067487261453,
+    "n_trials": 397.0
+  },
+  "post_cost_sharpe_meta_gated": 0.5172553366159902,
+  "post_cost_sharpe_always_take": 0.6140218427732389,
+  "n_trades_meta_gated": 4209,
+  "hit_rate_meta_gated": 0.38149532710280376,
+  "K": 20,
+  "features": [
+    "rv_60d",
+    "ma_ratio_50_200",
+    "fd_close",
+    "rv_20d",
+    "ma_dist_200",
+    "atr_14",
+    "obv_slope_20",
+    "rv_5d",
+    "ret_20d",
+    "mom_5_20",
+    "vol_ratio_5_20",
+    "bb_width_z",
+    "ma_dist_20",
+    "vol_z20",
+    "squeeze_ultra__signal",
+    "squeeze_ultra__squeeze_type",
+    "squeeze_ultra__stack_long",
+    "squeeze_ultra__stack_short",
+    "squeeze_ultra__bb_width_norm",
+    "squeeze_ultra__kc_width_norm"
+  ],
+  "verdict": "DO_NOT_SHIP"
+}

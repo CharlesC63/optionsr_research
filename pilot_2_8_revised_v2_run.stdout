@@ -1,0 +1,26 @@
+/home/user/workspace/optionsr_research/scripts/run_bucket_a_pilot_2_8_revised_v2.py:73: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  f"/home/user/workspace/optionsr_session_log/PILOT_2_8_REVISED_V2_RUN_LOG_{datetime.utcnow().strftime('%Y%m%dT%H%M%SZ')}.log"
+2026-05-12 12:01:38,799 INFO Pilot 2.8-Revised v2 sweep START — 57 tickers, K axis ∈ [3, 5, 10, 20]
+2026-05-12 12:01:38,843 INFO Working frame loaded: 47874 rows across 57 tickers (date 2023-01-03 00:00:00..2026-05-08 00:00:00)
+2026-05-12 12:01:38,903 INFO Base-eligible entry bars (cond1-3 + K=3 cond4): 1847
+2026-05-12 12:01:38,914 INFO Base-eligible entry bars (cond1-3 + K=5 cond4): 1966
+2026-05-12 12:01:38,926 INFO Base-eligible entry bars (cond1-3 + K=10 cond4): 2292
+2026-05-12 12:01:38,938 INFO Base-eligible entry bars (cond1-3 + K=20 cond4): 2810
+2026-05-12 12:01:38,961 INFO PASS 1: scanning axis grid for needed chain dates...
+2026-05-12 12:02:23,771 INFO PASS 1 done. 648 axis combinations, 2368 unique (ticker, date) chains needed
+2026-05-12 12:02:23,900 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 12:02:23,959 INFO Prefetching+indexing 2368 (ticker, date) chain files via dispatcher...
+2026-05-12 12:03:06,396 INFO   prefetched+indexed 1000/2368 (hits=1000)
+2026-05-12 12:04:03,643 INFO   prefetched+indexed 2000/2368 (hits=2000)
+2026-05-12 12:04:29,206 INFO Prefetch+index done. Non-empty: 2368 / 2368
+2026-05-12 12:04:29,299 INFO Evaluating 7776 combos...
+2026-05-12 12:04:59,351 INFO   combos completed: 1129 / 7776
+2026-05-12 12:05:29,405 INFO   combos completed: 2398 / 7776
+2026-05-12 12:05:59,410 INFO   combos completed: 3549 / 7776
+2026-05-12 12:06:29,426 INFO   combos completed: 4531 / 7776
+2026-05-12 12:06:59,453 INFO   combos completed: 5632 / 7776
+2026-05-12 12:07:29,481 INFO   combos completed: 6449 / 7776
+2026-05-12 12:07:59,502 INFO   combos completed: 7450 / 7776
+2026-05-12 12:08:10,817 INFO Leaderboard saved: /home/user/workspace/optionsr_research/pilot_2_8_revised_v2_leaderboard.csv (7776 combos, 0 failed)
+2026-05-12 12:08:11,016 INFO Summary: {'wall_seconds': 392.2, 'combos_total': 7776, 'combos_failed': 0, 'best_sharpe': 2.4700264753456787, 'best_sharpe_x_sqrtN': 1.3102539553902297, 'best_total_pnl': 122736.0, 'max_n_trades': 773, 'log_path': '/home/user/workspace/optionsr_session_log/PILOT_2_8_REVISED_V2_RUN_LOG_20260512T120138Z.log'}
+2026-05-12 12:08:11,016 INFO Pilot 2.8-Revised v2 DONE in 392.2 sec

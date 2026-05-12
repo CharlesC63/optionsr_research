@@ -1,0 +1,9 @@
+{
+  "n_total": 25,
+  "n_kept": 0,
+  "n_killed": 25,
+  "n_killed_by_code_inspection": 22,
+  "n_killed_by_constancy": 16,
+  "n_killed_by_gate_residual": 7,
+  "validated_features": []
+}

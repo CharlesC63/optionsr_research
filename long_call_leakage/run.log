@@ -1,0 +1,227 @@
+2026-05-12 14:04:18,848 INFO ======================================================================
+2026-05-12 14:04:18,848 INFO Long-Call P/L Leakage Decomposition
+2026-05-12 14:04:18,848 INFO ======================================================================
+2026-05-12 14:04:18,860 INFO Loaded backtest2: 382 trades
+2026-05-12 14:04:25,989 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:26,263 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:29,397 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:29,662 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:29,990 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:30,274 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:32,318 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:32,589 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:34,612 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:34,894 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:38,295 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:38,624 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:38,902 INFO Decomposed 382 trades (chain miss entry=0, exit=54)
+2026-05-12 14:04:38,911 INFO Wrote decomposition.parquet  rows=382  cols=31
+2026-05-12 14:04:38,912 INFO IV coverage: entry=382/382  exit=328/382
+2026-05-12 14:04:38,915 INFO Loaded backtest1: 382 directional rows
+2026-05-12 14:04:38,933 INFO 4-way matrix:
+                cell   n  mean_rop  std_rop  mean_iv_change  mean_hold_days  mean_entry_iv  mean_dte  mean_entry_premium  mean_delta
+     DIR_WIN+OPT_WIN 208  0.811280 0.310642        0.275724       12.850962       0.295756 38.504808           14.923101    0.720528
+    DIR_WIN+OPT_LOSS   0       NaN      NaN             NaN             NaN            NaN       NaN                 NaN         NaN
+    DIR_LOSS+OPT_WIN   0       NaN      NaN             NaN             NaN            NaN       NaN                 NaN         NaN
+   DIR_LOSS+OPT_LOSS 129 -0.755178 0.160796        0.040924       14.372093       0.294662 38.286822           18.936085    0.723338
+VERTICAL (label NaN)  45 -0.370719 0.471472        1.534167       29.400000       0.244654 38.333333            9.996111    0.720936
+2026-05-12 14:04:38,953 INFO Leakage signature: {
+  "n_leakage": 0,
+  "n_others": 382,
+  "mean_hold_days_leakage": NaN,
+  "mean_hold_days_others": 15.31413612565445,
+  "mean_iv_change_leakage": NaN,
+  "mean_iv_change_others": 0.2264997580967281,
+  "mean_entry_iv_leakage": NaN,
+  "mean_entry_iv_others": 0.28936687197737093,
+  "mean_dte_leakage": NaN,
+  "mean_dte_others": 38.410994764397905,
+  "mean_entry_premium_leakage": NaN,
+  "mean_rop_leakage": NaN,
+  "mean_theta_decay_leakage": NaN,
+  "mean_vega_pnl_leakage": NaN,
+  "mean_residual_leakage": NaN,
+  "mean_actual_pnl_leakage": NaN,
+  "mean_delta_pnl_leakage": NaN
+}
+2026-05-12 14:04:38,954 INFO Leakage per ticker:
+Empty DataFrame
+Columns: [ticker, n, mean_rop, mean_iv_change, mean_entry_iv, mean_hold_days, sum_pnl_dollar]
+Index: []
+2026-05-12 14:04:38,957 INFO OLS diagnosis: {
+  "n": 328,
+  "r2": 0.7807395898464842,
+  "coef": {
+    "intercept": 97.30943436552205,
+    "delta_pnl": 1.1226575069501479,
+    "vega_term": 6.187335891313838,
+    "theta_decay": -0.7076895301635219
+  },
+  "var_share": {
+    "delta_pnl": 0.9595705456013108,
+    "vega_term": 0.0037363227741621305,
+    "theta_decay": 0.03669313162452717
+  },
+  "mean_abs_contribution_dollar": {
+    "delta_pnl": 1146.792453560382,
+    "vega_term": 35.31700004048491,
+    "theta_decay": 225.52826196789812
+  },
+  "univariate_corr": {
+    "delta_pnl_dollar": 0.8700617234727975,
+    "vega_term": 0.11870523047381529,
+    "theta_decay_dollar": -0.19731914141115992,
+    "iv_change": 0.051587327017005594
+  }
+}
+2026-05-12 14:04:38,966 INFO Counter-factuals: {
+  "base_sharpe": 0.7287045946256147,
+  "base_mean_rop": 0.1430518939939813,
+  "scenarios": {
+    "BASE": {
+      "n": 382,
+      "mean_rop": 0.1430518939939813,
+      "std_rop": 0.7963355852637872,
+      "mean_hold_days": 15.31413612565445,
+      "sharpe": 0.7287045946256147,
+      "sharpe_lift_vs_base": 0.0,
+      "note": "Original 382 trades"
+    },
+    "DELTA_GE_080": {
+      "n": 1,
+      "mean_rop": 1.1151079136690647,
+      "std_rop": 0.0,
+      "mean_hold_days": 6.0,
+      "sharpe": NaN,
+      "sharpe_lift_vs_base": NaN,
+      "note": "Filter to entries where selected delta >= 0.80"
+    },
+    "ENTRY_IV_LE_P75": {
+      "n": 286,
+      "mean_rop": 0.14914445195433532,
+      "std_rop": 0.7626461171493433,
+      "mean_hold_days": 16.02097902097902,
+      "sharpe": 0.7756035418721071,
+      "sharpe_lift_vs_base": 0.04689894724649246,
+      "note": "Drop trades with entry IV > 75th percentile (0.323)"
+    },
+    "ENTRY_IV_LE_P50": {
+      "n": 191,
+      "mean_rop": 0.051850410952447544,
+      "std_rop": 0.7804740258059705,
+      "mean_hold_days": 16.706806282722514,
+      "sharpe": 0.25801639349340516,
+      "sharpe_lift_vs_base": -0.4706882011322095,
+      "note": "Drop trades with entry IV > 50th percentile (0.273)"
+    },
+    "DROP_ABT_KO_BA": {
+      "n": 314,
+      "mean_rop": 0.31353031364204564,
+      "std_rop": 0.7485395837600333,
+      "mean_hold_days": 14.44267515923567,
+      "sharpe": 1.7496098469687562,
+      "sharpe_lift_vs_base": 1.0209052523431414,
+      "note": "Drop ABT, KO, BA (adverse-selection trio)"
+    },
+    "NO_VOL_CRUSH_NEG02": {
+      "n": 290,
+      "mean_rop": 0.33371989290553233,
+      "std_rop": 0.7556448003894718,
+      "mean_hold_days": 13.062068965517241,
+      "sharpe": 1.9398077111533754,
+      "sharpe_lift_vs_base": 1.2111031165277608,
+      "note": "Keep only trades with iv_change >= -0.02 (no >2 vol-pt crush) \u2014 ex-ante infeasible filter, used as upper bound"
+    },
+    "DELTA_GE_080_AND_DROP_BAD": {
+      "n": 1,
+      "mean_rop": 1.1151079136690647,
+      "std_rop": 0.0,
+      "mean_hold_days": 6.0,
+      "sharpe": NaN,
+      "sharpe_lift_vs_base": NaN,
+      "note": "Combination of (A) + dropping ABT/KO/BA"
+    }
+  }
+}
+2026-05-12 14:04:38,967 INFO ======================================================================
+2026-05-12 14:04:38,967 INFO Re-selection counterfactuals (different delta/DTE bands)
+2026-05-12 14:04:38,967 INFO ======================================================================
+2026-05-12 14:04:47,109 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:47,461 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:51,146 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:51,426 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:51,708 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:51,978 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:53,874 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:54,162 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:56,162 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:04:56,459 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:00,081 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:00,362 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:00,631 INFO delta_ge_080_dte_30_45: N=382  mean_delta=0.814  mean_dte=37.3  mean_prem=20.97  mean_rop=0.1166  sharpe=0.6959
+2026-05-12 14:05:08,694 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:08,982 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:12,334 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:12,679 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:13,027 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:13,455 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:15,338 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:15,612 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:17,579 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:17,853 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:21,570 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:21,914 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:22,264 INFO delta_ge_085_dte_30_45: N=382  mean_delta=0.862  mean_dte=37.5  mean_prem=25.22  mean_rop=0.0946  sharpe=0.6517
+2026-05-12 14:05:29,354 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:32,459 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:32,728 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:33,002 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:33,273 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:35,071 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:35,353 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:37,390 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:37,677 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:41,466 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:41,900 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:42,175 INFO delta_ge_070_dte_60_90: N=341  mean_delta=0.735  mean_dte=76.8  mean_prem=23.28  mean_rop=0.1079  sharpe=0.7917
+2026-05-12 14:05:49,293 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:52,511 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:52,790 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:53,057 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:53,353 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:55,425 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:55,700 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:57,609 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:05:57,890 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:01,105 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:01,433 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:01,702 INFO delta_ge_080_dte_60_90: N=341  mean_delta=0.825  mean_dte=76.7  mean_prem=31.78  mean_rop=0.0892  sharpe=0.7963
+2026-05-12 14:06:09,513 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:13,057 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:13,350 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:13,652 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:13,934 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:15,792 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:16,131 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:18,011 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:18,287 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:21,378 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:21,672 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:21,937 INFO delta_ge_085_dte_60_90: N=341  mean_delta=0.872  mean_dte=76.9  mean_prem=37.79  mean_rop=0.0782  sharpe=0.7941
+2026-05-12 14:06:29,454 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:29,742 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:32,923 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:33,234 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:33,497 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:33,785 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:35,619 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:35,886 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:37,807 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:38,085 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:41,548 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:41,813 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:42,096 INFO delta_ge_090_dte_45_90: N=382  mean_delta=0.912  mean_dte=64.4  mean_prem=40.38  mean_rop=0.0668  sharpe=0.7235
+2026-05-12 14:06:44,344 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:06:45,290 INFO Early-exit counterfactual: evaluated=382 short_circuit=144 at_target=111 bailed=127 held_orig=0
+2026-05-12 14:06:45,292 INFO Early-exit Sharpe: 0.7100 (mean_rop=0.1054, hold=11.51d, N=382, bailed=127)
+2026-05-12 14:06:45,300 INFO Wrote summary.json

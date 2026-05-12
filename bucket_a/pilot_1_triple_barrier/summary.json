@@ -1,0 +1,25 @@
+{
+  "n_trades": 558,
+  "n_win": 139,
+  "n_loss": 215,
+  "n_neutral": 204,
+  "n_skipped": 0,
+  "win_rate": 0.3926553672316384,
+  "win_rate_inclusive": 0.24910394265232974,
+  "mean_hold_days_overall": 13.517921146953405,
+  "mean_hold_days_win": 9.143884892086332,
+  "mean_hold_days_loss": 10.195348837209302,
+  "mean_hold_days_neutral": 20.0,
+  "sharpe": 0.8548225253060678,
+  "mean_return": 0.013964799900527928,
+  "median_return": 0.006154385518523309,
+  "return_std": 0.07053490333040666,
+  "exit_reason_breakdown": {
+    "WIN_UPPER": 139,
+    "LOSS_LOWER_PERSISTENCE": 77,
+    "LOSS_LOWER_STRONG": 138,
+    "LOSS_TIE": 0,
+    "NEUTRAL_VERTICAL": 204,
+    "NEUTRAL_END_OF_DATA": 0
+  }
+}

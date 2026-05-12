@@ -1,0 +1,19 @@
+{
+  "cell_name": "f3_b3_bull",
+  "family": "confirmation",
+  "filter_desc": "b3__b3_bull == True",
+  "n": 175,
+  "sharpe": 1.042144030351887,
+  "sx_deflated_558": 0.583619333114539,
+  "hit": 0.42857142857142855,
+  "mean_rop": 1.4561189737291431,
+  "std_rop": 5.713909343593169,
+  "mean_hold": 15.06857142857143,
+  "max_dd": -17.5986954735358,
+  "total_pnl": 94.62300000000002,
+  "exit_reason_breakdown": {
+    "policy": 79,
+    "stop": 68,
+    "time": 28
+  }
+}

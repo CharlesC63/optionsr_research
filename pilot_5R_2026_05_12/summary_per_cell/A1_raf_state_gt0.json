@@ -1,0 +1,22 @@
+{
+  "cell_name": "A1_raf_state_gt0",
+  "family": "A_regime_soft",
+  "filter_desc": "raf__state > 0",
+  "n": 177,
+  "sharpe": 1.6934982085935566,
+  "sx_deflated_558": 0.9537933173918905,
+  "hit": 0.4858757062146893,
+  "mean_rop": 0.7630698073236971,
+  "std_rop": 1.9597222866993071,
+  "mean_hold": 13.322033898305085,
+  "max_dd": -13.198140850941641,
+  "total_pnl": 64.45499999999899,
+  "exit_reason_breakdown": {
+    "policy": 89,
+    "stop": 69,
+    "time": 19
+  },
+  "avg_raf_state_at_entry": 2.389830508474576,
+  "avg_raf_adx_at_entry": 17.652132034301758,
+  "retention_pct": 0.18209876543209877
+}

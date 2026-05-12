@@ -1,0 +1,21 @@
+{
+  "cell_name": "spr_L15_S25_dte20_exit_squeeze_ultra_exit",
+  "family": "spread",
+  "exit_policy": "squeeze_ultra_exit",
+  "long_atr": 1.5,
+  "short_atr": 2.5,
+  "dte": "20",
+  "delta": null,
+  "n": 972,
+  "hit": 0.38065843621399176,
+  "mean_rop": 0.08038160255599543,
+  "std_rop": 1.0575809379094192,
+  "mean_hold": 3.269547325102881,
+  "sharpe": 0.6672667776674511,
+  "sx_deflated_558": 0.8806747310507382,
+  "max_dd": -33.2529735122597,
+  "total_pnl": 9.079999999999742,
+  "exit_reason_breakdown": {
+    "policy": 972
+  }
+}

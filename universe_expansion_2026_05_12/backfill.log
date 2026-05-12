@@ -1,0 +1,12 @@
+[2026-05-12T14:44:17Z] [INFO] === api_adapter_v1 start === tickers=['AMGN', 'BKNG', 'BLK', 'BMY', 'CMCSA', 'COIN', 'CRWD', 'DDOG', 'DE', 'DHR', 'DIS', 'EMR', 'EOG', 'F', 'FCX', 'FTNT', 'GD', 'GILD', 'GM', 'HON', 'HPE', 'ISRG', 'LMT', 'MCD', 'MDT', 'MMM', 'MPC', 'NEM', 'NKE', 'NOC', 'NOW', 'NXPI', 'OXY', 'PANW', 'PEP', 'PFE', 'PLTR', 'PYPL', 'RTX', 'SBUX', 'SCHW', 'SLB', 'T', 'TMO', 'TMUS', 'UBER', 'UNP', 'USB', 'ZTS'] start=2024-01-02 end=2026-05-08 workers=6 dry_run=False
+[2026-05-12T14:44:17Z] [INFO] plan: 49 tickers × 590 trading days = 28910 (ticker, date) pairs; batched 5/call -> ~5900 API calls; budget 800/min
+[2026-05-12T14:44:17Z] [INFO] ticker batches: [['AMGN', 'BKNG', 'BLK', 'BMY', 'CMCSA'], ['COIN', 'CRWD', 'DDOG', 'DE', 'DHR'], ['DIS', 'EMR', 'EOG', 'F', 'FCX'], ['FTNT', 'GD', 'GILD', 'GM', 'HON'], ['HPE', 'ISRG', 'LMT', 'MCD', 'MDT'], ['MMM', 'MPC', 'NEM', 'NKE', 'NOC'], ['NOW', 'NXPI', 'OXY', 'PANW', 'PEP'], ['PFE', 'PLTR', 'PYPL', 'RTX', 'SBUX'], ['SCHW', 'SLB', 'T', 'TMO', 'TMUS'], ['UBER', 'UNP', 'USB', 'ZTS']]
+[2026-05-12T14:44:19Z] [INFO] progress: done=1/5900 calls=4 (200=4 404=0 err=0) rows=7184 files=8 skipped=0 elapsed=1.4s
+[2026-05-12T14:44:49Z] [INFO] progress: done=160/5900 calls=160 (200=160 404=0 err=0) rows=976918 files=784 skipped=0 elapsed=31.5s
+[2026-05-12T14:45:19Z] [INFO] progress: done=324/5900 calls=324 (200=324 404=0 err=0) rows=1979592 files=1588 skipped=0 elapsed=61.7s
+[2026-05-12T14:45:49Z] [INFO] progress: done=481/5900 calls=481 (200=481 404=0 err=0) rows=2961804 files=2357 skipped=0 elapsed=91.7s
+[2026-05-12T14:46:19Z] [INFO] progress: done=641/5900 calls=642 (200=642 404=0 err=0) rows=3996908 files=3143 skipped=0 elapsed=122.0s
+[2026-05-12T14:46:49Z] [INFO] progress: done=800/5900 calls=802 (200=802 404=0 err=0) rows=5031832 files=3921 skipped=0 elapsed=152.0s
+[2026-05-12T14:47:20Z] [INFO] progress: done=962/5900 calls=964 (200=964 404=0 err=0) rows=6102352 files=4720 skipped=0 elapsed=182.2s
+[2026-05-12T14:47:50Z] [INFO] progress: done=1123/5900 calls=1123 (200=1123 404=0 err=0) rows=7132848 files=5503 skipped=0 elapsed=212.3s
+[2026-05-12T14:48:20Z] [INFO] progress: done=1281/5900 calls=1282 (200=1282 404=0 err=0) rows=8158554 files=6277 skipped=0 elapsed=242.7s

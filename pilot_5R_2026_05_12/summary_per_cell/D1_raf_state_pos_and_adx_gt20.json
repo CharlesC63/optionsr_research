@@ -1,0 +1,22 @@
+{
+  "cell_name": "D1_raf_state_pos_and_adx_gt20",
+  "family": "D_composite",
+  "filter_desc": "raf__state > 0 AND raf__adx_value > 20",
+  "n": 53,
+  "sharpe": 2.3911984451492714,
+  "sx_deflated_558": 0.736947338903025,
+  "hit": 0.6037735849056604,
+  "mean_rop": 0.8811737206608197,
+  "std_rop": 1.6847431262891213,
+  "mean_hold": 12.056603773584905,
+  "max_dd": -4.376553302812296,
+  "total_pnl": 14.369999999999001,
+  "exit_reason_breakdown": {
+    "policy": 35,
+    "stop": 13,
+    "time": 5
+  },
+  "avg_raf_state_at_entry": 2.150943396226415,
+  "avg_raf_adx_at_entry": 25.822479248046875,
+  "retention_pct": 0.05452674897119342
+}

@@ -1,0 +1,28 @@
+{
+  "combo_id": 1,
+  "params": {
+    "entry_zone_atr_mult": 1.0,
+    "momentum_color_filter": [
+      0,
+      3
+    ],
+    "require_momentum_increasing": true,
+    "squeeze_compression_bbkc_threshold": 1.0,
+    "target_atr_mult": 3.0,
+    "target_exit_type": "trailing_keltner_pullback",
+    "stop_atr_mult": 2.0,
+    "stop_persistence_days": 2,
+    "vertical_days": 20
+  },
+  "n_gate_firings": 542,
+  "n_trades": 542,
+  "win_rate": 0.5434380776340111,
+  "mean_hold": 17.974169741697416,
+  "sharpe": 0.36031109138094247,
+  "sortino": 0.3919856351449186,
+  "sharpe_x_sqrtN_ratio": 0.3551077698856224,
+  "rank_sharpe": 247,
+  "rank_sortino": 242,
+  "rank_sharpe_x_sqrtN": 211,
+  "skipped_below_min": false
+}

@@ -1,0 +1,71 @@
+{
+  "matrix_path": "/home/user/workspace/optionsr_research/feature_matrix_v3_regime_expanded.parquet",
+  "n_columns": 379,
+  "class_counts": {
+    "CLEAN": 283,
+    "LEAK_HIGH": 86,
+    "LEAK_LOW": 10,
+    "UNKNOWN": 0,
+    "TOTAL": 379
+  },
+  "gate_verdict": {
+    "verdict": "GO",
+    "any_leak_high": false,
+    "any_leak_low": false,
+    "any_unknown": false,
+    "any_missing": false,
+    "conditions": {
+      "ema_stack": {
+        "inputs": [
+          "b3__ema_8",
+          "b3__ema_21",
+          "b3__ema_34",
+          "b3__ema_55",
+          "ema_89_derived"
+        ],
+        "classification_per_input": {
+          "b3__ema_8": "CLEAN",
+          "b3__ema_21": "CLEAN",
+          "b3__ema_34": "CLEAN",
+          "b3__ema_55": "CLEAN",
+          "ema_89_derived": "CLEAN"
+        },
+        "worst": "CLEAN"
+      },
+      "keltner_zone": {
+        "inputs": [
+          "close",
+          "b3__ema_21",
+          "atr_21_derived"
+        ],
+        "classification_per_input": {
+          "close": "CLEAN",
+          "b3__ema_21": "CLEAN",
+          "atr_21_derived": "CLEAN"
+        },
+        "worst": "CLEAN"
+      },
+      "regime_gate": {
+        "inputs": [
+          "regime_bucket_a_gate"
+        ],
+        "classification_per_input": {
+          "regime_bucket_a_gate": "CLEAN"
+        },
+        "worst": "CLEAN"
+      },
+      "squeeze_compression": {
+        "inputs": [
+          "sqz_u__squeeze_type",
+          "sqz_u__is_squeeze_over"
+        ],
+        "classification_per_input": {
+          "sqz_u__squeeze_type": "CLEAN",
+          "sqz_u__is_squeeze_over": "CLEAN"
+        },
+        "worst": "CLEAN"
+      }
+    },
+    "pilot_1_rerun_invalidated": false
+  }
+}

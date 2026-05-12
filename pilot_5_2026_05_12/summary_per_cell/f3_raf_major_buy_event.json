@@ -1,0 +1,19 @@
+{
+  "cell_name": "f3_raf_major_buy_event",
+  "family": "confirmation",
+  "filter_desc": "raf__major_buy_event == True",
+  "n": 120,
+  "sharpe": 1.3787734612112281,
+  "sx_deflated_558": 0.6393908824055202,
+  "hit": 0.43333333333333335,
+  "mean_rop": 0.6404562949641068,
+  "std_rop": 2.02959735369139,
+  "mean_hold": 13.2,
+  "max_dd": -11.718774819354934,
+  "total_pnl": 33.32999999999957,
+  "exit_reason_breakdown": {
+    "stop": 56,
+    "policy": 51,
+    "time": 13
+  }
+}

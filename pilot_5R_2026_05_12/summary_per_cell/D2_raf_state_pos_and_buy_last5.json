@@ -1,0 +1,22 @@
+{
+  "cell_name": "D2_raf_state_pos_and_buy_last5",
+  "family": "D_composite",
+  "filter_desc": "raf__state > 0 AND raf__major_buy_event in last 5 days",
+  "n": 147,
+  "sharpe": 1.4427744352016043,
+  "sx_deflated_558": 0.7405254799210719,
+  "hit": 0.4489795918367347,
+  "mean_rop": 0.6383054648287636,
+  "std_rop": 1.9591743356410796,
+  "mean_hold": 12.850340136054422,
+  "max_dd": -11.718774819354934,
+  "total_pnl": 35.94999999999901,
+  "exit_reason_breakdown": {
+    "policy": 68,
+    "stop": 63,
+    "time": 16
+  },
+  "avg_raf_state_at_entry": 2.6530612244897958,
+  "avg_raf_adx_at_entry": 17.2846736907959,
+  "retention_pct": 0.15123456790123457
+}

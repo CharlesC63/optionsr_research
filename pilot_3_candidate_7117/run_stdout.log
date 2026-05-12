@@ -1,0 +1,76 @@
+/home/user/workspace/optionsr_research/pilot_3_candidate_7117/pilot_3_run.py:49: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  TS = datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
+2026-05-12 12:16:52,532 INFO ======================================================================
+2026-05-12 12:16:52,532 INFO Pilot 3 LGBM — Candidate 1 (combo 7117)
+2026-05-12 12:16:52,532 INFO Output dir: /home/user/workspace/optionsr_research/pilot_3_candidate_7117
+2026-05-12 12:16:52,533 INFO Run log: /home/user/workspace/optionsr_session_log/PILOT_3_CANDIDATE_7117_RUN_LOG_20260512T121652Z.log
+2026-05-12 12:16:52,533 INFO ======================================================================
+2026-05-12 12:16:52,533 INFO Loading feature matrix from /home/user/workspace/optionsr_research/feature_matrix_v3_regime_expanded_leakfree.parquet
+2026-05-12 12:16:52,737 INFO   feature matrix: (89034, 379)
+2026-05-12 12:16:52,745 INFO Loading trades from /home/user/workspace/optionsr_research/pilot_2_8_revised_v2_runs/combo_07117.parquet
+2026-05-12 12:16:52,751 INFO   trades: (601, 20), P&L sum=$97,099, mean=$161.56
+2026-05-12 12:16:52,751 INFO   win rate: 0.481
+2026-05-12 12:16:52,751 INFO Loading v2 survivors from /home/user/workspace/optionsr_research/bucket_a/pilot_2_v2/top_25_orthogonal.parquet
+2026-05-12 12:16:52,753 INFO   v2 survivor features (15): ['b3__sma50_slope_pct', 'ema__snw_state', 'raf__major_buy_value', 'rsi_14_z20', 'tr__tr_falling_3', 'sqz_u__bb_kc_ratio', 'momcont__vol_avg_50', 'ema__sp_state', 'b3__big3_squeeze_on', 'rv_60d', 'qp__l2', 'sr__sr_bearaccel_3', 'b3__sn_close_lt_sma200', 'ema__stack_state_unreliable', 'b3__sn_close_lt_sma50']
+2026-05-12 12:16:52,754 INFO Computing regime_just_turned_up_lookback_N features (N=3,5,10)
+2026-05-12 12:16:52,836 INFO   regime_just_turned_up_lookback_3: 4028 positive rows (4.52%)
+2026-05-12 12:16:52,842 INFO   regime_just_turned_up_lookback_5: 5936 positive rows (6.67%)
+2026-05-12 12:16:52,848 INFO   regime_just_turned_up_lookback_10: 9010 positive rows (10.12%)
+2026-05-12 12:16:52,855 INFO   357 candidate legacy numeric features (post-exclusions)
+2026-05-12 12:16:52,855 INFO   added 69 no-prefix headline features
+2026-05-12 12:16:52,855 INFO   family b3: added 2 (pool 39)
+2026-05-12 12:16:52,855 INFO   family ema: added 2 (pool 11)
+2026-05-12 12:16:52,855 INFO   family tr: added 2 (pool 35)
+2026-05-12 12:16:52,855 INFO   family sr: added 2 (pool 54)
+2026-05-12 12:16:52,855 INFO   family qp: added 2 (pool 35)
+2026-05-12 12:16:52,855 INFO   family hilo: added 2 (pool 28)
+2026-05-12 12:16:52,855 INFO   legacy feature count: 80
+2026-05-12 12:16:52,855 INFO Total raw feature pool: 102
+2026-05-12 12:16:52,882 INFO Feature lookup: 601/601 trade entries have at least one feature value
+/home/user/workspace/optionsr_research/pilot_3_candidate_7117/pilot_3_run.py:195: Pandas4Warning: is_categorical_dtype is deprecated and will be removed in a future version. Use isinstance(dtype, pd.CategoricalDtype) instead
+  if X[c].dtype == object or pd.api.types.is_categorical_dtype(X[c]):
+2026-05-12 12:16:52,894 INFO Drop 42 features with NaN rate > 30%
+2026-05-12 12:16:52,910 INFO   drop 8 constant cols
+2026-05-12 12:16:52,929 INFO Drop 4 features collinear above |rho|>0.95
+2026-05-12 12:16:52,930 INFO Final feature count: 48
+2026-05-12 12:16:52,930 INFO Saved feature_pool_meta.json (kept 48 features)
+2026-05-12 12:16:52,930 INFO X shape: (601, 48), y_class positive rate: 0.481
+2026-05-12 12:16:52,943 INFO CPCV: 6 folds, 2 test per split → 15 splits
+2026-05-12 12:16:52,943 INFO   fold sizes: [100, 100, 100, 100, 100, 101]
+2026-05-12 12:16:52,943 INFO   paths constructed: 5 (requested 8, max possible 5)
+2026-05-12 12:16:52,944 INFO Starting Optuna study (50 trials)…
+2026-05-12 12:18:44,373 INFO Optuna best trial: value=0.5066
+2026-05-12 12:18:44,383 INFO   best params: {'n_estimators': 351, 'learning_rate': 0.11032042285330336, 'max_depth': 6, 'num_leaves': 20, 'min_child_samples': 13, 'reg_alpha': 0.3308362325523281, 'reg_lambda': 0.11188493874914204, 'colsample_bytree': 0.9186396811709556, 'subsample': 0.519073837259077}
+2026-05-12 12:18:44,383 INFO Final CPCV evaluation with best params…
+2026-05-12 12:18:48,528 INFO   mean AUC: 0.5066
+2026-05-12 12:18:48,528 INFO   mean IC:  -0.0375
+2026-05-12 12:18:48,535 INFO   mean Sharpe (annualized): 0.3336
+2026-05-12 12:18:48,535 INFO   Sharpe std across paths: 0.4962
+2026-05-12 12:18:48,538 INFO Saved CPCV paths CSV
+2026-05-12 12:18:49,046 INFO Saved final model pickle
+2026-05-12 12:18:49,626 INFO Saved feature importance plot
+2026-05-12 12:18:49,634 INFO Computing SHAP values…
+2026-05-12 12:18:51,687 INFO Saved SHAP summary plot
+2026-05-12 12:18:51,688 INFO ============================================================
+2026-05-12 12:18:51,688 INFO AFML 5/5 GATES
+2026-05-12 12:18:51,688 INFO ============================================================
+2026-05-12 12:18:51,707 INFO Running synthetic null test (10 label shuffles)…
+2026-05-12 12:19:34,938 INFO   null AUCs: mean=0.5006, max=0.5313, observed=0.5066, p=0.5455
+2026-05-12 12:19:34,938 INFO Computing PBO across trials…
+2026-05-12 12:19:34,959 INFO   PBO = 0.3400
+2026-05-12 12:19:34,959 INFO 
+Gate 1 (AUC≥0.65): 0.5066 → FAIL
+2026-05-12 12:19:34,959 INFO Gate 2 (IC≥0.20):  -0.0375 → FAIL
+2026-05-12 12:19:34,959 INFO Gate 3 (IR≥1.5):   0.6611 → FAIL
+2026-05-12 12:19:34,959 INFO Gate 4 (Sharpe≥1.0 & >0.855): 0.3336 → FAIL
+2026-05-12 12:19:34,959 INFO Gate 5 (DSR≥0.95 & null p<0.05 & PBO≤0.50):
+2026-05-12 12:19:34,960 INFO    DSR p = 0.0030 FAIL
+2026-05-12 12:19:34,960 INFO    null p = 0.5455 FAIL
+2026-05-12 12:19:34,960 INFO    PBO = 0.3400 PASS
+2026-05-12 12:19:34,960 INFO    Gate 5 overall: FAIL
+2026-05-12 12:19:34,960 INFO 
+Overall: NO-SHIP
+2026-05-12 12:19:34,961 INFO Saved results.json
+2026-05-12 12:19:34,963 INFO Saved /home/user/workspace/optionsr_session_log/PILOT_3_CANDIDATE_7117_RESULTS_2026_05_12.md
+2026-05-12 12:19:34,966 INFO Total runtime: 162.4s
+2026-05-12 12:19:34,966 INFO DONE

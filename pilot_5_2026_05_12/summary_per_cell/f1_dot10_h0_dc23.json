@@ -1,0 +1,26 @@
+{
+  "cell_name": "f1_dot10_h0_dc23",
+  "family": "entry_threshold",
+  "dot_count_min": 10,
+  "histogram_color_filter": [
+    0
+  ],
+  "dot_color_filter": [
+    2,
+    3
+  ],
+  "n": 241,
+  "sharpe": 1.8476116244619019,
+  "sx_deflated_558": 1.214233212527617,
+  "hit": 0.5767634854771784,
+  "mean_rop": 1.0119950908566417,
+  "std_rop": 2.3101743261118735,
+  "mean_hold": 14.16597510373444,
+  "max_dd": -16.48710460915217,
+  "total_pnl": 181.88500000000022,
+  "exit_reason_breakdown": {
+    "policy": 142,
+    "stop": 73,
+    "time": 26
+  }
+}

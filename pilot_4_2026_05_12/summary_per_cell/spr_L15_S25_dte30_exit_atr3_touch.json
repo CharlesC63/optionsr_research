@@ -1,0 +1,23 @@
+{
+  "cell_name": "spr_L15_S25_dte30_exit_atr3_touch",
+  "family": "spread",
+  "exit_policy": "atr3_touch",
+  "long_atr": 1.5,
+  "short_atr": 2.5,
+  "dte": "30",
+  "delta": null,
+  "n": 972,
+  "hit": 0.5318930041152263,
+  "mean_rop": 0.5956951474068244,
+  "std_rop": 4.991148546353421,
+  "mean_hold": 14.668724279835391,
+  "sharpe": 0.49468377291459187,
+  "sx_deflated_558": 0.6528955333122284,
+  "max_dd": -47.12015554775337,
+  "total_pnl": 366.48299999999927,
+  "exit_reason_breakdown": {
+    "policy": 512,
+    "stop": 355,
+    "time": 105
+  }
+}

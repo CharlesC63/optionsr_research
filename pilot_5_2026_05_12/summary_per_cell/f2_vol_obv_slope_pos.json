@@ -1,0 +1,19 @@
+{
+  "cell_name": "f2_vol_obv_slope_pos",
+  "family": "volume_filter",
+  "filter_desc": "obv_slope_20 > 0",
+  "n": 555,
+  "sharpe": 1.2221970595773435,
+  "sx_deflated_558": 1.218907155737511,
+  "hit": 0.5081081081081081,
+  "mean_rop": 1.0373400719324177,
+  "std_rop": 3.588265000816184,
+  "mean_hold": 14.0990990990991,
+  "max_dd": -34.936988928182814,
+  "total_pnl": 179.3029999999994,
+  "exit_reason_breakdown": {
+    "policy": 290,
+    "stop": 211,
+    "time": 54
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "cell_name": "f2_vol_zscore20_pos",
+  "family": "volume_filter",
+  "filter_desc": "vol__zscore_20 > 0",
+  "n": 294,
+  "sharpe": 2.133786952445686,
+  "sx_deflated_558": 1.5488437975725564,
+  "hit": 0.5714285714285714,
+  "mean_rop": 0.9614639699234554,
+  "std_rop": 1.9948488491436644,
+  "mean_hold": 12.857142857142858,
+  "max_dd": -15.780554314110837,
+  "total_pnl": 175.8299999999997,
+  "exit_reason_breakdown": {
+    "policy": 172,
+    "stop": 103,
+    "time": 19
+  }
+}

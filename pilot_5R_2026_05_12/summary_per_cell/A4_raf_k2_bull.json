@@ -1,0 +1,22 @@
+{
+  "cell_name": "A4_raf_k2_bull",
+  "family": "A_regime_soft",
+  "filter_desc": "raf__k2_regime == 1",
+  "n": 818,
+  "sharpe": 1.444173856904441,
+  "sx_deflated_558": 1.7485539286472689,
+  "hit": 0.5317848410757946,
+  "mean_rop": 1.1344015901329094,
+  "std_rop": 3.2399972199894593,
+  "mean_hold": 14.811735941320293,
+  "max_dd": -41.46271478818039,
+  "total_pnl": 589.0430000000002,
+  "exit_reason_breakdown": {
+    "policy": 431,
+    "stop": 299,
+    "time": 88
+  },
+  "avg_raf_state_at_entry": -0.5158924205378973,
+  "avg_raf_adx_at_entry": 17.30519676208496,
+  "retention_pct": 0.8415637860082305
+}

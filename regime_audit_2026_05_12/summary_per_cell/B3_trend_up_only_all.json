@@ -1,0 +1,22 @@
+{
+  "cell_name": "B3_trend_up_only_all",
+  "family": "B_tighten",
+  "filter_desc": "strictest: trend==UP AND vol in {LOW,MID} AND traj in {STABLE,COMPRESSING}",
+  "n": 491,
+  "sharpe": 1.1523316077391461,
+  "sx_deflated_558": 1.0809388374979654,
+  "hit": 0.5132382892057027,
+  "mean_rop": 1.04413936793297,
+  "std_rop": 3.726872493120986,
+  "mean_hold": 14.896130346232178,
+  "max_dd": -35.512604573154704,
+  "total_pnl": 249.1929999999996,
+  "exit_reason_breakdown": {
+    "policy": 252,
+    "stop": 191,
+    "time": 48
+  },
+  "gate_activation_rate": 0.37652799603010506,
+  "retention_pct": 0.37856592135697764,
+  "n_no_regime_reference": 1297
+}

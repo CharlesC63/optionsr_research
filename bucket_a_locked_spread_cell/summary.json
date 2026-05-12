@@ -1,0 +1,208 @@
+{
+  "generated_utc": "2026-05-12T14:16:17.807857+00:00",
+  "cell_id": "B_spr_L15_S30_dte20",
+  "locked_spec_path": "/home/user/workspace/BUCKET_A_LOCKED_SPEC_2026_05_12.md",
+  "locked_spec_sha256": "e4b7647977cf090dd963fe9bbb832c030e7db74e96d3d7c5aebafd327965130a",
+  "source_trades_path": "/home/user/workspace/optionsr_research/instrument_sweep_2026_05_12/trades_per_cell/B_spr_L15_S30_dte20.parquet",
+  "source_trades_sha256": "c8ee69b934b1a5eb2a808b7421d4577e51e025c9b0753fb695fda895fd91fa4a",
+  "sharpe_formula": "(mean_rop / std_rop(ddof=0)) * sqrt(252 / mean_hold_days)",
+  "dropped_tickers": [
+    "ABT",
+    "BA",
+    "KO"
+  ],
+  "full_universe_metrics": {
+    "label": "full_57_universe_382",
+    "n": 382,
+    "n_tickers": 33,
+    "win_rate": 0.5471204188481675,
+    "mean_rop": 1.091941014267405,
+    "std_rop": 2.1679850280896122,
+    "mean_hold_days": 15.31413612565445,
+    "sharpe": 2.0431343194989906,
+    "sx_sqrt_n_over_558": 1.6904856981383651,
+    "max_drawdown": -37.605633107982214
+  },
+  "post_drop_metrics": {
+    "label": "post_drop_54_universe",
+    "n": 314,
+    "n_tickers": 30,
+    "win_rate": 0.6464968152866242,
+    "mean_rop": 1.492602082666297,
+    "std_rop": 2.1541982134531095,
+    "mean_hold_days": 14.44267515923567,
+    "sharpe": 2.894241927286017,
+    "sx_sqrt_n_over_558": 2.171113636896464,
+    "max_drawdown": -12.46236702013016
+  },
+  "drop_only_metrics": {
+    "label": "ABT_BA_KO_only",
+    "n": 68,
+    "n_tickers": 3,
+    "win_rate": 0.08823529411764706,
+    "mean_rop": -0.7581703898098294,
+    "std_rop": 0.9006335969549931,
+    "mean_hold_days": 19.33823529411765,
+    "sharpe": -3.038858832308235,
+    "sx_sqrt_n_over_558": -1.0608351043438986,
+    "max_drawdown": -56.027155134519376
+  },
+  "other_54_metrics": {
+    "label": "other_54_tickers",
+    "n": 314,
+    "n_tickers": 30,
+    "win_rate": 0.6464968152866242,
+    "mean_rop": 1.492602082666297,
+    "std_rop": 2.1541982134531095,
+    "mean_hold_days": 14.44267515923567,
+    "sharpe": 2.894241927286017,
+    "sx_sqrt_n_over_558": 2.171113636896464,
+    "max_drawdown": -12.46236702013016
+  },
+  "drop_cumulative_rop_share_of_total": -0.12359849715294247,
+  "top5_by_sharpe_contribution": [
+    "GS",
+    "WMT",
+    "BAC",
+    "GE",
+    "C"
+  ],
+  "bottom5_by_sharpe_contribution": [
+    "CRM",
+    "AMAT",
+    "BA",
+    "KO",
+    "ABT"
+  ],
+  "ABT_BA_KO_in_bottom5": {
+    "ABT": true,
+    "BA": true,
+    "KO": true
+  },
+  "bottom2_non_ABT_BA_KO": [
+    "AMAT",
+    "CRM"
+  ],
+  "year_breakdown": [
+    {
+      "label": "year_2024",
+      "n": 151,
+      "n_tickers": 23,
+      "win_rate": 0.6423841059602649,
+      "mean_rop": 1.4784012311566987,
+      "std_rop": 2.2268849420022945,
+      "mean_hold_days": 14.3841059602649,
+      "sharpe": 2.7787749201820344,
+      "sx_sqrt_n_over_558": 1.4455221295099936,
+      "max_drawdown": -7.363041125541123,
+      "entry_year": 2024
+    },
+    {
+      "label": "year_2025",
+      "n": 151,
+      "n_tickers": 23,
+      "win_rate": 0.6821192052980133,
+      "mean_rop": 1.6516625183910705,
+      "std_rop": 2.069339256494667,
+      "mean_hold_days": 14.66225165562914,
+      "sharpe": 3.308945029923912,
+      "sx_sqrt_n_over_558": 1.7213172723517252,
+      "max_drawdown": -12.394565322817215,
+      "entry_year": 2025
+    },
+    {
+      "label": "year_2026",
+      "n": 12,
+      "n_tickers": 6,
+      "win_rate": 0.25,
+      "mean_rop": -0.3302143520413296,
+      "std_rop": 1.2246718315626504,
+      "mean_hold_days": 12.416666666666666,
+      "sharpe": -1.214713827858097,
+      "sx_sqrt_n_over_558": -0.1781342784319347,
+      "max_drawdown": -4.474281310250754,
+      "entry_year": 2026
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "full_57_universe",
+      "n": 382,
+      "n_tickers": 33,
+      "win_rate": 0.5471204188481675,
+      "mean_rop": 1.091941014267405,
+      "std_rop": 2.1679850280896122,
+      "mean_hold_days": 15.31413612565445,
+      "sharpe": 2.0431343194989906,
+      "sx_sqrt_n_over_558": 1.6904856981383651,
+      "max_drawdown": -37.605633107982214,
+      "dropped": ""
+    },
+    {
+      "label": "drop_ABT",
+      "n": 352,
+      "n_tickers": 32,
+      "win_rate": 0.5880681818181818,
+      "mean_rop": 1.2561593271513174,
+      "std_rop": 2.167440745045315,
+      "mean_hold_days": 14.840909090909092,
+      "sharpe": 2.388182502713786,
+      "sx_sqrt_n_over_558": 1.8968008884072227,
+      "max_drawdown": -27.431042515311162,
+      "dropped": "ABT"
+    },
+    {
+      "label": "drop_ABT_BA",
+      "n": 335,
+      "n_tickers": 31,
+      "win_rate": 0.6119402985074627,
+      "mean_rop": 1.347211682053431,
+      "std_rop": 2.1641505958169716,
+      "mean_hold_days": 14.617910447761194,
+      "sharpe": 2.5846752454150166,
+      "sx_sqrt_n_over_558": 2.0026787399713273,
+      "max_drawdown": -27.431042515311162,
+      "dropped": "ABT,BA"
+    },
+    {
+      "label": "drop_ABT_BA_KO",
+      "n": 314,
+      "n_tickers": 30,
+      "win_rate": 0.6464968152866242,
+      "mean_rop": 1.492602082666297,
+      "std_rop": 2.1541982134531095,
+      "mean_hold_days": 14.44267515923567,
+      "sharpe": 2.894241927286017,
+      "sx_sqrt_n_over_558": 2.171113636896464,
+      "max_drawdown": -12.46236702013016,
+      "dropped": "ABT,BA,KO"
+    },
+    {
+      "label": "drop_ABT_BA_KO_plus_bottom2",
+      "n": 303,
+      "n_tickers": 28,
+      "win_rate": 0.66996699669967,
+      "mean_rop": 1.5832210025399158,
+      "std_rop": 2.138833542383588,
+      "mean_hold_days": 14.676567656765677,
+      "sharpe": 3.0672740193874586,
+      "sx_sqrt_n_over_558": 2.2602516285255407,
+      "max_drawdown": -12.46236702013016,
+      "dropped": "ABT,BA,KO,AMAT,CRM"
+    }
+  ],
+  "direct_sharpe_verification": {
+    "mean_rop": 1.492602082666297,
+    "std_rop_ddof0": 2.1541982134531095,
+    "mean_hold_days": 14.44267515923567,
+    "mu_over_sd": 0.6928805684383632,
+    "sqrt_252_over_h": 4.177115161144083,
+    "sharpe_direct": 2.894241927286017,
+    "sharpe_via_helper": 2.894241927286017,
+    "diff": 0.0
+  },
+  "post_drop_trades_path": "/home/user/workspace/optionsr_research/bucket_a_locked_spread_cell/trades_post_drop_v1.parquet",
+  "post_drop_signals_path": "/home/user/workspace/optionsr_research/bucket_a_locked_spread_cell/entry_signals_post_drop_v1.parquet",
+  "n_trades_post_drop": 314,
+  "n_tickers_post_drop": 30
+}

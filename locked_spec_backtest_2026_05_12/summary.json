@@ -1,0 +1,53 @@
+{
+  "filter_funnel": {
+    "bars_in_window": 33453,
+    "after_regime": 23655,
+    "after_ema_stack": 13352,
+    "after_entry_zone": 3987,
+    "after_squeeze_color": 1702,
+    "after_dot_count_min5": 1036,
+    "after_histogram": 382
+  },
+  "trade_paths_n": 382,
+  "backtest1": {
+    "n": 382,
+    "n_target": 208,
+    "n_stop": 129,
+    "n_vertical": 45,
+    "hit_rate": 0.6172106824925816,
+    "mean_hold_label_1": 12.850961538461538,
+    "mean_hold_label_0": 14.372093023255815
+  },
+  "backtest2": {
+    "name": "long_call",
+    "n": 382,
+    "win_rate": 0.5759162303664922,
+    "mean_rop": 0.1430518939939813,
+    "std_rop": 0.7963355852637872,
+    "mean_hold_days": 15.31413612565445,
+    "sharpe_correct": 0.7287045946256147,
+    "sx_baseline": 0.6029288841295513,
+    "exit_distribution": {
+      "target": 208,
+      "stop": 129,
+      "vertical": 45
+    }
+  },
+  "backtest3": {
+    "name": "spread",
+    "n": 181,
+    "win_rate": 0.4861878453038674,
+    "mean_rop": 0.6700224013217145,
+    "std_rop": 2.165103904846423,
+    "mean_hold_days": 17.099447513812155,
+    "sharpe_correct": 1.1880092191982934,
+    "sx_baseline": 0.676615587863603,
+    "exit_distribution": {
+      "target": 90,
+      "stop": 62,
+      "vertical": 29
+    }
+  },
+  "baseline_pilot_2_8_v2_combo_7117_sharpe": 1.26,
+  "annualization_formula": "(rop.mean() / rop.std(ddof=0)) * sqrt(252 / mean_hold_days)"
+}

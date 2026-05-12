@@ -1,0 +1,22 @@
+{
+  "cell_name": "A1_no_regime",
+  "family": "A_remove",
+  "filter_desc": "no regime filter at all",
+  "n": 1297,
+  "sharpe": 1.4427118098447804,
+  "sx_deflated_558": 2.1995430952905415,
+  "hit": 0.5065535851966075,
+  "mean_rop": 1.0161004057628853,
+  "std_rop": 2.896310195218049,
+  "mean_hold": 14.90131071703932,
+  "max_dd": -63.89359628736349,
+  "total_pnl": 868.3579999999993,
+  "exit_reason_breakdown": {
+    "policy": 655,
+    "stop": 475,
+    "time": 167
+  },
+  "gate_activation_rate": 1.0,
+  "retention_pct": 1.0,
+  "n_no_regime_reference": 1297
+}

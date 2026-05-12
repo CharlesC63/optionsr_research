@@ -1,0 +1,22 @@
+{
+  "cell_name": "C2_sp_ema8_gt_sma200",
+  "family": "C_alt",
+  "filter_desc": "b3__sp_ema8_gt_sma200 == 1",
+  "n": 1287,
+  "sharpe": 1.4316948964848168,
+  "sx_deflated_558": 2.1743159456621246,
+  "hit": 0.5058275058275058,
+  "mean_rop": 1.0086838621394052,
+  "std_rop": 2.8968403208560423,
+  "mean_hold": 14.905982905982906,
+  "max_dd": -63.89359628736361,
+  "total_pnl": 851.0179999999993,
+  "exit_reason_breakdown": {
+    "policy": 649,
+    "stop": 471,
+    "time": 167
+  },
+  "gate_activation_rate": 0.673674634025308,
+  "retention_pct": 0.992289899768697,
+  "n_no_regime_reference": 1297
+}

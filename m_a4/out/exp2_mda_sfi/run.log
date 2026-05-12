@@ -1,0 +1,243 @@
+2026-05-10 05:29:53,576 [INFO] === M-A4 Experiment 2: MDA/SFI on full 73-sub-part catalog ===
+2026-05-10 05:29:53,581 [INFO] cumulative_n_trials before = 127
+2026-05-10 05:29:53,691 [INFO] full feature universe: 89 cols
+2026-05-10 05:29:53,691 [INFO] DSR n_trials for top-K eval (estimated): 397
+2026-05-10 05:29:53,691 [INFO] === Side: momentum ===
+2026-05-10 05:29:56,534 [INFO] [momentum] full universe rows=6508 feats=86
+2026-05-10 05:29:56,534 [INFO] [momentum] computing MDA on 86 features...
+2026-05-10 05:29:57,316 [INFO]   MDA fold 0 done
+2026-05-10 05:29:58,161 [INFO]   MDA fold 1 done
+2026-05-10 05:29:58,966 [INFO]   MDA fold 2 done
+2026-05-10 05:29:59,609 [INFO]   MDA fold 3 done
+2026-05-10 05:30:01,201 [INFO]   MDA fold 4 done
+2026-05-10 05:30:02,132 [INFO]   MDA fold 5 done
+2026-05-10 05:30:03,131 [INFO]   MDA fold 6 done
+2026-05-10 05:30:04,030 [INFO]   MDA fold 7 done
+2026-05-10 05:30:05,691 [INFO]   MDA fold 8 done
+2026-05-10 05:30:06,579 [INFO]   MDA fold 9 done
+2026-05-10 05:30:07,337 [INFO]   MDA fold 10 done
+2026-05-10 05:30:07,849 [INFO]   MDA fold 11 done
+2026-05-10 05:30:08,734 [INFO]   MDA fold 12 done
+2026-05-10 05:30:09,733 [INFO]   MDA fold 13 done
+2026-05-10 05:30:10,117 [INFO]   MDA fold 14 done
+2026-05-10 05:30:10,119 [INFO] [momentum] MDA done in 13.6s
+2026-05-10 05:30:10,119 [INFO] [momentum] computing SFI on 86 features (this is the slow step)...
+2026-05-10 05:30:15,861 [INFO]   SFI 10/86 done; latest rsi_14 auc=0.5638
+2026-05-10 05:30:22,155 [INFO]   SFI 20/86 done; latest squeeze_ultra__stack_short auc=0.5910
+2026-05-10 05:30:28,791 [INFO]   SFI 30/86 done; latest momentum_continuation__macd_line auc=0.5449
+2026-05-10 05:30:35,044 [INFO]   SFI 40/86 done; latest ready_aim_fire__tema_state auc=0.5635
+2026-05-10 05:30:41,144 [INFO]   SFI 50/86 done; latest hi_lo_pro__stoch_slow_k auc=0.5649
+2026-05-10 05:30:48,087 [INFO]   SFI 60/86 done; latest ten_x_bars__minus_di auc=0.5378
+2026-05-10 05:30:54,194 [INFO]   SFI 70/86 done; latest quant_pivots__dist_l1_pct auc=0.5148
+2026-05-10 05:31:01,338 [INFO]   SFI 80/86 done; latest b3_ensemble__persistence_60 auc=0.5209
+2026-05-10 05:31:05,062 [INFO] [momentum] SFI done in 54.9s
+2026-05-10 05:31:05,069 [INFO] [momentum] Top 12 by MDA:
+        feature  mda_score  sfi_auc  sfi_ic_signed  mda_rank  sfi_auc_rank
+     ma_dist_20   0.000064 0.550310       0.052165       1.0          13.0
+         rv_60d   0.000000 0.475833       0.005555       2.0          75.0
+       fd_close   0.000000 0.515191       0.037901       2.0          39.0
+ma_ratio_50_200   0.000000 0.491942       0.003166       2.0          70.0
+    ma_dist_200   0.000000 0.490233       0.000189       2.0          72.0
+         atr_14   0.000000 0.481750      -0.028355       2.0          74.0
+   obv_slope_20   0.000000 0.499911      -0.001354       2.0          55.0
+         rv_20d   0.000000 0.489556       0.004776       2.0          73.0
+     rsi_14_z20   0.000000 0.531909       0.015235       2.0          25.0
+          rv_5d   0.000000 0.493267       0.012157       2.0          68.0
+        ret_20d   0.000000 0.546276       0.053251       2.0          15.0
+         rsi_14   0.000000 0.563765       0.060257       2.0           6.0
+2026-05-10 05:31:05,069 [INFO] [momentum] refit top-12: ['ma_dist_20', 'rv_60d', 'fd_close', 'ma_ratio_50_200', 'ma_dist_200', 'atr_14', 'obv_slope_20', 'rv_20d', 'rsi_14_z20', 'rv_5d', 'ret_20d', 'rsi_14']
+2026-05-10 05:31:07,547 [INFO] [top12:momentum] CPCV produced 15 folds
+2026-05-10 05:31:07,615 [INFO] [top12:momentum] fold 0: auc=0.5764 ic5_sgn=0.1027 ic5_uns=-0.0321 n_test=2010
+2026-05-10 05:31:07,696 [INFO] [top12:momentum] fold 1: auc=0.5956 ic5_sgn=0.0902 ic5_uns=-0.0121 n_test=2220
+2026-05-10 05:31:07,761 [INFO] [top12:momentum] fold 2: auc=0.6056 ic5_sgn=0.1124 ic5_uns=-0.0462 n_test=2107
+2026-05-10 05:31:07,827 [INFO] [top12:momentum] fold 3: auc=0.5311 ic5_sgn=0.0192 ic5_uns=-0.0166 n_test=1945
+2026-05-10 05:31:07,903 [INFO] [top12:momentum] fold 4: auc=0.5792 ic5_sgn=0.0353 ic5_uns=-0.0481 n_test=1982
+2026-05-10 05:31:08,006 [INFO] [top12:momentum] fold 5: auc=0.5384 ic5_sgn=0.0023 ic5_uns=-0.0567 n_test=2352
+2026-05-10 05:31:08,091 [INFO] [top12:momentum] fold 6: auc=0.5657 ic5_sgn=0.1134 ic5_uns=0.0067 n_test=2239
+2026-05-10 05:31:08,144 [INFO] [top12:momentum] fold 7: auc=0.5808 ic5_sgn=0.0873 ic5_uns=-0.0247 n_test=2077
+2026-05-10 05:31:08,205 [INFO] [top12:momentum] fold 8: auc=0.5936 ic5_sgn=0.0942 ic5_uns=-0.0966 n_test=2114
+2026-05-10 05:31:08,267 [INFO] [top12:momentum] fold 9: auc=0.5490 ic5_sgn=0.0054 ic5_uns=-0.0235 n_test=2449
+2026-05-10 05:31:08,334 [INFO] [top12:momentum] fold 10: auc=0.5138 ic5_sgn=0.0043 ic5_uns=-0.0277 n_test=2287
+2026-05-10 05:31:08,395 [INFO] [top12:momentum] fold 11: auc=0.5415 ic5_sgn=0.0188 ic5_uns=-0.0590 n_test=2324
+2026-05-10 05:31:08,445 [INFO] [top12:momentum] fold 12: auc=0.5251 ic5_sgn=0.0143 ic5_uns=-0.0241 n_test=2174
+2026-05-10 05:31:08,509 [INFO] [top12:momentum] fold 13: auc=0.5180 ic5_sgn=0.0403 ic5_uns=-0.0245 n_test=2211
+2026-05-10 05:31:08,575 [INFO] [top12:momentum] fold 14: auc=0.5481 ic5_sgn=0.0044 ic5_uns=-0.0586 n_test=2049
+2026-05-10 05:31:08,624 [INFO] [top12:momentum] reconstructed 5 OOS paths
+2026-05-10 05:31:08,787 [INFO] [momentum] refit top-20: ['ma_dist_20', 'rv_60d', 'fd_close', 'ma_ratio_50_200', 'ma_dist_200', 'atr_14', 'obv_slope_20', 'rv_20d', 'rsi_14_z20', 'rv_5d', 'ret_20d', 'rsi_14', 'mom_5_20', 'vol_ratio_5_20', 'bb_width_z', 'vol_z20', 'squeeze_ultra__signal', 'squeeze_ultra__squeeze_type', 'squeeze_ultra__stack_long', 'squeeze_ultra__stack_short']
+2026-05-10 05:31:11,416 [INFO] [top20:momentum] CPCV produced 15 folds
+2026-05-10 05:31:11,495 [INFO] [top20:momentum] fold 0: auc=0.5555 ic5_sgn=0.0781 ic5_uns=-0.0204 n_test=2010
+2026-05-10 05:31:11,571 [INFO] [top20:momentum] fold 1: auc=0.5621 ic5_sgn=0.0556 ic5_uns=-0.0252 n_test=2220
+2026-05-10 05:31:11,641 [INFO] [top20:momentum] fold 2: auc=0.5760 ic5_sgn=0.1296 ic5_uns=-0.0344 n_test=2107
+2026-05-10 05:31:11,710 [INFO] [top20:momentum] fold 3: auc=0.5276 ic5_sgn=0.0132 ic5_uns=-0.0220 n_test=1945
+2026-05-10 05:31:11,790 [INFO] [top20:momentum] fold 4: auc=0.5645 ic5_sgn=0.0147 ic5_uns=-0.0382 n_test=1982
+2026-05-10 05:31:11,853 [INFO] [top20:momentum] fold 5: auc=0.5348 ic5_sgn=0.0024 ic5_uns=-0.0212 n_test=2352
+2026-05-10 05:31:11,918 [INFO] [top20:momentum] fold 6: auc=0.5622 ic5_sgn=0.0840 ic5_uns=-0.0065 n_test=2239
+2026-05-10 05:31:11,993 [INFO] [top20:momentum] fold 7: auc=0.5786 ic5_sgn=0.0831 ic5_uns=-0.0376 n_test=2077
+2026-05-10 05:31:12,073 [INFO] [top20:momentum] fold 8: auc=0.5797 ic5_sgn=0.0679 ic5_uns=-0.0692 n_test=2114
+2026-05-10 05:31:12,136 [INFO] [top20:momentum] fold 9: auc=0.5570 ic5_sgn=0.0263 ic5_uns=-0.0329 n_test=2449
+2026-05-10 05:31:12,206 [INFO] [top20:momentum] fold 10: auc=0.5209 ic5_sgn=0.0124 ic5_uns=-0.0601 n_test=2287
+2026-05-10 05:31:12,292 [INFO] [top20:momentum] fold 11: auc=0.5618 ic5_sgn=0.0283 ic5_uns=-0.0651 n_test=2324
+2026-05-10 05:31:12,437 [INFO] [top20:momentum] fold 12: auc=0.5075 ic5_sgn=0.0092 ic5_uns=-0.0232 n_test=2174
+2026-05-10 05:31:12,545 [INFO] [top20:momentum] fold 13: auc=0.5304 ic5_sgn=0.0483 ic5_uns=-0.0262 n_test=2211
+2026-05-10 05:31:12,617 [INFO] [top20:momentum] fold 14: auc=0.5496 ic5_sgn=0.0097 ic5_uns=-0.0530 n_test=2049
+2026-05-10 05:31:12,662 [INFO] [top20:momentum] reconstructed 5 OOS paths
+2026-05-10 05:31:12,736 [INFO] === Side: trend ===
+2026-05-10 05:31:13,892 [INFO] [trend] full universe rows=1069 feats=86
+2026-05-10 05:31:13,892 [INFO] [trend] computing MDA on 86 features...
+2026-05-10 05:31:14,246 [INFO]   MDA fold 0 done
+2026-05-10 05:31:14,730 [INFO]   MDA fold 1 done
+2026-05-10 05:31:15,305 [INFO]   MDA fold 2 done
+2026-05-10 05:31:16,131 [INFO]   MDA fold 3 done
+2026-05-10 05:31:16,856 [INFO]   MDA fold 4 done
+2026-05-10 05:31:17,556 [INFO]   MDA fold 5 done
+2026-05-10 05:31:18,283 [INFO]   MDA fold 6 done
+2026-05-10 05:31:18,743 [INFO]   MDA fold 7 done
+2026-05-10 05:31:19,192 [INFO]   MDA fold 8 done
+2026-05-10 05:31:19,607 [INFO]   MDA fold 9 done
+2026-05-10 05:31:20,286 [INFO]   MDA fold 10 done
+2026-05-10 05:31:20,745 [INFO]   MDA fold 11 done
+2026-05-10 05:31:21,168 [INFO]   MDA fold 12 done
+2026-05-10 05:31:21,567 [INFO]   MDA fold 13 done
+2026-05-10 05:31:21,947 [INFO]   MDA fold 14 done
+2026-05-10 05:31:21,954 [INFO] [trend] MDA done in 8.1s
+2026-05-10 05:31:21,954 [INFO] [trend] computing SFI on 86 features (this is the slow step)...
+2026-05-10 05:31:24,922 [INFO]   SFI 10/86 done; latest rsi_14 auc=0.5424
+2026-05-10 05:31:27,919 [INFO]   SFI 20/86 done; latest squeeze_ultra__stack_short auc=0.5000
+2026-05-10 05:31:30,391 [INFO]   SFI 30/86 done; latest ema_fib_stack__ema_dispersion auc=0.5041
+2026-05-10 05:31:32,048 [INFO]   SFI 40/86 done; latest ready_aim_fire__stoch_fast auc=0.5732
+2026-05-10 05:31:34,090 [INFO]   SFI 50/86 done; latest hi_lo_pro__stoch_slow_k auc=0.5406
+2026-05-10 05:31:36,080 [INFO]   SFI 60/86 done; latest ten_x_bars__minus_di auc=0.4863
+2026-05-10 05:31:38,174 [INFO]   SFI 70/86 done; latest quant_pivots__dist_l1_pct auc=0.5388
+2026-05-10 05:31:39,936 [INFO]   SFI 80/86 done; latest b3_ensemble__persistence_60 auc=0.5046
+2026-05-10 05:31:41,081 [INFO] [trend] SFI done in 19.1s
+2026-05-10 05:31:41,087 [INFO] [trend] Top 12 by MDA:
+        feature  mda_score  sfi_auc  sfi_ic_signed  mda_rank  sfi_auc_rank
+         rv_60d        0.0 0.503764      -0.039362       1.0          49.0
+ma_ratio_50_200        0.0 0.536845       0.001838       1.0          22.0
+       fd_close        0.0 0.499624      -0.030270       1.0          54.0
+         rv_20d        0.0 0.521855      -0.032365       1.0          33.0
+    ma_dist_200        0.0 0.518399      -0.004396       1.0          34.0
+         atr_14        0.0 0.548785       0.011233       1.0          10.0
+   obv_slope_20        0.0 0.538578       0.000986       1.0          19.0
+     rsi_14_z20        0.0 0.506875       0.002685       1.0          43.0
+          rv_5d        0.0 0.530688      -0.049484       1.0          29.0
+         rsi_14        0.0 0.542378      -0.007595       1.0          14.0
+        ret_20d        0.0 0.504102      -0.012654       1.0          47.0
+       mom_5_20        0.0 0.513268      -0.021800       1.0          38.0
+2026-05-10 05:31:41,088 [INFO] [trend] refit top-12: ['rv_60d', 'ma_ratio_50_200', 'fd_close', 'rv_20d', 'ma_dist_200', 'atr_14', 'obv_slope_20', 'rsi_14_z20', 'rv_5d', 'rsi_14', 'ret_20d', 'mom_5_20']
+2026-05-10 05:31:42,211 [INFO] [top12:trend] CPCV produced 15 folds
+2026-05-10 05:31:42,225 [INFO] [top12:trend] fold 0: auc=0.5936 ic5_sgn=0.1395 ic5_uns=0.0248 n_test=389
+2026-05-10 05:31:42,236 [INFO] [top12:trend] fold 1: auc=0.4789 ic5_sgn=-0.0637 ic5_uns=-0.1098 n_test=385
+2026-05-10 05:31:42,248 [INFO] [top12:trend] fold 2: auc=0.5686 ic5_sgn=-0.1068 ic5_uns=-0.0530 n_test=394
+2026-05-10 05:31:42,260 [INFO] [top12:trend] fold 3: auc=0.5386 ic5_sgn=-0.0936 ic5_uns=0.0748 n_test=396
+2026-05-10 05:31:42,277 [INFO] [top12:trend] fold 4: auc=0.5095 ic5_sgn=-0.0255 ic5_uns=0.0016 n_test=361
+2026-05-10 05:31:42,290 [INFO] [top12:trend] fold 5: auc=0.5648 ic5_sgn=0.0839 ic5_uns=0.0266 n_test=346
+2026-05-10 05:31:42,303 [INFO] [top12:trend] fold 6: auc=0.5333 ic5_sgn=-0.0211 ic5_uns=0.0166 n_test=355
+2026-05-10 05:31:42,316 [INFO] [top12:trend] fold 7: auc=0.5857 ic5_sgn=0.2491 ic5_uns=-0.1272 n_test=357
+2026-05-10 05:31:42,330 [INFO] [top12:trend] fold 8: auc=0.5138 ic5_sgn=-0.0443 ic5_uns=-0.0218 n_test=322
+2026-05-10 05:31:42,343 [INFO] [top12:trend] fold 9: auc=0.5620 ic5_sgn=-0.2194 ic5_uns=-0.0528 n_test=351
+2026-05-10 05:31:42,357 [INFO] [top12:trend] fold 10: auc=0.5077 ic5_sgn=-0.0335 ic5_uns=-0.0144 n_test=353
+2026-05-10 05:31:42,373 [INFO] [top12:trend] fold 11: auc=0.5047 ic5_sgn=-0.1322 ic5_uns=0.1107 n_test=318
+2026-05-10 05:31:42,386 [INFO] [top12:trend] fold 12: auc=0.5926 ic5_sgn=-0.0359 ic5_uns=-0.0966 n_test=362
+2026-05-10 05:31:42,409 [INFO] [top12:trend] fold 13: auc=0.5853 ic5_sgn=0.0277 ic5_uns=-0.2173 n_test=327
+2026-05-10 05:31:42,423 [INFO] [top12:trend] fold 14: auc=0.5623 ic5_sgn=0.0631 ic5_uns=-0.0815 n_test=329
+2026-05-10 05:31:42,439 [INFO] [top12:trend] reconstructed 5 OOS paths
+2026-05-10 05:31:42,474 [INFO] [trend] refit top-20: ['rv_60d', 'ma_ratio_50_200', 'fd_close', 'rv_20d', 'ma_dist_200', 'atr_14', 'obv_slope_20', 'rsi_14_z20', 'rv_5d', 'rsi_14', 'ret_20d', 'mom_5_20', 'vol_ratio_5_20', 'bb_width_z', 'ma_dist_20', 'vol_z20', 'squeeze_ultra__signal', 'squeeze_ultra__squeeze_type', 'squeeze_ultra__stack_long', 'squeeze_ultra__stack_short']
+2026-05-10 05:31:43,549 [INFO] [top20:trend] CPCV produced 15 folds
+2026-05-10 05:31:43,564 [INFO] [top20:trend] fold 0: auc=0.5936 ic5_sgn=0.1395 ic5_uns=0.0248 n_test=389
+2026-05-10 05:31:43,577 [INFO] [top20:trend] fold 1: auc=0.4789 ic5_sgn=-0.0637 ic5_uns=-0.1098 n_test=385
+2026-05-10 05:31:43,590 [INFO] [top20:trend] fold 2: auc=0.5686 ic5_sgn=-0.1068 ic5_uns=-0.0530 n_test=394
+2026-05-10 05:31:43,604 [INFO] [top20:trend] fold 3: auc=0.5386 ic5_sgn=-0.0936 ic5_uns=0.0748 n_test=396
+2026-05-10 05:31:43,626 [INFO] [top20:trend] fold 4: auc=0.5226 ic5_sgn=0.0640 ic5_uns=-0.0733 n_test=361
+2026-05-10 05:31:43,640 [INFO] [top20:trend] fold 5: auc=0.5648 ic5_sgn=0.0839 ic5_uns=0.0266 n_test=346
+2026-05-10 05:31:43,654 [INFO] [top20:trend] fold 6: auc=0.5333 ic5_sgn=-0.0211 ic5_uns=0.0166 n_test=355
+2026-05-10 05:31:43,672 [INFO] [top20:trend] fold 7: auc=0.5919 ic5_sgn=0.2409 ic5_uns=-0.1275 n_test=357
+2026-05-10 05:31:43,686 [INFO] [top20:trend] fold 8: auc=0.4969 ic5_sgn=0.0387 ic5_uns=-0.0242 n_test=322
+2026-05-10 05:31:43,701 [INFO] [top20:trend] fold 9: auc=0.5620 ic5_sgn=-0.2194 ic5_uns=-0.0528 n_test=351
+2026-05-10 05:31:43,716 [INFO] [top20:trend] fold 10: auc=0.5077 ic5_sgn=-0.0335 ic5_uns=-0.0144 n_test=353
+2026-05-10 05:31:43,736 [INFO] [top20:trend] fold 11: auc=0.5169 ic5_sgn=-0.0807 ic5_uns=0.0842 n_test=318
+2026-05-10 05:31:43,753 [INFO] [top20:trend] fold 12: auc=0.5926 ic5_sgn=-0.0359 ic5_uns=-0.0966 n_test=362
+2026-05-10 05:31:43,768 [INFO] [top20:trend] fold 13: auc=0.5521 ic5_sgn=-0.0123 ic5_uns=-0.1745 n_test=327
+2026-05-10 05:31:43,788 [INFO] [top20:trend] fold 14: auc=0.5623 ic5_sgn=0.0631 ic5_uns=-0.0815 n_test=329
+2026-05-10 05:31:43,804 [INFO] [top20:trend] reconstructed 5 OOS paths
+2026-05-10 05:31:43,838 [INFO] === Side: reversion ===
+2026-05-10 05:31:45,029 [INFO] [reversion] full universe rows=1070 feats=86
+2026-05-10 05:31:45,029 [INFO] [reversion] computing MDA on 86 features...
+2026-05-10 05:31:45,180 [INFO]   MDA fold 0 done
+2026-05-10 05:31:45,312 [INFO]   MDA fold 1 done
+2026-05-10 05:31:45,442 [INFO]   MDA fold 2 done
+2026-05-10 05:31:45,591 [INFO]   MDA fold 3 done
+2026-05-10 05:31:45,721 [INFO]   MDA fold 4 done
+2026-05-10 05:31:45,851 [INFO]   MDA fold 5 done
+2026-05-10 05:31:45,979 [INFO]   MDA fold 6 done
+2026-05-10 05:31:46,115 [INFO]   MDA fold 7 done
+2026-05-10 05:31:46,313 [INFO]   MDA fold 8 done
+2026-05-10 05:31:46,450 [INFO]   MDA fold 9 done
+2026-05-10 05:31:46,593 [INFO]   MDA fold 10 done
+2026-05-10 05:31:46,723 [INFO]   MDA fold 11 done
+2026-05-10 05:31:46,858 [INFO]   MDA fold 12 done
+2026-05-10 05:31:47,107 [INFO]   MDA fold 13 done
+2026-05-10 05:31:47,240 [INFO]   MDA fold 14 done
+2026-05-10 05:31:47,242 [INFO] [reversion] MDA done in 2.2s
+2026-05-10 05:31:47,242 [INFO] [reversion] computing SFI on 86 features (this is the slow step)...
+2026-05-10 05:31:49,145 [INFO]   SFI 10/86 done; latest mom_5_20 auc=0.4770
+2026-05-10 05:31:51,111 [INFO]   SFI 20/86 done; latest squeeze_ultra__kc_width_norm auc=0.5620
+2026-05-10 05:31:52,952 [INFO]   SFI 30/86 done; latest momentum_continuation__signal auc=0.5000
+2026-05-10 05:31:55,350 [INFO]   SFI 40/86 done; latest ready_aim_fire__stoch_slow auc=0.4966
+2026-05-10 05:31:57,316 [INFO]   SFI 50/86 done; latest hi_lo_pro__stoch_slow_k auc=0.4924
+2026-05-10 05:31:59,185 [INFO]   SFI 60/86 done; latest ten_x_bars__minus_di auc=0.5154
+2026-05-10 05:32:01,413 [INFO]   SFI 70/86 done; latest quant_pivots__dist_l1_pct auc=0.4795
+2026-05-10 05:32:03,133 [INFO]   SFI 80/86 done; latest b3_ensemble__persistence_60 auc=0.4986
+2026-05-10 05:32:04,521 [INFO] [reversion] SFI done in 17.3s
+2026-05-10 05:32:04,526 [INFO] [reversion] Top 12 by MDA:
+        feature  mda_score  sfi_auc  sfi_ic_signed  mda_rank  sfi_auc_rank
+         rv_60d        0.0 0.529683       0.033805       1.0          11.0
+ma_ratio_50_200        0.0 0.540797       0.056610       1.0           8.0
+       fd_close        0.0 0.486626      -0.017898       1.0          48.0
+         rv_20d        0.0 0.519954       0.055347       1.0          14.0
+    ma_dist_200        0.0 0.493077       0.020829       1.0          43.0
+         atr_14        0.0 0.561054       0.088549       1.0           3.0
+   obv_slope_20        0.0 0.533311       0.070119       1.0          10.0
+          rv_5d        0.0 0.545402       0.081592       1.0           6.0
+        ret_20d        0.0 0.487090      -0.002884       1.0          47.0
+       mom_5_20        0.0 0.476972       0.002100       1.0          56.0
+ vol_ratio_5_20        0.0 0.509124       0.068136       1.0          23.0
+     bb_width_z        0.0 0.511507       0.026381       1.0          20.0
+2026-05-10 05:32:04,526 [INFO] [reversion] refit top-12: ['rv_60d', 'ma_ratio_50_200', 'fd_close', 'rv_20d', 'ma_dist_200', 'atr_14', 'obv_slope_20', 'rv_5d', 'ret_20d', 'mom_5_20', 'vol_ratio_5_20', 'bb_width_z']
+2026-05-10 05:32:05,574 [INFO] [top12:reversion] CPCV produced 15 folds
+2026-05-10 05:32:05,586 [INFO] [top12:reversion] fold 0: auc=0.5256 ic5_sgn=0.0284 ic5_uns=0.0913 n_test=381
+2026-05-10 05:32:05,598 [INFO] [top12:reversion] fold 1: auc=0.5643 ic5_sgn=-0.0033 ic5_uns=-0.0066 n_test=351
+2026-05-10 05:32:05,610 [INFO] [top12:reversion] fold 2: auc=0.5570 ic5_sgn=0.1216 ic5_uns=0.0613 n_test=390
+2026-05-10 05:32:05,624 [INFO] [top12:reversion] fold 3: auc=0.4597 ic5_sgn=-0.0822 ic5_uns=0.0363 n_test=372
+2026-05-10 05:32:05,637 [INFO] [top12:reversion] fold 4: auc=0.5786 ic5_sgn=0.0806 ic5_uns=0.0108 n_test=340
+2026-05-10 05:32:05,648 [INFO] [top12:reversion] fold 5: auc=0.5314 ic5_sgn=0.0195 ic5_uns=0.0786 n_test=350
+2026-05-10 05:32:05,660 [INFO] [top12:reversion] fold 6: auc=0.5610 ic5_sgn=0.2610 ic5_uns=0.1249 n_test=389
+2026-05-10 05:32:05,673 [INFO] [top12:reversion] fold 7: auc=0.5827 ic5_sgn=0.1505 ic5_uns=-0.1009 n_test=371
+2026-05-10 05:32:05,687 [INFO] [top12:reversion] fold 8: auc=0.3857 ic5_sgn=-0.0152 ic5_uns=0.0319 n_test=339
+2026-05-10 05:32:05,700 [INFO] [top12:reversion] fold 9: auc=0.5498 ic5_sgn=0.1597 ic5_uns=0.0362 n_test=359
+2026-05-10 05:32:05,738 [INFO] [top12:reversion] fold 10: auc=0.4704 ic5_sgn=-0.0134 ic5_uns=-0.1089 n_test=341
+2026-05-10 05:32:05,751 [INFO] [top12:reversion] fold 11: auc=0.5234 ic5_sgn=-0.0246 ic5_uns=-0.1317 n_test=309
+2026-05-10 05:32:05,780 [INFO] [top12:reversion] fold 12: auc=0.4589 ic5_sgn=0.0239 ic5_uns=-0.0569 n_test=380
+2026-05-10 05:32:05,799 [INFO] [top12:reversion] fold 13: auc=0.5218 ic5_sgn=0.1438 ic5_uns=0.0037 n_test=348
+2026-05-10 05:32:05,812 [INFO] [top12:reversion] fold 14: auc=0.6013 ic5_sgn=0.0139 ic5_uns=0.0022 n_test=330
+2026-05-10 05:32:05,828 [INFO] [top12:reversion] reconstructed 5 OOS paths
+2026-05-10 05:32:05,862 [INFO] [reversion] refit top-20: ['rv_60d', 'ma_ratio_50_200', 'fd_close', 'rv_20d', 'ma_dist_200', 'atr_14', 'obv_slope_20', 'rv_5d', 'ret_20d', 'mom_5_20', 'vol_ratio_5_20', 'bb_width_z', 'ma_dist_20', 'vol_z20', 'squeeze_ultra__signal', 'squeeze_ultra__squeeze_type', 'squeeze_ultra__stack_long', 'squeeze_ultra__stack_short', 'squeeze_ultra__bb_width_norm', 'squeeze_ultra__kc_width_norm']
+2026-05-10 05:32:06,971 [INFO] [top20:reversion] CPCV produced 15 folds
+2026-05-10 05:32:06,984 [INFO] [top20:reversion] fold 0: auc=0.5256 ic5_sgn=0.0284 ic5_uns=0.0913 n_test=381
+2026-05-10 05:32:06,998 [INFO] [top20:reversion] fold 1: auc=0.5643 ic5_sgn=-0.0033 ic5_uns=-0.0066 n_test=351
+2026-05-10 05:32:07,011 [INFO] [top20:reversion] fold 2: auc=0.5570 ic5_sgn=0.1216 ic5_uns=0.0613 n_test=390
+2026-05-10 05:32:07,054 [INFO] [top20:reversion] fold 3: auc=0.4484 ic5_sgn=-0.1260 ic5_uns=0.0339 n_test=372
+2026-05-10 05:32:07,068 [INFO] [top20:reversion] fold 4: auc=0.5786 ic5_sgn=0.0806 ic5_uns=0.0108 n_test=340
+2026-05-10 05:32:07,081 [INFO] [top20:reversion] fold 5: auc=0.5314 ic5_sgn=0.0195 ic5_uns=0.0786 n_test=350
+2026-05-10 05:32:07,095 [INFO] [top20:reversion] fold 6: auc=0.5610 ic5_sgn=0.2610 ic5_uns=0.1249 n_test=389
+2026-05-10 05:32:07,111 [INFO] [top20:reversion] fold 7: auc=0.4525 ic5_sgn=-0.1131 ic5_uns=-0.1527 n_test=371
+2026-05-10 05:32:07,130 [INFO] [top20:reversion] fold 8: auc=0.4317 ic5_sgn=0.0420 ic5_uns=0.0092 n_test=339
+2026-05-10 05:32:07,145 [INFO] [top20:reversion] fold 9: auc=0.5498 ic5_sgn=0.1597 ic5_uns=0.0362 n_test=359
+2026-05-10 05:32:07,189 [INFO] [top20:reversion] fold 10: auc=0.4247 ic5_sgn=-0.0670 ic5_uns=-0.0953 n_test=341
+2026-05-10 05:32:07,204 [INFO] [top20:reversion] fold 11: auc=0.4965 ic5_sgn=-0.0265 ic5_uns=-0.1050 n_test=309
+2026-05-10 05:32:07,262 [INFO] [top20:reversion] fold 12: auc=0.4133 ic5_sgn=-0.0369 ic5_uns=-0.0136 n_test=380
+2026-05-10 05:32:07,281 [INFO] [top20:reversion] fold 13: auc=0.5351 ic5_sgn=0.1663 ic5_uns=0.0190 n_test=348
+2026-05-10 05:32:07,295 [INFO] [top20:reversion] fold 14: auc=0.6013 ic5_sgn=0.0139 ic5_uns=0.0022 n_test=330
+2026-05-10 05:32:07,312 [INFO] [top20:reversion] reconstructed 5 OOS paths
+2026-05-10 05:32:07,348 [INFO] manifest appended: total_cells=267, cumulative_n_trials_after=394
+2026-05-10 05:32:07,349 [INFO] === Experiment 2 done in 133.8s; any_ship=False ===

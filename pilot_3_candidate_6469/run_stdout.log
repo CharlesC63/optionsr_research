@@ -1,0 +1,87 @@
+2026-05-12 12:23:30,622 [INFO] ==============================================================================
+2026-05-12 12:23:30,622 [INFO] Pilot 3 LGBM — Candidate 2 (combo_id 6469)
+2026-05-12 12:23:30,622 [INFO] Run log: /home/user/workspace/optionsr_session_log/PILOT_3_CANDIDATE_6469_RUN_LOG_20260512T122330Z.log
+2026-05-12 12:23:30,622 [INFO] Output dir: /home/user/workspace/optionsr_research/pilot_3_candidate_6469
+2026-05-12 12:23:30,622 [INFO] AFML gates: AUC>=0.65, PathIC>=0.2, IR>=1.5, Sharpe>=1.0 & >0.855, DSR>=0.95, null p<0.05, PBO<=0.5
+2026-05-12 12:23:30,622 [INFO] ==============================================================================
+2026-05-12 12:23:30,622 [INFO] Loading shared feature pool
+2026-05-12 12:23:30,748 [INFO]   feature pool: (89034, 224), n_features=222
+2026-05-12 12:23:30,748 [INFO] Loading combo 6469 trades
+2026-05-12 12:23:30,754 [INFO]   trades: (682, 20), tickers=51, date range 2024-01-04..2026-05-07
+2026-05-12 12:23:30,773 [INFO]   rows after merge: 682 -> 682 (0 dropped due to missing feature rows)
+2026-05-12 12:23:30,775 [INFO]   factorized qp__analysis_period: ['MONTH']
+2026-05-12 12:23:30,781 [INFO]   factorized regime_vol_level: ['HIGH', 'LOW', 'MID', 'STRESS', 'WARMUP']
+2026-05-12 12:23:30,782 [INFO]   factorized regime_trajectory: ['COMPRESSING', 'EXPANDING', 'STABLE', 'WARMUP']
+2026-05-12 12:23:30,783 [INFO]   factorized regime_trend: ['SIDEWAYS', 'UP']
+2026-05-12 12:23:30,784 [INFO]   y_class distribution: 1=321, 0=361 (win_rate=0.471)
+2026-05-12 12:23:30,785 [INFO]   y_reg stats: mean=0.2298, std=1.1152, min=-1.0000, max=4.6909
+2026-05-12 12:23:30,787 [INFO] CPCV: n_splits=9, test_groups=2, n_paths=8, n_unique_dates=298, embargo_pct=0.0185 -> ~6 trading-day embargo
+2026-05-12 12:23:30,787 [INFO] Starting 50 Optuna trials
+[I 2026-05-12 12:23:30,787] A new study created in memory with name: pilot_3_cand_6469
+2026-05-12 12:23:33,928 [INFO] trial 00 | path_ic_reg=-0.1749 path_ic_class=-0.1797 auc=0.4429 nl=16 md=5 lr=0.0524 ne=150
+2026-05-12 12:23:37,398 [INFO] trial 01 | path_ic_reg=-0.1953 path_ic_class=-0.1940 auc=0.4372 nl=7 md=5 lr=0.0281 ne=150
+2026-05-12 12:23:44,664 [INFO] trial 02 | path_ic_reg=-0.1622 path_ic_class=-0.1817 auc=0.4409 nl=22 md=3 lr=0.0361 ne=250
+2026-05-12 12:23:53,808 [INFO] trial 03 | path_ic_reg=-0.1121 path_ic_class=-0.1568 auc=0.4541 nl=22 md=3 lr=0.0921 ne=400
+2026-05-12 12:24:00,146 [INFO] trial 04 | path_ic_reg=-0.1327 path_ic_class=-0.1570 auc=0.4569 nl=10 md=4 lr=0.0864 ne=150
+2026-05-12 12:24:05,490 [INFO] trial 05 | path_ic_reg=-0.1285 path_ic_class=-0.1622 auc=0.4541 nl=31 md=5 lr=0.0844 ne=300
+2026-05-12 12:24:08,686 [INFO] trial 06 | path_ic_reg=-0.1868 path_ic_class=-0.1865 auc=0.4412 nl=16 md=3 lr=0.0355 ne=150
+2026-05-12 12:24:18,880 [INFO] trial 07 | path_ic_reg=-0.1228 path_ic_class=-0.1482 auc=0.4625 nl=26 md=3 lr=0.0743 ne=300
+2026-05-12 12:24:25,155 [INFO] trial 08 | path_ic_reg=-0.1775 path_ic_class=-0.1860 auc=0.4409 nl=28 md=4 lr=0.0222 ne=200
+2026-05-12 12:24:32,886 [INFO] trial 09 | path_ic_reg=-0.1453 path_ic_class=-0.1695 auc=0.4493 nl=9 md=5 lr=0.0494 ne=350
+2026-05-12 12:24:41,916 [INFO] trial 10 | path_ic_reg=-0.1423 path_ic_class=-0.1694 auc=0.4507 nl=21 md=3 lr=0.0627 ne=400
+2026-05-12 12:24:50,984 [INFO] trial 11 | path_ic_reg=-0.1106 path_ic_class=-0.1524 auc=0.4571 nl=26 md=4 lr=0.0992 ne=400
+2026-05-12 12:24:59,894 [INFO] trial 12 | path_ic_reg=-0.1218 path_ic_class=-0.1569 auc=0.4519 nl=25 md=4 lr=0.0934 ne=400
+2026-05-12 12:25:06,875 [INFO] trial 13 | path_ic_reg=-0.1213 path_ic_class=-0.1560 auc=0.4552 nl=17 md=4 lr=0.0994 ne=350
+2026-05-12 12:25:15,634 [INFO] trial 14 | path_ic_reg=-0.1334 path_ic_class=-0.1692 auc=0.4494 nl=23 md=3 lr=0.0660 ne=400
+2026-05-12 12:25:25,268 [INFO] trial 15 | path_ic_reg=-0.1331 path_ic_class=-0.1597 auc=0.4572 nl=31 md=4 lr=0.0612 ne=350
+2026-05-12 12:25:32,637 [INFO] trial 16 | path_ic_reg=-0.1327 path_ic_class=-0.1702 auc=0.4476 nl=19 md=4 lr=0.0752 ne=300
+2026-05-12 12:25:40,217 [INFO] trial 17 | path_ic_reg=-0.1507 path_ic_class=-0.1842 auc=0.4417 nl=27 md=3 lr=0.0406 ne=250
+2026-05-12 12:25:48,014 [INFO] trial 18 | path_ic_reg=-0.1158 path_ic_class=-0.1605 auc=0.4548 nl=12 md=3 lr=0.0777 ne=400
+2026-05-12 12:25:52,033 [INFO] trial 19 | path_ic_reg=-0.1691 path_ic_class=-0.1885 auc=0.4378 nl=24 md=4 lr=0.0544 ne=100
+2026-05-12 12:26:02,213 [INFO] trial 20 | path_ic_reg=-0.1137 path_ic_class=-0.1546 auc=0.4529 nl=20 md=4 lr=0.0988 ne=350
+2026-05-12 12:26:12,661 [INFO] trial 21 | path_ic_reg=-0.1100 path_ic_class=-0.1602 auc=0.4534 nl=19 md=4 lr=0.0990 ne=350
+2026-05-12 12:26:22,095 [INFO] trial 22 | path_ic_reg=-0.1175 path_ic_class=-0.1536 auc=0.4569 nl=19 md=4 lr=0.0875 ne=400
+2026-05-12 12:26:33,579 [INFO] trial 23 | path_ic_reg=-0.1252 path_ic_class=-0.1537 auc=0.4538 nl=14 md=5 lr=0.0678 ne=350
+2026-05-12 12:26:41,388 [INFO] trial 24 | path_ic_reg=-0.1140 path_ic_class=-0.1566 auc=0.4564 nl=28 md=3 lr=0.0806 ne=300
+2026-05-12 12:26:52,344 [INFO] trial 25 | path_ic_reg=-0.1237 path_ic_class=-0.1526 auc=0.4571 nl=23 md=4 lr=0.0988 ne=400
+2026-05-12 12:27:00,867 [INFO] trial 26 | path_ic_reg=-0.1277 path_ic_class=-0.1616 auc=0.4506 nl=18 md=5 lr=0.0721 ne=350
+2026-05-12 12:27:17,550 [INFO] trial 27 | path_ic_reg=-0.1307 path_ic_class=-0.1704 auc=0.4448 nl=29 md=4 lr=0.0582 ne=400
+2026-05-12 12:27:25,314 [INFO] trial 28 | path_ic_reg=-0.1085 path_ic_class=-0.1515 auc=0.4597 nl=21 md=3 lr=0.0863 ne=350
+2026-05-12 12:27:32,952 [INFO] trial 29 | path_ic_reg=-0.1294 path_ic_class=-0.1590 auc=0.4546 nl=15 md=5 lr=0.0456 ne=300
+2026-05-12 12:27:38,633 [INFO] trial 30 | path_ic_reg=-0.1274 path_ic_class=-0.1702 auc=0.4497 nl=13 md=4 lr=0.0817 ne=250
+2026-05-12 12:27:46,974 [INFO] trial 31 | path_ic_reg=-0.1165 path_ic_class=-0.1596 auc=0.4519 nl=21 md=3 lr=0.0893 ne=350
+2026-05-12 12:27:57,294 [INFO] trial 32 | path_ic_reg=-0.1046 path_ic_class=-0.1517 auc=0.4557 nl=25 md=3 lr=0.0910 ne=400
+2026-05-12 12:28:07,279 [INFO] trial 33 | path_ic_reg=-0.1137 path_ic_class=-0.1609 auc=0.4536 nl=25 md=3 lr=0.0731 ne=350
+2026-05-12 12:28:15,533 [INFO] trial 34 | path_ic_reg=-0.0993 path_ic_class=-0.1518 auc=0.4529 nl=24 md=3 lr=0.0999 ne=400
+2026-05-12 12:28:21,358 [INFO] trial 35 | path_ic_reg=-0.1717 path_ic_class=-0.1831 auc=0.4447 nl=22 md=3 lr=0.0302 ne=250
+2026-05-12 12:28:26,134 [INFO] trial 36 | path_ic_reg=-0.1369 path_ic_class=-0.1767 auc=0.4458 nl=24 md=3 lr=0.0887 ne=200
+2026-05-12 12:28:33,478 [INFO] trial 37 | path_ic_reg=-0.1199 path_ic_class=-0.1598 auc=0.4508 nl=17 md=3 lr=0.0844 ne=350
+2026-05-12 12:28:41,877 [INFO] trial 38 | path_ic_reg=-0.1227 path_ic_class=-0.1611 auc=0.4525 nl=20 md=3 lr=0.0801 ne=400
+2026-05-12 12:28:47,947 [INFO] trial 39 | path_ic_reg=-0.1309 path_ic_class=-0.1709 auc=0.4525 nl=22 md=3 lr=0.0682 ne=300
+2026-05-12 12:28:53,803 [INFO] trial 40 | path_ic_reg=-0.1282 path_ic_class=-0.1586 auc=0.4548 nl=24 md=3 lr=0.0927 ne=200
+2026-05-12 12:29:04,772 [INFO] trial 41 | path_ic_reg=-0.1129 path_ic_class=-0.1540 auc=0.4552 nl=26 md=4 lr=0.0980 ne=400
+2026-05-12 12:29:15,228 [INFO] trial 42 | path_ic_reg=-0.1255 path_ic_class=-0.1564 auc=0.4560 nl=26 md=3 lr=0.0905 ne=400
+2026-05-12 12:29:26,309 [INFO] trial 43 | path_ic_reg=-0.1561 path_ic_class=-0.1807 auc=0.4459 nl=29 md=3 lr=0.0216 ne=400
+2026-05-12 12:29:36,862 [INFO] trial 44 | path_ic_reg=-0.1602 path_ic_class=-0.1749 auc=0.4448 nl=21 md=3 lr=0.0253 ne=350
+2026-05-12 12:29:45,996 [INFO] trial 45 | path_ic_reg=-0.1283 path_ic_class=-0.1655 auc=0.4484 nl=23 md=4 lr=0.0844 ne=400
+2026-05-12 12:29:51,647 [INFO] trial 46 | path_ic_reg=-0.1145 path_ic_class=-0.1585 auc=0.4567 nl=27 md=4 lr=0.0936 ne=350
+2026-05-12 12:30:01,202 [INFO] trial 47 | path_ic_reg=-0.1397 path_ic_class=-0.1432 auc=0.4631 nl=18 md=3 lr=0.0773 ne=400
+2026-05-12 12:30:09,605 [INFO] trial 48 | path_ic_reg=-0.1126 path_ic_class=-0.1534 auc=0.4573 nl=25 md=4 lr=0.0995 ne=350
+2026-05-12 12:30:17,016 [INFO] trial 49 | path_ic_reg=-0.1169 path_ic_class=-0.1611 auc=0.4534 nl=7 md=3 lr=0.0853 ne=300
+2026-05-12 12:30:17,019 [INFO] BEST trial #34, score = -0.0993
+2026-05-12 12:30:17,020 [INFO]   best params: {'num_leaves': 24, 'max_depth': 3, 'min_data_in_leaf': 35, 'learning_rate': 0.09988699842080331, 'n_estimators': 400, 'feature_fraction': 0.6398047884994815, 'bagging_fraction': 0.6020559062182884, 'bagging_freq': 3, 'lambda_l2': 2.051081226248441, 'min_gain_to_split': 0.17485607695616515}
+2026-05-12 12:30:17,020 [INFO] Refitting BEST trial for full diagnostics
+2026-05-12 12:30:25,072 [INFO] Building PBO matrix from top-20 trials
+2026-05-12 12:33:19,267 [INFO]   PBO matrix collected from 20 variants
+2026-05-12 12:33:19,268 [INFO] Evaluating AFML 5/5 gates
+2026-05-12 12:33:19,269 [INFO] Running synthetic null permutation test (n=200, shuffling y_reg per fold and recomputing path-IC)
+2026-05-12 12:33:23,066 [INFO]   gate_1_auc: {'value': 0.45286674247508646, 'threshold': 0.65, 'pass': False}
+2026-05-12 12:33:23,066 [INFO]   gate_2_path_ic: {'value': -0.09931570741586665, 'threshold': 0.2, 'pass': False}
+2026-05-12 12:33:23,066 [INFO]   gate_3_ir: {'value': -3.496029822029411, 'threshold': 1.5, 'pass': False}
+2026-05-12 12:33:23,066 [INFO]   gate_4_sharpe: {'value': 0.043152760023259046, 'threshold_low': 1.0, 'threshold_baseline': 0.855, 'pass': False}
+2026-05-12 12:33:23,066 [INFO]   gate_5_dsr_null_pbo: {'dsr': 0.5347308015368919, 'dsr_payload': {'deflated_sharpe': 0.5347308015368919, 'sr_observed': 0.07584184785571384, 'sr0': 0.04292767645379342, 'n_trials': 50.0}, 'null_p_value': 1.0, 'null_n_perms': 200, 'pbo': 0.35714285714285715, 'pbo_n_variants': 20, 'thresholds': {'dsr': 0.95, 'null_p': 0.05, 'pbo': 0.5}, 'dsr_pass': False, 'null_pass': False, 'pbo_pass': True, 'pass': False}
+2026-05-12 12:33:23,067 [INFO]   VERDICT: {'n_pass': 0, 'verdict': 'NO-SHIP'}
+2026-05-12 12:33:23,067 [INFO] Saving artifacts
+2026-05-12 12:33:24,349 [INFO] WALL TIME: 593.7s
+2026-05-12 12:33:24,349 [INFO] Written: /home/user/workspace/optionsr_research/pilot_3_candidate_6469/results_summary.json
+2026-05-12 12:33:24,350 [INFO] VERDICT: {'n_pass': 0, 'verdict': 'NO-SHIP'}

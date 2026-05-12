@@ -1,0 +1,42 @@
+{
+  "winner": "spr_L15_S25_dte20_exit_atr3_touch",
+  "n_trades": 972,
+  "n_tickers": 79,
+  "sharpe_headline": 1.464101947530781,
+  "hit_headline": 0.5277777777777778,
+  "skew_rop": 10.12629124740868,
+  "kurtosis_rop": 205.59603017835593,
+  "cpcv_mean_sharpe": 1.6778337477540766,
+  "cpcv_std_sharpe": 0.38271580948497175,
+  "ir_path": 4.384019959906989,
+  "dsr_p": 0.9704538538235571,
+  "expected_max_sr_under_null": 0.8711771810312875,
+  "null_p_value": 0.0,
+  "pbo": 0.3333333333333333,
+  "economic_gates": {
+    "max_drawdown_rop": -36.449996776219606,
+    "max_dd_pass": true,
+    "years_in_sample": 2.327173169062286,
+    "trades_per_ticker_per_year": 5.287014147431124,
+    "turnover_pass": true,
+    "tickers_meeting_min": 61,
+    "tickers_total": 79,
+    "capacity_pass": true,
+    "sharpe_after_cost_shock": 1.3965770869616994,
+    "cost_shock_pass": true,
+    "gate_5d_pass": true
+  },
+  "gates": {
+    "Gate1_CPCV_Sharpe_stability": true,
+    "Gate2_hit_rate_stability": true,
+    "Gate3_IR": true,
+    "Gate4_Sharpe": true,
+    "Gate5_composite": true,
+    "Gate5a_DSR": true,
+    "Gate5b_null": true,
+    "Gate5c_PBO": true,
+    "Gate5d_economic": true
+  },
+  "composite_5_score": 5,
+  "verdict": "SHIP-READY"
+}

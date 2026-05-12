@@ -1,0 +1,22 @@
+{
+  "cell_name": "C2_raf_hh_up",
+  "family": "C_strength",
+  "filter_desc": "raf__hh_up == 1",
+  "n": 16,
+  "sharpe": 0.6889232844404661,
+  "sx_deflated_558": 0.11665779282310342,
+  "hit": 0.3125,
+  "mean_rop": 0.33099608513521483,
+  "std_rop": 2.0204347617470426,
+  "mean_hold": 14.25,
+  "max_dd": -6.662906854657267,
+  "total_pnl": 19.64,
+  "exit_reason_breakdown": {
+    "stop": 9,
+    "policy": 5,
+    "time": 2
+  },
+  "avg_raf_state_at_entry": 0.5625,
+  "avg_raf_adx_at_entry": 13.76500129699707,
+  "retention_pct": 0.01646090534979424
+}

@@ -1,0 +1,36 @@
+/home/user/workspace/optionsr_research/universe_expansion_2026_05_12/run_combined.py:364: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  t_start = datetime.utcnow()
+2026-05-12 15:16:03,967 INFO ========================================================================
+2026-05-12 15:16:03,967 INFO UNIVERSE EXPANSION COMBINED RUN  start=2026-05-12T15:16:03.967618
+2026-05-12 15:16:03,967 INFO ========================================================================
+2026-05-12 15:16:03,967 INFO Universe full=106 active(after ABT/BA/KO drop)=103  new=49
+2026-05-12 15:16:03,968 INFO Loading working frame ...
+2026-05-12 15:16:04,015 INFO Working frame filtered to 103 tickers: 86514 rows
+2026-05-12 15:16:04,054 INFO Bars in entry window: 60455
+2026-05-12 15:16:04,058 INFO Funnel: bars=60455 regime=42745 ema=21683 zone=7580 color=3915 dots=2547 hist=980 FINAL=980
+2026-05-12 15:16:04,061 INFO Entries on combined universe: 980
+2026-05-12 15:16:04,168 INFO Trade paths (post path-sim): 980
+2026-05-12 15:16:13,843 INFO   priced 250/980  elapsed=9.7s  skip_no_entry=0
+2026-05-12 15:16:18,984 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:19,798 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:24,132 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:24,910 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:25,678 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:26,834 INFO   priced 500/980  elapsed=22.7s  skip_no_entry=3
+2026-05-12 15:16:28,584 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:29,480 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:37,645 INFO   priced 750/980  elapsed=33.5s  skip_no_entry=7
+2026-05-12 15:16:39,308 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:40,507 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:48,061 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:49,002 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 15:16:50,105 INFO Priced cell B_spr_L15_S30_dte20: N=970 skip_no_entry=10
+2026-05-12 15:16:50,114 INFO Wrote trades_combined.parquet: 970 rows
+2026-05-12 15:16:50,115 INFO Headline metrics: {'n': 970, 'win_rate': 0.5247422680412371, 'mean_rop': 1.2277806746970528, 'std_rop': 3.612199097061306, 'mean_hold_days': 14.664948453608247, 'sharpe': 1.408993902085127, 'sx_deflated_558': 1.8577098388108086, 'max_dd': -56.561396154203976, 'total_pnl': 1079.7615999999994}
+2026-05-12 15:16:50,149 INFO Per-ticker audit rows: 61
+2026-05-12 15:16:50,150 INFO Flagged net-negative new tickers (n=13): ['OXY', 'DHR', 'MCD', 'PANW', 'EOG', 'HON', 'NXPI', 'PYPL', 'NOW', 'CRWD', 'DE', 'FTNT', 'AMGN']
+2026-05-12 15:16:50,152 INFO Combined trades: N=970  tickers_with_trades=79  new_tickers_with_trades=49
+/home/user/workspace/optionsr_research/universe_expansion_2026_05_12/run_combined.py:425: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "elapsed_s": (datetime.utcnow() - t_start).total_seconds(),
+2026-05-12 15:16:50,152 INFO Wrote summary_combined.json
+2026-05-12 15:16:50,152 INFO DONE

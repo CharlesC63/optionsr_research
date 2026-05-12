@@ -1,0 +1,21 @@
+{
+  "cell_name": "spr_L15_S30_dte30plus_exit_squeeze_ultra_exit",
+  "family": "spread",
+  "exit_policy": "squeeze_ultra_exit",
+  "long_atr": 1.5,
+  "short_atr": 3.0,
+  "dte": "30plus",
+  "delta": null,
+  "n": 969,
+  "hit": 0.4282765737874097,
+  "mean_rop": 0.08067874793499123,
+  "std_rop": 0.9315308359698138,
+  "mean_hold": 3.268317853457172,
+  "sharpe": 0.7605014409363332,
+  "sx_deflated_558": 1.0021779204232377,
+  "max_dd": -14.951219990821748,
+  "total_pnl": 7.399999999996979,
+  "exit_reason_breakdown": {
+    "policy": 969
+  }
+}

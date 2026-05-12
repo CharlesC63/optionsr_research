@@ -1,0 +1,22 @@
+{
+  "cell_name": "B2_trend_up_only_stable_traj",
+  "family": "B_tighten",
+  "filter_desc": "trend==UP AND traj in {STABLE,COMPRESSING}",
+  "n": 740,
+  "sharpe": 1.2770024976110403,
+  "sx_deflated_558": 1.4705862705712958,
+  "hit": 0.5081081081081081,
+  "mean_rop": 1.0172263076783168,
+  "std_rop": 3.3025325932170557,
+  "mean_hold": 14.66081081081081,
+  "max_dd": -51.14404553471741,
+  "total_pnl": 398.7129999999995,
+  "exit_reason_breakdown": {
+    "policy": 374,
+    "stop": 295,
+    "time": 71
+  },
+  "gate_activation_rate": 0.5383839219253991,
+  "retention_pct": 0.5705474171164225,
+  "n_no_regime_reference": 1297
+}

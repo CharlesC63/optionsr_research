@@ -1,0 +1,19 @@
+{
+  "cell_name": "f3_hilo_up_signal_any_major",
+  "family": "confirmation",
+  "filter_desc": "hilo__up_signal_any_major == True",
+  "n": 63,
+  "sharpe": 1.3631233275609418,
+  "sx_deflated_558": 0.45802409506603436,
+  "hit": 0.4126984126984127,
+  "mean_rop": 0.8071790933672013,
+  "std_rop": 2.519448602980787,
+  "mean_hold": 13.920634920634921,
+  "max_dd": -13.26092352494073,
+  "total_pnl": 1.2100000000001327,
+  "exit_reason_breakdown": {
+    "stop": 32,
+    "policy": 26,
+    "time": 5
+  }
+}

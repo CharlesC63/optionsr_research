@@ -1,0 +1,265 @@
+{
+  "n_trades": 382,
+  "iv_coverage_entry": 382,
+  "iv_coverage_exit": 328,
+  "four_way_matrix": [
+    {
+      "cell": "DIR_WIN+OPT_WIN",
+      "n": 208,
+      "mean_rop": 0.8112796076464163,
+      "std_rop": 0.31064218553346973,
+      "mean_iv_change": 0.2757244415333614,
+      "mean_hold_days": 12.850961538461538,
+      "mean_entry_iv": 0.2957561499325213,
+      "mean_dte": 38.50480769230769,
+      "mean_entry_premium": 14.923100961538463,
+      "mean_delta": 0.7205279285683405
+    },
+    {
+      "cell": "DIR_WIN+OPT_LOSS",
+      "n": 0,
+      "mean_rop": NaN,
+      "std_rop": NaN,
+      "mean_iv_change": NaN,
+      "mean_hold_days": NaN,
+      "mean_entry_iv": NaN,
+      "mean_dte": NaN,
+      "mean_entry_premium": NaN,
+      "mean_delta": NaN
+    },
+    {
+      "cell": "DIR_LOSS+OPT_WIN",
+      "n": 0,
+      "mean_rop": NaN,
+      "std_rop": NaN,
+      "mean_iv_change": NaN,
+      "mean_hold_days": NaN,
+      "mean_entry_iv": NaN,
+      "mean_dte": NaN,
+      "mean_entry_premium": NaN,
+      "mean_delta": NaN
+    },
+    {
+      "cell": "DIR_LOSS+OPT_LOSS",
+      "n": 129,
+      "mean_rop": -0.7551782613843427,
+      "std_rop": 0.16079637849325804,
+      "mean_iv_change": 0.04092379766290382,
+      "mean_hold_days": 14.372093023255815,
+      "mean_entry_iv": 0.29466230767360513,
+      "mean_dte": 38.286821705426355,
+      "mean_entry_premium": 18.93608527131783,
+      "mean_delta": 0.7233377656958079
+    },
+    {
+      "cell": "VERTICAL (label NaN)",
+      "n": 45,
+      "mean_rop": -0.37071864813718897,
+      "std_rop": 0.4714715818654463,
+      "mean_iv_change": 1.5341665710475638,
+      "mean_hold_days": 29.4,
+      "mean_entry_iv": 0.2446539604332492,
+      "mean_dte": 38.333333333333336,
+      "mean_entry_premium": 9.996111111111109,
+      "mean_delta": 0.7209364805237597
+    }
+  ],
+  "leakage_signature": {
+    "n_leakage": 0,
+    "n_others": 382,
+    "mean_hold_days_leakage": NaN,
+    "mean_hold_days_others": 15.31413612565445,
+    "mean_iv_change_leakage": NaN,
+    "mean_iv_change_others": 0.2264997580967281,
+    "mean_entry_iv_leakage": NaN,
+    "mean_entry_iv_others": 0.28936687197737093,
+    "mean_dte_leakage": NaN,
+    "mean_dte_others": 38.410994764397905,
+    "mean_entry_premium_leakage": NaN,
+    "mean_rop_leakage": NaN,
+    "mean_theta_decay_leakage": NaN,
+    "mean_vega_pnl_leakage": NaN,
+    "mean_residual_leakage": NaN,
+    "mean_actual_pnl_leakage": NaN,
+    "mean_delta_pnl_leakage": NaN
+  },
+  "leakage_per_ticker_top": [],
+  "ols_diagnosis": {
+    "n": 328,
+    "r2": 0.7807395898464842,
+    "coef": {
+      "intercept": 97.30943436552205,
+      "delta_pnl": 1.1226575069501479,
+      "vega_term": 6.187335891313838,
+      "theta_decay": -0.7076895301635219
+    },
+    "var_share": {
+      "delta_pnl": 0.9595705456013108,
+      "vega_term": 0.0037363227741621305,
+      "theta_decay": 0.03669313162452717
+    },
+    "mean_abs_contribution_dollar": {
+      "delta_pnl": 1146.792453560382,
+      "vega_term": 35.31700004048491,
+      "theta_decay": 225.52826196789812
+    },
+    "univariate_corr": {
+      "delta_pnl_dollar": 0.8700617234727975,
+      "vega_term": 0.11870523047381529,
+      "theta_decay_dollar": -0.19731914141115992,
+      "iv_change": 0.051587327017005594
+    }
+  },
+  "counterfactuals": {
+    "base_sharpe": 0.7287045946256147,
+    "base_mean_rop": 0.1430518939939813,
+    "scenarios": {
+      "BASE": {
+        "n": 382,
+        "mean_rop": 0.1430518939939813,
+        "std_rop": 0.7963355852637872,
+        "mean_hold_days": 15.31413612565445,
+        "sharpe": 0.7287045946256147,
+        "sharpe_lift_vs_base": 0.0,
+        "note": "Original 382 trades"
+      },
+      "DELTA_GE_080": {
+        "n": 1,
+        "mean_rop": 1.1151079136690647,
+        "std_rop": 0.0,
+        "mean_hold_days": 6.0,
+        "sharpe": NaN,
+        "sharpe_lift_vs_base": NaN,
+        "note": "Filter to entries where selected delta >= 0.80"
+      },
+      "ENTRY_IV_LE_P75": {
+        "n": 286,
+        "mean_rop": 0.14914445195433532,
+        "std_rop": 0.7626461171493433,
+        "mean_hold_days": 16.02097902097902,
+        "sharpe": 0.7756035418721071,
+        "sharpe_lift_vs_base": 0.04689894724649246,
+        "note": "Drop trades with entry IV > 75th percentile (0.323)"
+      },
+      "ENTRY_IV_LE_P50": {
+        "n": 191,
+        "mean_rop": 0.051850410952447544,
+        "std_rop": 0.7804740258059705,
+        "mean_hold_days": 16.706806282722514,
+        "sharpe": 0.25801639349340516,
+        "sharpe_lift_vs_base": -0.4706882011322095,
+        "note": "Drop trades with entry IV > 50th percentile (0.273)"
+      },
+      "DROP_ABT_KO_BA": {
+        "n": 314,
+        "mean_rop": 0.31353031364204564,
+        "std_rop": 0.7485395837600333,
+        "mean_hold_days": 14.44267515923567,
+        "sharpe": 1.7496098469687562,
+        "sharpe_lift_vs_base": 1.0209052523431414,
+        "note": "Drop ABT, KO, BA (adverse-selection trio)"
+      },
+      "NO_VOL_CRUSH_NEG02": {
+        "n": 290,
+        "mean_rop": 0.33371989290553233,
+        "std_rop": 0.7556448003894718,
+        "mean_hold_days": 13.062068965517241,
+        "sharpe": 1.9398077111533754,
+        "sharpe_lift_vs_base": 1.2111031165277608,
+        "note": "Keep only trades with iv_change >= -0.02 (no >2 vol-pt crush) \u2014 ex-ante infeasible filter, used as upper bound"
+      },
+      "DELTA_GE_080_AND_DROP_BAD": {
+        "n": 1,
+        "mean_rop": 1.1151079136690647,
+        "std_rop": 0.0,
+        "mean_hold_days": 6.0,
+        "sharpe": NaN,
+        "sharpe_lift_vs_base": NaN,
+        "note": "Combination of (A) + dropping ABT/KO/BA"
+      }
+    }
+  },
+  "reselection_counterfactuals": [
+    {
+      "name": "delta_ge_080_dte_30_45",
+      "n": 382,
+      "n_no_contract": 0,
+      "mean_rop": 0.11662646352083002,
+      "std_rop": 0.6798424792212242,
+      "mean_hold_days": 15.31413612565445,
+      "mean_delta_sel": 0.8143417419703823,
+      "mean_dte_sel": 37.32722513089005,
+      "mean_entry_premium": 20.965170157068062,
+      "sharpe": 0.695893576859208
+    },
+    {
+      "name": "delta_ge_085_dte_30_45",
+      "n": 382,
+      "n_no_contract": 0,
+      "mean_rop": 0.09462523420250314,
+      "std_rop": 0.589030734591556,
+      "mean_hold_days": 15.31413612565445,
+      "mean_delta_sel": 0.862402759725981,
+      "mean_dte_sel": 37.518324607329845,
+      "mean_entry_premium": 25.220876963350786,
+      "sharpe": 0.6516629500464886
+    },
+    {
+      "name": "delta_ge_070_dte_60_90",
+      "n": 341,
+      "n_no_contract": 41,
+      "mean_rop": 0.10790184060831451,
+      "std_rop": 0.5476543720395017,
+      "mean_hold_days": 15.607038123167156,
+      "mean_delta_sel": 0.7351280591729152,
+      "mean_dte_sel": 76.7683284457478,
+      "mean_entry_premium": 23.282463343108503,
+      "sharpe": 0.7917030512220196
+    },
+    {
+      "name": "delta_ge_080_dte_60_90",
+      "n": 341,
+      "n_no_contract": 41,
+      "mean_rop": 0.08923843074269791,
+      "std_rop": 0.45030215643728194,
+      "mean_hold_days": 15.607038123167156,
+      "mean_delta_sel": 0.8251804339472715,
+      "mean_dte_sel": 76.73607038123167,
+      "mean_entry_premium": 31.775439882697945,
+      "sharpe": 0.7963205486955731
+    },
+    {
+      "name": "delta_ge_085_dte_60_90",
+      "n": 341,
+      "n_no_contract": 41,
+      "mean_rop": 0.07821435654799692,
+      "std_rop": 0.39576359510189996,
+      "mean_hold_days": 15.607038123167156,
+      "mean_delta_sel": 0.8715748638562876,
+      "mean_dte_sel": 76.85043988269794,
+      "mean_entry_premium": 37.78760997067449,
+      "sharpe": 0.794128274479293
+    },
+    {
+      "name": "delta_ge_090_dte_45_90",
+      "n": 382,
+      "n_no_contract": 0,
+      "mean_rop": 0.06677739792954016,
+      "std_rop": 0.3744155375282124,
+      "mean_hold_days": 15.31413612565445,
+      "mean_delta_sel": 0.9115499639387644,
+      "mean_dte_sel": 64.3586387434555,
+      "mean_entry_premium": 40.3758115183246,
+      "sharpe": 0.7234851946252471
+    }
+  ],
+  "early_exit_day10_15ATR": {
+    "n": 382,
+    "n_bailed": 127,
+    "n_kept": 255,
+    "mean_rop": 0.10535940426278564,
+    "std_rop": 0.6944746287770407,
+    "mean_hold_days": 11.50523560209424,
+    "sharpe": 0.7100181231055652
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "feature_pool_size": 325,
+  "orats_only_excluded": 43,
+  "panel_a_rows": 43566,
+  "panel_b_rows": 558,
+  "random_control_ic_a": -0.001739561210737118,
+  "random_control_ci_a": [
+    -0.010863237593857438,
+    0.007506975483210616
+  ],
+  "random_control_ic_b": 0.031484431733391736,
+  "random_control_ci_b": [
+    -0.04812946657397786,
+    0.11607375005248281
+  ],
+  "n_selected": 25,
+  "top_25_features": [
+    "tr__tr_falling_4",
+    "tr__tr_signed_state",
+    "tr__tr_rising_3",
+    "tr__tr_falling_5",
+    "sr__sr_loose_signed",
+    "tr__tr_rising_5",
+    "tr__tr_value_3",
+    "tr__tr_state_bearish_4",
+    "sr__sr_bullaccel_3",
+    "tr__tr_state_bullish_4",
+    "tr__tr_state_bullish_5",
+    "tr__tr_state_bearish_5",
+    "tr__tr_value_4",
+    "sr__sr_bearaccel_3",
+    "tr__tr_bearish_entry",
+    "sr__sr_bulldecel_3",
+    "sr__sr_bullaccel_4",
+    "tr__tr_bullish_entry",
+    "sr__sr_bulldecel_4",
+    "tr__tr_state_bullish_6",
+    "tr__tr_state_bearish_6",
+    "sr__sr_hist_2",
+    "b3__sma50_slope_down",
+    "ema__snw_state",
+    "sr__sr_beardecel_3"
+  ],
+  "results_path": "/home/user/workspace/optionsr_research/bucket_a/pilot_2/results.parquet",
+  "top_25_path": "/home/user/workspace/optionsr_research/bucket_a/pilot_2/top_25_orthogonal.parquet",
+  "rho_matrix_path": "/home/user/workspace/optionsr_research/bucket_a/pilot_2/orthogonality_matrix.parquet"
+}

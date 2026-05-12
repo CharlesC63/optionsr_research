@@ -1,0 +1,43 @@
+{
+  "version": "pilot_2_v2",
+  "matrix_path": "/home/user/workspace/optionsr_research/feature_matrix_v3_regime_expanded_leakfree.parquet",
+  "trades_path": "/home/user/workspace/optionsr_research/bucket_a/pilot_1_hygiene/per_variant/B_N5_h5.parquet",
+  "n_boot": 1000,
+  "rho_max": 0.7,
+  "top_n": 25,
+  "feature_pool_size": 325,
+  "orats_only_excluded": 43,
+  "panel_a_rows": 43566,
+  "panel_b_rows": 558,
+  "random_control_ic_a": -0.001739561210737118,
+  "random_control_ci_a": [
+    -0.010863237593857438,
+    0.007506975483210616
+  ],
+  "random_control_ic_b": 0.031484431733391736,
+  "random_control_ci_b": [
+    -0.04812946657397786,
+    0.11607375005248281
+  ],
+  "n_selected": 15,
+  "top_25_features": [
+    "b3__sma50_slope_pct",
+    "ema__snw_state",
+    "raf__major_buy_value",
+    "rsi_14_z20",
+    "tr__tr_falling_3",
+    "sqz_u__bb_kc_ratio",
+    "momcont__vol_avg_50",
+    "ema__sp_state",
+    "b3__big3_squeeze_on",
+    "rv_60d",
+    "qp__l2",
+    "sr__sr_bearaccel_3",
+    "b3__sn_close_lt_sma200",
+    "ema__stack_state_unreliable",
+    "b3__sn_close_lt_sma50"
+  ],
+  "results_path": "/home/user/workspace/optionsr_research/bucket_a/pilot_2_v2/results.parquet",
+  "top_25_path": "/home/user/workspace/optionsr_research/bucket_a/pilot_2_v2/top_25_orthogonal.parquet",
+  "rho_matrix_path": "/home/user/workspace/optionsr_research/bucket_a/pilot_2_v2/orthogonality_matrix.parquet"
+}

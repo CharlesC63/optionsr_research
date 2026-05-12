@@ -1,0 +1,96 @@
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:07:53Z] [INFO] === api_adapter_v1 start === tickers=['AMGN', 'BKNG', 'BLK', 'BMY', 'CMCSA', 'COIN', 'CRWD', 'DDOG', 'DE', 'DHR', 'DIS', 'EMR', 'EOG', 'F', 'FCX', 'FTNT', 'GD', 'GILD', 'GM', 'HON', 'HPE', 'ISRG', 'LMT', 'MCD', 'MDT', 'MMM', 'MPC', 'NEM', 'NKE', 'NOC', 'NOW', 'NXPI', 'OXY', 'PANW', 'PEP', 'PFE', 'PLTR', 'PYPL', 'RTX', 'SBUX', 'SCHW', 'SLB', 'T', 'TMO', 'TMUS', 'UBER', 'UNP', 'USB', 'ZTS'] start=2024-01-02 end=2026-05-08 workers=4 dry_run=False
+[2026-05-12T15:07:53Z] [INFO] plan: 49 tickers × 590 trading days = 28910 (ticker, date) pairs; batched 5/call -> ~5900 API calls; budget 800/min
+[2026-05-12T15:07:53Z] [INFO] ticker batches: [['AMGN', 'BKNG', 'BLK', 'BMY', 'CMCSA'], ['COIN', 'CRWD', 'DDOG', 'DE', 'DHR'], ['DIS', 'EMR', 'EOG', 'F', 'FCX'], ['FTNT', 'GD', 'GILD', 'GM', 'HON'], ['HPE', 'ISRG', 'LMT', 'MCD', 'MDT'], ['MMM', 'MPC', 'NEM', 'NKE', 'NOC'], ['NOW', 'NXPI', 'OXY', 'PANW', 'PEP'], ['PFE', 'PLTR', 'PYPL', 'RTX', 'SBUX'], ['SCHW', 'SLB', 'T', 'TMO', 'TMUS'], ['UBER', 'UNP', 'USB', 'ZTS']]
+[2026-05-12T15:07:53Z] [INFO] progress: done=1/5900 calls=0 (200=0 404=0 err=0) rows=0 files=0 skipped=520 elapsed=0.1s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:08:23Z] [INFO] progress: done=1405/5900 calls=98 (200=98 404=0 err=0) rows=619654 files=476 skipped=6405 elapsed=30.2s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:08:53Z] [INFO] progress: done=1509/5900 calls=203 (200=203 404=0 err=0) rows=1277084 files=985 skipped=6405 elapsed=60.3s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:09:23Z] [INFO] progress: done=1605/5900 calls=298 (200=298 404=0 err=0) rows=1902004 files=1456 skipped=6405 elapsed=90.3s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:09:53Z] [INFO] progress: done=1705/5900 calls=398 (200=398 404=0 err=0) rows=2555844 files=1946 skipped=6405 elapsed=120.6s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:10:24Z] [INFO] progress: done=1802/5900 calls=495 (200=495 404=0 err=0) rows=3194764 files=2421 skipped=6405 elapsed=150.8s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:10:54Z] [INFO] progress: done=1895/5900 calls=588 (200=588 404=0 err=0) rows=3826296 files=2877 skipped=6405 elapsed=181.0s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:11:24Z] [INFO] progress: done=1989/5900 calls=682 (200=682 404=0 err=0) rows=4482200 files=3338 skipped=6405 elapsed=211.1s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:11:54Z] [INFO] progress: done=2091/5900 calls=784 (200=784 404=0 err=0) rows=5185144 files=3837 skipped=6405 elapsed=241.4s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:12:24Z] [INFO] progress: done=2181/5900 calls=874 (200=874 404=0 err=0) rows=5807020 files=4278 skipped=6405 elapsed=271.5s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:12:55Z] [INFO] progress: done=2272/5900 calls=965 (200=965 404=0 err=0) rows=6459652 files=4724 skipped=6405 elapsed=302.0s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:13:26Z] [INFO] progress: done=2367/5900 calls=1060 (200=1060 404=0 err=0) rows=7111132 files=5189 skipped=6405 elapsed=332.7s
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:13:49Z] [INFO] progress: done=5900/5900 calls=1135 (200=1135 404=0 err=0) rows=7632284 files=5557 skipped=23349 elapsed=356.2s
+[2026-05-12T15:13:49Z] [INFO] === validation phase ===
+/home/user/workspace/orats_adapter/api_adapter_v1.py:84: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  line = f"[{datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ')}] [{level}] {msg}"
+[2026-05-12T15:13:54Z] [INFO] wrote validation: /home/user/workspace/optionsr_session_log/ORATS_BACKFILL_VALIDATION_2026_05_12.csv
+ticker  pass      reason  files    rows  dte_min  dte_max  delta_min  delta_max  schema_ok
+  AMGN  True                590  984728        1      837       -1.0        1.0       True
+  BKNG  True                590 3700176        1      953       -1.0        1.0       True
+   BLK  True                590 1559796        1      953       -1.0        1.0       True
+   BMY  True                590  541636        1     1016       -1.0        1.0       True
+ CMCSA  True                590  416622        1      869       -1.0        1.0       True
+  COIN  True                590 1785958        1      953       -1.0        1.0       True
+  CRWD  True                590 1487598        1      953       -1.0        1.0       True
+  DDOG  True                590  835466        1      953       -1.0        1.0       True
+    DE  True                590  973192        1      869       -1.0        1.0       True
+   DHR  True                590  665892        1      837       -1.0        1.0       True
+   DIS  True                590  698180        1      869       -1.0        1.0       True
+   EMR  True                590  600524        1      837       -1.0        1.0       True
+   EOG  True                590  783858        1      953       -1.0        1.0       True
+     F  True                590  369546        1      869       -1.0        1.0       True
+   FCX  True                590  552472        1      869       -1.0        1.0       True
+  FTNT  True                590  588786        1      869       -1.0        1.0       True
+    GD  True                590  800316        1      869       -1.0        1.0       True
+  GILD  True                590  644988        1     1016       -1.0        1.0       True
+    GM  True                590  561718        1      869       -1.0        1.0       True
+   HON  True                590  629730        1      869       -1.0        1.0       True
+   HPE  True                590  419894        1      837       -1.0        1.0       True
+  ISRG  True                590 1269032        1      953       -1.0        1.0       True
+   LMT  True                590 1198532        1      869       -1.0        1.0       True
+   MCD  True                590  914776        1      869       -1.0        1.0       True
+   MDT  True                590  566474        1      837       -1.0        1.0       True
+   MMM  True                590  655468        1      837       -1.0        1.0       True
+   MPC  True                590  675300        1      869       -1.0        1.0       True
+   NEM  True                590  592112        1      869       -1.0        1.0       True
+   NKE  True                590  765638        1      869       -1.0        1.0       True
+   NOC  True                590  849506        1      837       -1.0        1.0       True
+   NOW  True                590 1814744        1      869       -1.0        1.0       True
+  NXPI  True                590  655782        1      837       -1.0        1.0       True
+   OXY  True                590  541050        1      953       -1.0        1.0       True
+  PANW  True                590 1302118        1      953       -1.0        1.0       True
+   PEP  True                590  627358        1      837       -1.0        1.0       True
+   PFE  True                590  500420        1      869       -1.0        1.0       True
+  PLTR  True                590 1075704        1     1016       -1.0        1.0       True
+  PYPL  True                590  733300        1      953       -1.0        1.0       True
+   RTX  True                590  621226        1      869       -1.0        1.0       True
+  SBUX  True                590  588622        1      869       -1.0        1.0       True
+  SCHW  True                590  658392        1      953       -1.0        1.0       True
+   SLB  True                590  474966        1      837       -1.0        1.0       True
+     T  True                590  401230        1      837       -1.0        1.0       True
+   TMO  True                590  946688        1      869       -1.0        1.0       True
+  TMUS  True                590  756234        1      953       -1.0        1.0       True
+  UBER  True                590  762182        1      953       -1.0        1.0       True
+   UNP  True                590  900618        1      869       -1.0        1.0       True
+   USB  True                590  451804        1      953       -1.0        1.0       True
+   ZTS False see_metrics    590  316146        8      837       -1.0        1.0       True

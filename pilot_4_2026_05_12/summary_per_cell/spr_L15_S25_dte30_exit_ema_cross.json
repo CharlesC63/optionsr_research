@@ -1,0 +1,23 @@
+{
+  "cell_name": "spr_L15_S25_dte30_exit_ema_cross",
+  "family": "spread",
+  "exit_policy": "ema_cross",
+  "long_atr": 1.5,
+  "short_atr": 2.5,
+  "dte": "30",
+  "delta": null,
+  "n": 972,
+  "hit": 0.3405349794238683,
+  "mean_rop": 0.16099374264687366,
+  "std_rop": 1.4580776442000176,
+  "mean_hold": 17.144032921810698,
+  "sharpe": 0.4233232481018682,
+  "sx_deflated_558": 0.5587121975004679,
+  "max_dd": -54.76107529673604,
+  "total_pnl": -12.809999999999093,
+  "exit_reason_breakdown": {
+    "policy": 540,
+    "stop": 253,
+    "time": 179
+  }
+}

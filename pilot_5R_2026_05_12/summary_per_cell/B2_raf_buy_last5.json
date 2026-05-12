@@ -1,0 +1,23 @@
+{
+  "cell_name": "B2_raf_buy_last5",
+  "family": "B_event_lookback",
+  "filter_desc": "raf__major_buy_event fired in last 5 trading days (inclusive)",
+  "lookback_days": 5,
+  "n": 555,
+  "sharpe": 1.1833543725480065,
+  "sx_deflated_558": 1.180169025255914,
+  "hit": 0.4972972972972973,
+  "mean_rop": 0.9995908414371171,
+  "std_rop": 3.576442420455283,
+  "mean_hold": 14.057657657657657,
+  "max_dd": -36.80038120628956,
+  "total_pnl": 272.07499999999914,
+  "exit_reason_breakdown": {
+    "policy": 277,
+    "stop": 213,
+    "time": 65
+  },
+  "avg_raf_state_at_entry": 0.26846846846846845,
+  "avg_raf_adx_at_entry": 17.82054901123047,
+  "retention_pct": 0.5709876543209876
+}

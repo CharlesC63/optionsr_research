@@ -1,0 +1,19 @@
+{
+  "cell_name": "f2_vol_dollar_above_median",
+  "family": "volume_filter",
+  "filter_desc": "vol__dollar_volume > per_ticker_median",
+  "n": 360,
+  "sharpe": 1.3958338674612785,
+  "sx_deflated_558": 1.1211607422816277,
+  "hit": 0.5833333333333334,
+  "mean_rop": 1.3877263840260168,
+  "std_rop": 4.129239272688957,
+  "mean_hold": 14.608333333333333,
+  "max_dd": -15.103910617954782,
+  "total_pnl": 393.92999999999955,
+  "exit_reason_breakdown": {
+    "policy": 207,
+    "stop": 111,
+    "time": 42
+  }
+}

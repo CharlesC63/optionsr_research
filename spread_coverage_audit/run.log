@@ -1,0 +1,91 @@
+2026-05-12 14:08:12,773 INFO ======================================================================
+2026-05-12 14:08:12,774 INFO Spread Strike Coverage Audit START
+2026-05-12 14:08:12,774 INFO ======================================================================
+2026-05-12 14:08:12,793 INFO entries=382  bt3=181  bt1=382
+2026-05-12 14:08:12,797 INFO missing trades: 201 (expected 201)
+2026-05-12 14:08:12,798 INFO Probing chains for 201 missing signals...
+2026-05-12 14:08:14,012 INFO   ... 50/201
+2026-05-12 14:08:15,154 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:15,769 INFO   ... 100/201
+2026-05-12 14:08:16,151 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:16,451 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:17,432 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:18,004 INFO   ... 150/201
+2026-05-12 14:08:19,233 INFO   ... 200/201
+2026-05-12 14:08:19,241 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:19,535 INFO Saved missing_trades.parquet (201 rows)
+2026-05-12 14:08:19,555 INFO Selection bias: strike_available_181 win_rate=0.5921  missing_201 win_rate=0.6378
+2026-05-12 14:08:19,555 INFO Running relaxed backtest: v1_strict
+2026-05-12 14:08:23,421 INFO   v1_strict ... 100/382
+2026-05-12 14:08:25,649 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:27,127 INFO   v1_strict ... 200/382
+2026-05-12 14:08:28,755 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:29,045 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:30,378 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:32,022 INFO   v1_strict ... 300/382
+2026-05-12 14:08:32,283 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:32,577 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:35,248 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:35,522 INFO [v1_strict] N=181, skipped_no_chain=0, skipped_no_pair=201
+2026-05-12 14:08:35,525 INFO Running relaxed backtest: v2_175_widthATR
+2026-05-12 14:08:40,057 INFO   v2_175_widthATR ... 100/382
+2026-05-12 14:08:43,473 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:43,757 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:45,634 INFO   v2_175_widthATR ... 200/382
+2026-05-12 14:08:47,540 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:47,830 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:48,107 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:48,404 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:50,245 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:50,596 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:52,450 INFO   v2_175_widthATR ... 300/382
+2026-05-12 14:08:52,782 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:53,068 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:56,737 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:57,007 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:08:57,332 INFO [v2_175_widthATR] N=370, skipped_no_chain=0, skipped_no_pair=12
+2026-05-12 14:08:57,336 INFO Running relaxed backtest: v3_closest_to_2_3ATR
+2026-05-12 14:09:02,105 INFO   v3_closest_to_2_3ATR ... 100/382
+2026-05-12 14:09:05,540 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:05,840 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:07,608 INFO   v3_closest_to_2_3ATR ... 200/382
+2026-05-12 14:09:09,356 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:09,640 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:09,923 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:10,248 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:11,969 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:12,247 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:14,054 INFO   v3_closest_to_2_3ATR ... 300/382
+2026-05-12 14:09:14,408 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:14,694 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:18,491 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:18,778 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:19,047 INFO [v3_closest_to_2_3ATR] N=373, skipped_no_chain=0, skipped_no_pair=9
+2026-05-12 14:09:19,051 INFO Running relaxed backtest: v4_closest_2ATR_1tick
+2026-05-12 14:09:23,695 INFO   v4_closest_2ATR_1tick ... 100/382
+2026-05-12 14:09:26,996 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:27,310 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:29,019 INFO   v4_closest_2ATR_1tick ... 200/382
+2026-05-12 14:09:31,018 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:31,306 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:31,600 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:31,956 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:33,835 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:34,122 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:35,870 INFO   v4_closest_2ATR_1tick ... 300/382
+2026-05-12 14:09:36,205 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:36,483 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:40,141 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:40,478 INFO Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 14:09:40,737 INFO [v4_closest_2ATR_1tick] N=373, skipped_no_chain=0, skipped_no_pair=9
+2026-05-12 14:09:40,745 INFO Saved relaxed_backtests.parquet rows=1297
+2026-05-12 14:09:40,750 INFO Relaxed summary:
+              version  n_trades  coverage_fraction  win_rate  mean_rop  std_rop  mean_hold_days   sharpe
+            v1_strict       181           0.473822  0.486188  0.670022 2.165104       17.099448 1.188009
+      v2_175_widthATR       370           0.968586  0.527027  0.735958 2.879265       15.502703 1.030548
+ v3_closest_to_2_3ATR       373           0.976440  0.538874  0.872437 2.091546       15.404826 1.687091
+v4_closest_2ATR_1tick       373           0.976440  0.538874  0.819326 2.077478       15.404826 1.595116
+2026-05-12 14:09:40,751 INFO Saved audit_summary.json
+2026-05-12 14:09:40,751 INFO ======================================================================
+2026-05-12 14:09:40,751 INFO Audit END
+2026-05-12 14:09:40,751 INFO ======================================================================

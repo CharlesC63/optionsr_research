@@ -1,0 +1,90 @@
+{
+  "winner_cell": "B_spr_L15_S30_dte20",
+  "cells_under_comparison": [
+    "B_spr_L15_S30_dte20",
+    "B_spr_L15_S25_dte20",
+    "B_spr_L15_S35_dte20",
+    "B_spr_L20_S30_dte20",
+    "B_spr_L15_S30_dte30",
+    "B_spr_L15_S30_dte45"
+  ],
+  "universe_dropped": [
+    "ABT",
+    "BA",
+    "KO"
+  ],
+  "n_active_tickers": 30,
+  "active_tickers": [
+    "AMAT",
+    "AMD",
+    "AXP",
+    "BAC",
+    "C",
+    "CAT",
+    "CRM",
+    "CSCO",
+    "CVX",
+    "DELL",
+    "GE",
+    "GOOGL",
+    "GS",
+    "IBM",
+    "INTU",
+    "JNJ",
+    "LRCX",
+    "META",
+    "MRK",
+    "MS",
+    "MU",
+    "NFLX",
+    "ORCL",
+    "QCOM",
+    "SPX",
+    "TXN",
+    "VZ",
+    "WFC",
+    "WMT",
+    "XLF"
+  ],
+  "sector_split_status": "N/A (no sector metadata in trades parquet or per_ticker_breakdown.csv)",
+  "full_post_drop_sharpe": 2.894241927286017,
+  "full_post_drop_n": 314,
+  "random_folds": {
+    "n_folds": 10,
+    "mean_test_sharpe": 2.8248692934342348,
+    "std_test_sharpe": 0.5261900371766444,
+    "min_test_sharpe": 2.1036694705207806,
+    "max_test_sharpe": 3.7757403676671095,
+    "param_instability_fraction": 0.8,
+    "deflated_mean_test_sharpe": 1.6956833502812274
+  },
+  "all_folds": {
+    "n_folds": 13,
+    "mean_test_sharpe": 2.787940066090563,
+    "min_test_sharpe": 2.1036694705207806,
+    "param_instability_fraction": 0.7692307692307693
+  },
+  "loo_top3_universe_dependence": [
+    {
+      "ticker": "GS",
+      "portfolio_delta": -0.17514013070322898,
+      "train_sharpe_29": 2.719101796582788,
+      "n_test": 41
+    },
+    {
+      "ticker": "CVX",
+      "portfolio_delta": 0.1729506431572574,
+      "train_sharpe_29": 3.0671925704432743,
+      "n_test": 16
+    },
+    {
+      "ticker": "VZ",
+      "portfolio_delta": 0.14994014205488204,
+      "train_sharpe_29": 3.044182069340899,
+      "n_test": 19
+    }
+  ],
+  "loo_flagged_gt_50pct": [],
+  "loo_pct_diff_note": "pct_diff is 0 by construction; portfolio_delta is the substantive metric.",
+  "verdict": "GENERALIZES"
+}

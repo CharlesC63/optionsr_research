@@ -1,0 +1,22 @@
+{
+  "cell_name": "A5_not_stress",
+  "family": "A_remove",
+  "filter_desc": "regime_vol_level != STRESS",
+  "n": 1144,
+  "sharpe": 1.437771899160677,
+  "sx_deflated_558": 2.0586660568286406,
+  "hit": 0.5078671328671329,
+  "mean_rop": 1.0349455041748508,
+  "std_rop": 2.9700310934620116,
+  "mean_hold": 14.802447552447552,
+  "max_dd": -58.7442137587675,
+  "total_pnl": 746.2079999999994,
+  "exit_reason_breakdown": {
+    "policy": 580,
+    "stop": 422,
+    "time": 142
+  },
+  "gate_activation_rate": 0.844959060458192,
+  "retention_pct": 0.882035466461064,
+  "n_no_regime_reference": 1297
+}

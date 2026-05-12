@@ -1,0 +1,10 @@
+{
+  "wall_seconds": 392.2,
+  "combos_total": 7776,
+  "combos_failed": 0,
+  "best_sharpe": 2.4700264753456787,
+  "best_sharpe_x_sqrtN": 1.3102539553902297,
+  "best_total_pnl": 122736.0,
+  "max_n_trades": 773,
+  "log_path": "/home/user/workspace/optionsr_session_log/PILOT_2_8_REVISED_V2_RUN_LOG_20260512T120138Z.log"
+}

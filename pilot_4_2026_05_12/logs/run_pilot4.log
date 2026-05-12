@@ -1,0 +1,109 @@
+2026-05-12 16:04:13,252 | INFO | Universe size active=103
+2026-05-12 16:04:13,252 | INFO | ======================================================================
+2026-05-12 16:04:13,252 | INFO | PILOT 4 SWEEP START
+2026-05-12 16:04:13,252 | INFO | ======================================================================
+2026-05-12 16:04:13,252 | INFO | Loading working frame ...
+2026-05-12 16:04:13,301 | INFO | Working frame filtered to 103 tickers: 86514 rows
+2026-05-12 16:04:13,342 | INFO | Bars in entry window: 60455
+2026-05-12 16:04:13,354 | INFO | Funnel: bars=60455 regime=42745 ema=21683 zone=7580 color=3915 dots=2547 hist=980 FINAL=980
+2026-05-12 16:04:13,358 | INFO | Entries built: 980  tickers=79
+2026-05-12 16:04:13,389 | INFO | --- Simulating underlying path under exit=atr3_touch ---
+2026-05-12 16:04:13,497 | INFO |     paths=980  exit_dist={'policy': 517, 'stop': 358, 'time': 105}
+2026-05-12 16:04:13,501 | INFO | --- Simulating underlying path under exit=trailing ---
+2026-05-12 16:04:13,611 | INFO |     paths=980  exit_dist={'policy': 517, 'stop': 314, 'time': 149}
+2026-05-12 16:04:13,615 | INFO | --- Simulating underlying path under exit=ema_cross ---
+2026-05-12 16:04:13,721 | INFO |     paths=980  exit_dist={'policy': 542, 'stop': 256, 'time': 182}
+2026-05-12 16:04:13,724 | INFO | --- Simulating underlying path under exit=squeeze_ultra_exit ---
+2026-05-12 16:04:13,827 | INFO |     paths=980  exit_dist={'policy': 980}
+2026-05-12 16:04:13,875 | INFO | Warming chain cache: 2331 unique (ticker,date) lookups
+2026-05-12 16:04:26,255 | INFO |   cache 500/2331  elapsed=12s
+2026-05-12 16:04:36,061 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:36,715 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:37,576 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:37,882 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:38,714 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:40,983 | INFO |   cache 1000/2331  elapsed=27s
+2026-05-12 16:04:44,904 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:45,262 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:45,523 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:45,818 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:46,652 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:50,591 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:50,858 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:54,222 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:54,499 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:04:55,504 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:05:00,993 | INFO |   cache 1500/2331  elapsed=47s
+2026-05-12 16:05:10,137 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:05:10,498 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:05:12,133 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:05:14,628 | INFO |   cache 2000/2331  elapsed=61s
+2026-05-12 16:05:21,133 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:05:21,409 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:05:22,212 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:05:22,476 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:05:23,287 | INFO | Found credentials in shared credentials file: ~/.aws/credentials
+2026-05-12 16:05:24,494 | INFO | Cache warmed in 71s
+2026-05-12 16:05:24,494 | INFO | Running cell spr_L15_S25_dte20_exit_atr3_touch
+2026-05-12 16:05:29,853 | INFO |   spr_L15_S25_dte20_exit_atr3_touch priced N=972 skip=8
+2026-05-12 16:05:29,862 | INFO | Running cell spr_L15_S25_dte20_exit_trailing
+2026-05-12 16:05:35,118 | INFO |   spr_L15_S25_dte20_exit_trailing priced N=972 skip=8
+2026-05-12 16:05:35,128 | INFO | Running cell spr_L15_S25_dte20_exit_ema_cross
+2026-05-12 16:05:40,385 | INFO |   spr_L15_S25_dte20_exit_ema_cross priced N=972 skip=8
+2026-05-12 16:05:40,396 | INFO | Running cell spr_L15_S25_dte20_exit_squeeze_ultra_exit
+2026-05-12 16:05:45,822 | INFO |   spr_L15_S25_dte20_exit_squeeze_ultra_exit priced N=972 skip=8
+2026-05-12 16:05:45,833 | INFO | Running cell spr_L15_S25_dte30_exit_atr3_touch
+2026-05-12 16:05:51,063 | INFO |   spr_L15_S25_dte30_exit_atr3_touch priced N=972 skip=8
+2026-05-12 16:05:51,074 | INFO | Running cell spr_L15_S25_dte30_exit_trailing
+2026-05-12 16:05:56,403 | INFO |   spr_L15_S25_dte30_exit_trailing priced N=972 skip=8
+2026-05-12 16:05:56,414 | INFO | Running cell spr_L15_S25_dte30_exit_ema_cross
+2026-05-12 16:06:01,703 | INFO |   spr_L15_S25_dte30_exit_ema_cross priced N=972 skip=8
+2026-05-12 16:06:01,714 | INFO | Running cell spr_L15_S25_dte30_exit_squeeze_ultra_exit
+2026-05-12 16:06:07,091 | INFO |   spr_L15_S25_dte30_exit_squeeze_ultra_exit priced N=972 skip=8
+2026-05-12 16:06:07,102 | INFO | Running cell spr_L15_S25_dte30plus_exit_atr3_touch
+2026-05-12 16:06:12,582 | INFO |   spr_L15_S25_dte30plus_exit_atr3_touch priced N=965 skip=15
+2026-05-12 16:06:12,593 | INFO | Running cell spr_L15_S25_dte30plus_exit_trailing
+2026-05-12 16:06:17,979 | INFO |   spr_L15_S25_dte30plus_exit_trailing priced N=965 skip=15
+2026-05-12 16:06:17,991 | INFO | Running cell spr_L15_S25_dte30plus_exit_ema_cross
+2026-05-12 16:06:23,396 | INFO |   spr_L15_S25_dte30plus_exit_ema_cross priced N=965 skip=15
+2026-05-12 16:06:23,407 | INFO | Running cell spr_L15_S25_dte30plus_exit_squeeze_ultra_exit
+2026-05-12 16:06:28,542 | INFO |   spr_L15_S25_dte30plus_exit_squeeze_ultra_exit priced N=965 skip=15
+2026-05-12 16:06:28,553 | INFO | Running cell spr_L15_S30_dte20_exit_atr3_touch
+2026-05-12 16:06:33,780 | INFO |   spr_L15_S30_dte20_exit_atr3_touch priced N=970 skip=10
+2026-05-12 16:06:33,791 | INFO | Running cell spr_L15_S30_dte20_exit_trailing
+2026-05-12 16:06:38,850 | INFO |   spr_L15_S30_dte20_exit_trailing priced N=970 skip=10
+2026-05-12 16:06:38,860 | INFO | Running cell spr_L15_S30_dte20_exit_ema_cross
+2026-05-12 16:06:44,111 | INFO |   spr_L15_S30_dte20_exit_ema_cross priced N=970 skip=10
+2026-05-12 16:06:44,121 | INFO | Running cell spr_L15_S30_dte20_exit_squeeze_ultra_exit
+2026-05-12 16:06:49,421 | INFO |   spr_L15_S30_dte20_exit_squeeze_ultra_exit priced N=970 skip=10
+2026-05-12 16:06:49,433 | INFO | Running cell spr_L15_S30_dte30_exit_atr3_touch
+2026-05-12 16:06:54,623 | INFO |   spr_L15_S30_dte30_exit_atr3_touch priced N=972 skip=8
+2026-05-12 16:06:54,634 | INFO | Running cell spr_L15_S30_dte30_exit_trailing
+2026-05-12 16:07:00,129 | INFO |   spr_L15_S30_dte30_exit_trailing priced N=972 skip=8
+2026-05-12 16:07:00,139 | INFO | Running cell spr_L15_S30_dte30_exit_ema_cross
+2026-05-12 16:07:05,541 | INFO |   spr_L15_S30_dte30_exit_ema_cross priced N=972 skip=8
+2026-05-12 16:07:05,551 | INFO | Running cell spr_L15_S30_dte30_exit_squeeze_ultra_exit
+2026-05-12 16:07:11,150 | INFO |   spr_L15_S30_dte30_exit_squeeze_ultra_exit priced N=972 skip=8
+2026-05-12 16:07:11,161 | INFO | Running cell spr_L15_S30_dte30plus_exit_atr3_touch
+2026-05-12 16:07:16,571 | INFO |   spr_L15_S30_dte30plus_exit_atr3_touch priced N=969 skip=11
+2026-05-12 16:07:16,582 | INFO | Running cell spr_L15_S30_dte30plus_exit_trailing
+2026-05-12 16:07:22,091 | INFO |   spr_L15_S30_dte30plus_exit_trailing priced N=969 skip=11
+2026-05-12 16:07:22,107 | INFO | Running cell spr_L15_S30_dte30plus_exit_ema_cross
+2026-05-12 16:07:27,674 | INFO |   spr_L15_S30_dte30plus_exit_ema_cross priced N=969 skip=11
+2026-05-12 16:07:27,684 | INFO | Running cell spr_L15_S30_dte30plus_exit_squeeze_ultra_exit
+2026-05-12 16:07:33,068 | INFO |   spr_L15_S30_dte30plus_exit_squeeze_ultra_exit priced N=969 skip=11
+2026-05-12 16:07:33,078 | INFO | Running cell lc_d65_dte30_exit_atr3
+2026-05-12 16:07:38,266 | INFO |   lc_d65_dte30_exit_atr3 priced N=975 skip=5
+2026-05-12 16:07:38,276 | INFO | Running cell lc_d70_dte30_exit_atr3
+2026-05-12 16:07:43,514 | INFO |   lc_d70_dte30_exit_atr3 priced N=975 skip=5
+2026-05-12 16:07:43,523 | INFO | Running cell lc_d75_dte30_exit_atr3
+2026-05-12 16:07:48,538 | INFO |   lc_d75_dte30_exit_atr3 priced N=975 skip=5
+2026-05-12 16:07:48,556 | INFO | Wrote leaderboard.csv with 27 rows
+2026-05-12 16:07:48,561 | INFO | Top 5:
+                        cell_name    family exit_policy  long_atr  short_atr dte  delta   n   Sharpe  Sx_deflated      hit     max_dd  total_pnl  exit_pct_atr3  exit_pct_stop  exit_pct_time  exit_pct_policy
+spr_L15_S25_dte20_exit_atr3_touch    spread  atr3_touch       1.5        2.5  20    NaN 972 1.464102     1.932357 0.527778 -56.157699   685.6330       0.529835       0.363169       0.106996         0.529835
+spr_L15_S30_dte20_exit_atr3_touch    spread  atr3_touch       1.5        3.0  20    NaN 970 1.408994     1.857710 0.524742 -56.561396  1079.7616       0.527835       0.364948       0.107216         0.527835
+           lc_d65_dte30_exit_atr3 long_call  atr3_touch       NaN        NaN  30   0.65 975 0.890677     1.177350 0.546667 -54.153192  1878.0930       0.526154       0.366154       0.107692         0.526154
+  spr_L15_S25_dte20_exit_trailing    spread    trailing       1.5        2.5  20    NaN 972 0.888173     1.172232 0.383745 -65.057482   -22.1300            NaN       0.318930       0.152263         0.528807
+           lc_d70_dte30_exit_atr3 long_call  atr3_touch       NaN        NaN  30   0.70 975 0.824925     1.090435 0.549744 -54.873154  1724.8780       0.526154       0.366154       0.107692         0.526154
+2026-05-12 16:07:48,561 | INFO | Sweep elapsed=215.3s

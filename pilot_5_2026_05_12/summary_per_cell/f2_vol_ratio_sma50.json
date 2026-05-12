@@ -1,0 +1,19 @@
+{
+  "cell_name": "f2_vol_ratio_sma50",
+  "family": "volume_filter",
+  "filter_desc": "vol__ratio_sma50 > 1.0",
+  "n": 180,
+  "sharpe": 2.009782044724578,
+  "sx_deflated_558": 1.141479496558588,
+  "hit": 0.5555555555555556,
+  "mean_rop": 0.8757012835181084,
+  "std_rop": 1.925391021828937,
+  "mean_hold": 12.905555555555555,
+  "max_dd": -10.362846125509108,
+  "total_pnl": 122.74499999999958,
+  "exit_reason_breakdown": {
+    "policy": 101,
+    "stop": 64,
+    "time": 15
+  }
+}

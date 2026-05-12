@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optionsr-research"
+version = "0.2.0"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

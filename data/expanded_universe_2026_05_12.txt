@@ -1,0 +1,94 @@
+# Bucket A expanded universe — add list (2026-05-12)
+# Methodology: hand-curated top liquid optionable US single names + ETFs not in
+# the retained 27-ticker universe. Massive REST aggregate-options-volume
+# endpoint was not reachable in-environment (no API key), so the fallback
+# from the brief was used. Names sourced from standard top-options-volume
+# leaders (CBOE volume leaders, optionscharts.com top tables) as of
+# 2026-05-08. Filtered to those with Massive S3 daily_rolled coverage in all
+# four sample months (2023-01, 2024-06, 2025-06, 2026-04). Foreign ADRs
+# (ARM, ASML, BABA, BIDU, JD, NIO, TSM) and recent IPOs / smaller names
+# absent from S3 (LCID, MDB, NET, OKTA, RBLX, RIVN, ROKU, SNOW, SOFI, SQ, ZS)
+# were dropped. Backfilled to 80 with high-options-liquidity S&P 500 names
+# from the S3-covered universe. After per-ticker continuity QA, ABNB was
+# also dropped (20-trading-day gap in Jan 2025 in Massive S3 coverage).
+# Anchor date: 2026-05-08
+# Count: 79
+ABT
+ADBE
+AMAT
+AMD
+AMGN
+AXP
+BA
+BAC
+BKNG
+BLK
+BMY
+C
+CAT
+CMCSA
+COIN
+CRM
+CRWD
+CSCO
+CVX
+DDOG
+DE
+DELL
+DHR
+DIS
+EMR
+EOG
+F
+FCX
+FTNT
+GD
+GE
+GILD
+GM
+GS
+HON
+HPE
+IBM
+INTC
+INTU
+ISRG
+KO
+LMT
+LRCX
+MCD
+MDT
+MMM
+MPC
+MRK
+MS
+MU
+NEM
+NFLX
+NKE
+NOC
+NOW
+NXPI
+ORCL
+OXY
+PANW
+PEP
+PFE
+PLTR
+PYPL
+QCOM
+RTX
+SBUX
+SCHW
+SLB
+T
+TMO
+TMUS
+TXN
+UBER
+UNP
+USB
+VZ
+WFC
+WMT
+ZTS

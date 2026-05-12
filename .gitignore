@@ -1,0 +1,45 @@
+# --- Raw market data (lives in S3) ---
+# orats_data is a sibling directory; just in case anyone symlinks it in:
+orats_data/
+chain_cache/
+*_chain_cache/
+
+# --- Large feature matrices (>50MB, S3 only) ---
+# GitHub blocks files >100MB; >50MB triggers warnings. Reproducible from src/.
+feature_matrix_v3_regime_expanded.parquet
+feature_matrix_v3_regime_expanded_leakfree.parquet
+feature_matrix_v3_regime_expanded_leakfree_plus_volume.parquet
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.venv/
+venv/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json

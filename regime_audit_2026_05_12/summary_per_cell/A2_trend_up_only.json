@@ -1,0 +1,22 @@
+{
+  "cell_name": "A2_trend_up_only",
+  "family": "A_remove",
+  "filter_desc": "regime_trend == UP",
+  "n": 964,
+  "sharpe": 1.4672316501114269,
+  "sx_deflated_558": 1.9285020471289316,
+  "hit": 0.5280082987551867,
+  "mean_rop": 1.0909315135502986,
+  "std_rop": 3.077944153346963,
+  "mean_hold": 14.705394190871369,
+  "max_dd": -55.20064355149839,
+  "total_pnl": 681.3529999999994,
+  "exit_reason_breakdown": {
+    "policy": 511,
+    "stop": 349,
+    "time": 104
+  },
+  "gate_activation_rate": 0.69683235464395,
+  "retention_pct": 0.7432536622976099,
+  "n_no_regime_reference": 1297
+}

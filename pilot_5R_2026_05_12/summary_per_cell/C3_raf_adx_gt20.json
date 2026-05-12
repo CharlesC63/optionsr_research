@@ -1,0 +1,22 @@
+{
+  "cell_name": "C3_raf_adx_gt20",
+  "family": "C_strength",
+  "filter_desc": "raf__adx_value > 20",
+  "n": 271,
+  "sharpe": 1.991107239688664,
+  "sx_deflated_558": 1.387593310384898,
+  "hit": 0.5571955719557196,
+  "mean_rop": 0.9581443754092916,
+  "std_rop": 1.987349200640331,
+  "mean_hold": 14.77490774907749,
+  "max_dd": -17.930036194824947,
+  "total_pnl": 150.00499999999926,
+  "exit_reason_breakdown": {
+    "policy": 155,
+    "stop": 84,
+    "time": 32
+  },
+  "avg_raf_state_at_entry": -0.18081180811808117,
+  "avg_raf_adx_at_entry": 25.57309913635254,
+  "retention_pct": 0.2788065843621399
+}

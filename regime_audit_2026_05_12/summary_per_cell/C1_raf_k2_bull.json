@@ -1,0 +1,22 @@
+{
+  "cell_name": "C1_raf_k2_bull",
+  "family": "C_alt",
+  "filter_desc": "raf__k2_regime == 1",
+  "n": 1091,
+  "sharpe": 1.4202354681765934,
+  "sx_deflated_558": 1.9858920174200823,
+  "hit": 0.5105407882676444,
+  "mean_rop": 1.0470433141454099,
+  "std_rop": 3.0171471782830244,
+  "mean_hold": 15.04582951420715,
+  "max_dd": -47.14836105304016,
+  "total_pnl": 755.9930000000002,
+  "exit_reason_breakdown": {
+    "policy": 549,
+    "stop": 396,
+    "time": 146
+  },
+  "gate_activation_rate": 0.5578198660160449,
+  "retention_pct": 0.8411719352351581,
+  "n_no_regime_reference": 1297
+}

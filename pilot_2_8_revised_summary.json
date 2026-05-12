@@ -1,0 +1,10 @@
+{
+  "wall_seconds": 174.96005964279175,
+  "combos_total": 1944,
+  "combos_failed": 0,
+  "user_spec_combo_id": 1864,
+  "best_sharpe": 4.9355769117916095,
+  "best_sharpe_x_sqrtN": 0.6562927047382437,
+  "best_total_pnl": 15915.000000000007,
+  "log_path": "/home/user/workspace/optionsr_session_log/PILOT_2_8_REVISED_RUN_LOG_20260512T105816Z.log"
+}

@@ -1,0 +1,22 @@
+{
+  "cell_name": "C1_raf_buy_value_pos",
+  "family": "C_strength",
+  "filter_desc": "raf__major_buy_event==1 AND raf__major_buy_value > 0",
+  "n": 76,
+  "sharpe": 1.786531305411558,
+  "sx_deflated_558": 0.6593261901995993,
+  "hit": 0.47368421052631576,
+  "mean_rop": 0.8741855147583836,
+  "std_rop": 2.116167612995543,
+  "mean_hold": 13.473684210526315,
+  "max_dd": -8.467140977292154,
+  "total_pnl": 51.954999999999885,
+  "exit_reason_breakdown": {
+    "policy": 35,
+    "stop": 33,
+    "time": 8
+  },
+  "avg_raf_state_at_entry": 3.0,
+  "avg_raf_adx_at_entry": 16.54996109008789,
+  "retention_pct": 0.07818930041152264
+}

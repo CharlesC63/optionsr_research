@@ -1,0 +1,61 @@
+2026-05-12 16:29:56,592 | INFO | ======================================================================
+2026-05-12 16:29:56,592 | INFO | PILOT 5R — RAF RETEST SWEEP START
+2026-05-12 16:29:56,593 | INFO | ======================================================================
+2026-05-12 16:29:56,593 | INFO | SHIP bar: Pilot 4 Sx_def (1.9324) + 0.10 = 2.0324
+2026-05-12 16:29:56,593 | INFO | Loading Pilot 4 SHIP winner trades from /home/user/workspace/optionsr_research/pilot_4_2026_05_12/trades_per_cell/spr_L15_S25_dte20_exit_atr3_touch.parquet
+2026-05-12 16:29:56,616 | INFO | Master trades: 972  unique tickers=79
+2026-05-12 16:29:56,616 | INFO | Loading feature matrix RAF columns
+2026-05-12 16:29:56,638 | INFO | Building rolling-window RAF event-lookback columns (3/5/10)
+2026-05-12 16:29:56,718 | INFO | Missing values per RAF col after merge:
+2026-05-12 16:29:56,718 | INFO |   raf__major_buy_value: 852 NaN
+2026-05-12 16:29:56,718 | INFO | Master fully annotated: rows=972 cols=25
+2026-05-12 16:29:56,720 | INFO | Master sanity: N match=True Sharpe match=True Sx_def match=True hit match=True
+2026-05-12 16:29:56,720 | INFO |   Got: N=972 Sharpe=1.4641019475 Sx=1.9323569403 hit=0.5277777778
+2026-05-12 16:29:56,720 | INFO |   P4 : N=972 Sharpe=1.4641019475 Sx=1.9323569403 hit=0.5277777778
+2026-05-12 16:29:56,720 | INFO | Master sanity OK: reproduces Pilot 4 SHIP exactly
+2026-05-12 16:29:56,720 | INFO | ======================================================================
+2026-05-12 16:29:56,720 | INFO | CONTROL: ctrl_no_raf
+2026-05-12 16:29:56,720 | INFO | ======================================================================
+2026-05-12 16:29:56,728 | INFO |   ctrl_no_raf                              N=972  Sharpe= 1.464 Sx_def= 1.932 hit=0.528 maxDD= -56.16 ret=1.000
+2026-05-12 16:29:56,728 | INFO | ======================================================================
+2026-05-12 16:29:56,728 | INFO | FAMILY A — RAF regime as soft filter
+2026-05-12 16:29:56,729 | INFO | ======================================================================
+2026-05-12 16:29:56,735 | INFO |   A1_raf_state_gt0                         N=177  Sharpe= 1.693 Sx_def= 0.954 hit=0.486 maxDD= -13.20 ret=0.182
+2026-05-12 16:29:56,741 | INFO |   A2_raf_state_ge1                         N=177  Sharpe= 1.693 Sx_def= 0.954 hit=0.486 maxDD= -13.20 ret=0.182
+2026-05-12 16:29:56,747 | INFO |   A3_raf_state_ge2                         N=126  Sharpe= 1.420 Sx_def= 0.675 hit=0.444 maxDD= -11.72 ret=0.130
+2026-05-12 16:29:56,754 | INFO |   A4_raf_k2_bull                           N=818  Sharpe= 1.444 Sx_def= 1.749 hit=0.532 maxDD= -41.46 ret=0.842
+2026-05-12 16:29:56,754 | INFO | ======================================================================
+2026-05-12 16:29:56,754 | INFO | FAMILY B — RAF event lookback
+2026-05-12 16:29:56,754 | INFO | ======================================================================
+2026-05-12 16:29:56,760 | INFO |   B1_raf_buy_last3                         N=336  Sharpe= 0.970 Sx_def= 0.753 hit=0.467 maxDD= -30.28 ret=0.346
+2026-05-12 16:29:56,766 | INFO |   B2_raf_buy_last5                         N=555  Sharpe= 1.183 Sx_def= 1.180 hit=0.497 maxDD= -36.80 ret=0.571
+2026-05-12 16:29:56,776 | INFO |   B3_raf_buy_last10                        N=898  Sharpe= 1.457 Sx_def= 1.848 hit=0.531 maxDD= -50.45 ret=0.924
+2026-05-12 16:29:56,776 | INFO | ======================================================================
+2026-05-12 16:29:56,776 | INFO | FAMILY C — RAF strength gates
+2026-05-12 16:29:56,776 | INFO | ======================================================================
+2026-05-12 16:29:56,785 | INFO |   C1_raf_buy_value_pos                     N=76   Sharpe= 1.787 Sx_def= 0.659 hit=0.474 maxDD=  -8.47 ret=0.078
+2026-05-12 16:29:56,793 | INFO |   C2_raf_hh_up                             N=16   Sharpe= 0.689 Sx_def= 0.117 hit=0.312 maxDD=  -6.66 ret=0.016
+2026-05-12 16:29:56,801 | INFO |   C3_raf_adx_gt20                          N=271  Sharpe= 1.991 Sx_def= 1.388 hit=0.557 maxDD= -17.93 ret=0.279
+2026-05-12 16:29:56,801 | INFO | ======================================================================
+2026-05-12 16:29:56,802 | INFO | FAMILY D — Composite
+2026-05-12 16:29:56,802 | INFO | ======================================================================
+2026-05-12 16:29:56,810 | INFO |   D1_raf_state_pos_and_adx_gt20            N=53   Sharpe= 2.391 Sx_def= 0.737 hit=0.604 maxDD=  -4.38 ret=0.055
+2026-05-12 16:29:56,819 | INFO |   D2_raf_state_pos_and_buy_last5           N=147  Sharpe= 1.443 Sx_def= 0.741 hit=0.449 maxDD= -11.72 ret=0.151
+2026-05-12 16:29:56,819 | INFO | Total cells: 13 (1 control + 12 RAF cells)
+2026-05-12 16:29:56,824 | INFO | Wrote leaderboard.csv with 13 rows
+2026-05-12 16:29:56,828 | INFO | Leaderboard (full):
+                     cell_name           family   n   Sharpe  Sx_def_558      hit     max_dd  retention_pct
+                   ctrl_no_raf          control 972 1.464102    1.932357 0.527778 -56.157699       1.000000
+             B3_raf_buy_last10 B_event_lookback 898 1.456705    1.847960 0.531180 -50.454634       0.923868
+                A4_raf_k2_bull    A_regime_soft 818 1.444174    1.748554 0.531785 -41.462715       0.841564
+               C3_raf_adx_gt20       C_strength 271 1.991107    1.387593 0.557196 -17.930036       0.278807
+              B2_raf_buy_last5 B_event_lookback 555 1.183354    1.180169 0.497297 -36.800381       0.570988
+              A1_raf_state_gt0    A_regime_soft 177 1.693498    0.953793 0.485876 -13.198141       0.182099
+              A2_raf_state_ge1    A_regime_soft 177 1.693498    0.953793 0.485876 -13.198141       0.182099
+              B1_raf_buy_last3 B_event_lookback 336 0.969809    0.752556 0.467262 -30.283397       0.345679
+D2_raf_state_pos_and_buy_last5      D_composite 147 1.442774    0.740525 0.448980 -11.718775       0.151235
+ D1_raf_state_pos_and_adx_gt20      D_composite  53 2.391198    0.736947 0.603774  -4.376553       0.054527
+              A3_raf_state_ge2    A_regime_soft 126 1.420385    0.674954 0.444444 -11.718775       0.129630
+          C1_raf_buy_value_pos       C_strength  76 1.786531    0.659326 0.473684  -8.467141       0.078189
+                  C2_raf_hh_up       C_strength  16 0.688923    0.116658 0.312500  -6.662907       0.016461
+2026-05-12 16:29:56,828 | INFO | Pilot 5R sweep elapsed=0.2s

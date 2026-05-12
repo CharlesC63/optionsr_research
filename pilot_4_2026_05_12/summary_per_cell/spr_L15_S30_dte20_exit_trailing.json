@@ -1,0 +1,23 @@
+{
+  "cell_name": "spr_L15_S30_dte20_exit_trailing",
+  "family": "spread",
+  "exit_policy": "trailing",
+  "long_atr": 1.5,
+  "short_atr": 3.0,
+  "dte": "20",
+  "delta": null,
+  "n": 970,
+  "hit": 0.3731958762886598,
+  "mean_rop": 0.635125909767916,
+  "std_rop": 3.6296414061059936,
+  "mean_hold": 16.995876288659794,
+  "sharpe": 0.6737900589839688,
+  "sx_deflated_558": 0.888368941849267,
+  "max_dd": -63.663969681242634,
+  "total_pnl": 113.99000000000002,
+  "exit_reason_breakdown": {
+    "policy": 514,
+    "stop": 310,
+    "time": 146
+  }
+}

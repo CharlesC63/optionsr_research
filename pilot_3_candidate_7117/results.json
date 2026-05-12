@@ -1,0 +1,121 @@
+{
+  "combo_id": 7117,
+  "timestamp": "20260512T121652Z",
+  "n_trades": 601,
+  "win_rate": 0.480865224625624,
+  "pnl_sum": 97099.0,
+  "pnl_mean": 161.56239600665558,
+  "feature_count_raw": 102,
+  "feature_count_kept": 48,
+  "features_dropped_nan": 42,
+  "features_dropped_collinear": 4,
+  "best_params": {
+    "n_estimators": 351,
+    "learning_rate": 0.11032042285330336,
+    "max_depth": 6,
+    "num_leaves": 20,
+    "min_child_samples": 13,
+    "reg_alpha": 0.3308362325523281,
+    "reg_lambda": 0.11188493874914204,
+    "colsample_bytree": 0.9186396811709556,
+    "subsample": 0.519073837259077,
+    "subsample_freq": 1,
+    "random_state": 42
+  },
+  "best_optuna_value": 0.5066320645905421,
+  "gates": {
+    "gate1_auc": {
+      "value": 0.5066320645905421,
+      "threshold": 0.65,
+      "pass": false
+    },
+    "gate2_ic": {
+      "value": -0.0375033794416294,
+      "threshold": 0.2,
+      "pass": false
+    },
+    "gate3_ir": {
+      "value": 0.6610530608084214,
+      "threshold": 1.5,
+      "pass": false
+    },
+    "gate4_sharpe": {
+      "value": 0.3335856997020956,
+      "thresholds": [
+        1.0,
+        0.855
+      ],
+      "pass": false
+    },
+    "gate5_dsr_null_pbo": {
+      "dsr_p_value": 0.0029602834528088973,
+      "dsr_pass": false,
+      "null_p": 0.5454545454545454,
+      "null_pass": false,
+      "null_aucs": [
+        0.5312993523201135,
+        0.48534069736491886,
+        0.5302191464821223,
+        0.45198518321355685,
+        0.4545892112501109,
+        0.5260957324106114,
+        0.4901916422677669,
+        0.49883328897169726,
+        0.525079850944903,
+        0.5124944547954928
+      ],
+      "pbo": 0.34,
+      "pbo_pass": true,
+      "pass": false
+    }
+  },
+  "overall_pass": false,
+  "ship": "NO-SHIP",
+  "sr_per_trade": 0.020653874658112758,
+  "sr_zero_expected_max_null": 0.07114945489359738,
+  "skew": -0.43346740856753807,
+  "kurtosis": 22.636831220513884,
+  "top10_features": [
+    {
+      "feature": "vix_pctile_252",
+      "importance": 205
+    },
+    {
+      "feature": "spx_ema_trend_signal",
+      "importance": 181
+    },
+    {
+      "feature": "spx_rv_traj_10d",
+      "importance": 176
+    },
+    {
+      "feature": "ma_dist_200",
+      "importance": 169
+    },
+    {
+      "feature": "vol_ratio_5_20",
+      "importance": 165
+    },
+    {
+      "feature": "qp__up_pct",
+      "importance": 161
+    },
+    {
+      "feature": "sqz_u__bb_kc_ratio",
+      "importance": 155
+    },
+    {
+      "feature": "ret_10d",
+      "importance": 153
+    },
+    {
+      "feature": "obv_slope_20",
+      "importance": 152
+    },
+    {
+      "feature": "vol_z20",
+      "importance": 151
+    }
+  ],
+  "runtime_seconds": 162.42833280563354
+}

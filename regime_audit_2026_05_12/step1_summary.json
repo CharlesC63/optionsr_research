@@ -1,0 +1,29 @@
+{
+  "leakage_case_A_match": 10,
+  "leakage_case_B_match": 6,
+  "distribution": {
+    "bars_in_window": 62216,
+    "gate_true": 43990,
+    "gate_activation_rate": 0.707052848141957
+  },
+  "yearly_activation": [
+    {
+      "year": 2024,
+      "trading_days": 250,
+      "gate_true_days": 200,
+      "gate_rate": 0.8
+    },
+    {
+      "year": 2025,
+      "trading_days": 250,
+      "gate_true_days": 174,
+      "gate_rate": 0.696
+    },
+    {
+      "year": 2026,
+      "trading_days": 87,
+      "gate_true_days": 41,
+      "gate_rate": 0.47126436781609193
+    }
+  ]
+}

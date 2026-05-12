@@ -1,0 +1,48 @@
+{
+  "cell_id": "B_spr_L15_S30_dte20",
+  "universe_size_full": 106,
+  "universe_size_active_post_drops": 103,
+  "new_tickers_count": 49,
+  "universal_drops": [
+    "ABT",
+    "BA",
+    "KO"
+  ],
+  "date_window": [
+    "2024-01-04",
+    "2026-05-07"
+  ],
+  "entries_total": 980,
+  "trade_paths_total": 980,
+  "trades_priced": 970,
+  "tickers_with_trades": 79,
+  "new_tickers_with_trades": 49,
+  "headline": {
+    "n": 970,
+    "win_rate": 0.5247422680412371,
+    "mean_rop": 1.2277806746970528,
+    "std_rop": 3.612199097061306,
+    "mean_hold_days": 14.664948453608247,
+    "sharpe": 1.408993902085127,
+    "sx_deflated_558": 1.8577098388108086,
+    "max_dd": -56.561396154203976,
+    "total_pnl": 1079.7615999999994
+  },
+  "flagged_new_negative": [
+    "OXY",
+    "DHR",
+    "MCD",
+    "PANW",
+    "EOG",
+    "HON",
+    "NXPI",
+    "PYPL",
+    "NOW",
+    "CRWD",
+    "DE",
+    "FTNT",
+    "AMGN"
+  ],
+  "started_utc": "2026-05-12T15:16:03.967618",
+  "elapsed_s": 46.184663
+}

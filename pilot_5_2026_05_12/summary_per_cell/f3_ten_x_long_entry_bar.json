@@ -1,0 +1,19 @@
+{
+  "cell_name": "f3_ten_x_long_entry_bar",
+  "family": "confirmation",
+  "filter_desc": "ten_x__long_entry_bar == True",
+  "n": 23,
+  "sharpe": 2.6679779923278453,
+  "sx_deflated_558": 0.5416628635988107,
+  "hit": 0.6086956521739131,
+  "mean_rop": 1.2252665731960521,
+  "std_rop": 1.969959302950964,
+  "mean_hold": 13.695652173913043,
+  "max_dd": -1.277919331545289,
+  "total_pnl": 24.539999999999445,
+  "exit_reason_breakdown": {
+    "policy": 16,
+    "stop": 4,
+    "time": 3
+  }
+}

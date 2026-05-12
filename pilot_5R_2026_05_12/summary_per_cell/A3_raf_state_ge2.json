@@ -1,0 +1,22 @@
+{
+  "cell_name": "A3_raf_state_ge2",
+  "family": "A_regime_soft",
+  "filter_desc": "raf__state >= 2",
+  "n": 126,
+  "sharpe": 1.4203853443403813,
+  "sx_deflated_558": 0.6749542800506303,
+  "hit": 0.4444444444444444,
+  "mean_rop": 0.661536930283257,
+  "std_rop": 2.0181881426820394,
+  "mean_hold": 13.420634920634921,
+  "max_dd": -11.718774819354934,
+  "total_pnl": 37.77499999999955,
+  "exit_reason_breakdown": {
+    "stop": 56,
+    "policy": 56,
+    "time": 14
+  },
+  "avg_raf_state_at_entry": 2.9523809523809526,
+  "avg_raf_adx_at_entry": 16.889314651489258,
+  "retention_pct": 0.12962962962962962
+}

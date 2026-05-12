@@ -1,0 +1,22 @@
+{
+  "cell_name": "A4_not_down",
+  "family": "A_remove",
+  "filter_desc": "regime_trend != DOWN",
+  "n": 1182,
+  "sharpe": 1.524389908363811,
+  "sx_deflated_558": 2.2186444199107944,
+  "hit": 0.5270727580372251,
+  "mean_rop": 1.0916717351460021,
+  "std_rop": 2.951395145607244,
+  "mean_hold": 14.836717428087987,
+  "max_dd": -63.89359628736361,
+  "total_pnl": 830.8229999999994,
+  "exit_reason_breakdown": {
+    "policy": 623,
+    "stop": 417,
+    "time": 142
+  },
+  "gate_activation_rate": 0.8892564717558514,
+  "retention_pct": 0.9113338473400154,
+  "n_no_regime_reference": 1297
+}
