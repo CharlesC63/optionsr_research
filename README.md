@@ -76,12 +76,40 @@ bucket_a/                           Original Bucket A sleeve
 
 ## Raw data lives in S3, not git
 
-Raw ORATS data (~4.3 GB, ~24K day-files) and large feature matrices (3 files at 57–61 MB each) are excluded by `.gitignore` and uploaded to S3.
+Raw ORATS data (~4.3 GB, 54,110 day-files) and the 3 large feature matrices (~175 MB total) are excluded by `.gitignore` and live in S3.
 
-- Raw chains: `s3://<bucket>/orats_data/`
-- Feature matrices: `s3://<bucket>/optionsr_research/feature_matrices/`
+- **Bucket:** `s3://optionsr-research-raw-2026` (region `us-east-1`, AWS account `569016464204`)
+- **Versioning:** enabled
+- **Public access:** fully blocked
+- **Encryption:** SSE-S3 (AES256)
+- **Storage class:** STANDARD_IA
 
-Bucket name and pull script will be added once the upload completes.
+### Layout
+
+```
+s3://optionsr-research-raw-2026/
+  orats_data/<TICKER>/...                     # 54,110 raw ORATS day-files across 79 tickers
+  feature_matrices/
+    feature_matrix_v3_regime_expanded.parquet                  (56.4 MiB)
+    feature_matrix_v3_regime_expanded_leakfree.parquet         (56.6 MiB)
+    feature_matrix_v3_regime_expanded_leakfree_plus_volume.parquet  (60.7 MiB)
+  manifest_<UTC timestamp>.txt                # post-upload manifests
+```
+
+### Pulling raw data locally
+
+```bash
+# Full mirror back to your machine:
+aws s3 sync s3://optionsr-research-raw-2026/ ./raw_backup/
+
+# Or just one ticker:
+aws s3 sync s3://optionsr-research-raw-2026/orats_data/MU/ ./orats_data/MU/
+
+# Or just the feature matrices:
+aws s3 sync s3://optionsr-research-raw-2026/feature_matrices/ ./
+```
+
+The `scripts/sync_to_s3.sh` script does the reverse (local → S3) and is idempotent — re-running it only uploads changed files.
 
 ---
 
